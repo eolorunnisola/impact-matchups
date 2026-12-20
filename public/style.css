@@ -366,9 +366,13 @@ h2 { font: 700 clamp(1.2rem, 3.1vw, 1.8rem)/1.08 var(--display); margin: 0; }
   display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 45px;
   padding: 8px 13px; color: inherit; text-decoration: none; font-size: .92rem; font-weight: 650;
 }
-.question-option span { color: var(--accent); transition: transform .2s ease; }
+.question-option > span {
+  display: inline-flex; flex-shrink: 0; align-items: center; gap: 8px;
+  color: var(--accent); transition: transform .2s ease;
+}
+.question-option small { font: 500 .68rem/1.2 var(--mono); }
 .question-option:hover { background: #322b20; }
-.question-option:hover span { transform: translateX(2px); }
+.question-option:hover > span { transform: translateX(2px); }
 .question-option:focus-visible { outline-offset: -3px; }
 .matchup-pending { margin: 25px auto; }
 .matchup-pending a { display: inline-block; margin-left: 12px; color: var(--accent); }
@@ -480,9 +484,9 @@ dialog[open] { animation: show-overlay .18s ease-out; }
 }
 @media (prefers-reduced-motion: reduce) {
   .track span, .matchup-view, .matchup-view.fading, .demo-card, .demo-chip,
-  .demo-person, .demo-person img, .start-voting, .question-option span { transition: none; }
+  .demo-person, .demo-person img, .start-voting, .question-option > span { transition: none; }
   .demo-card { transform: none; }
-  .demo-person:hover img, .start-voting:is(:hover, :active), .question-option:hover span { transform: none; }
+  .demo-person:hover img, .start-voting:is(:hover, :active), .question-option:hover > span { transform: none; }
   dialog[open], #home-view.entering .hero-copy, #home-view.entering .demo-person, .home-rules.revealed,
   .demo-card[data-picked] .demo-percent { animation: none; }
 }

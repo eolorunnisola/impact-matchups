@@ -23,6 +23,8 @@ class Schedule:
         self.positions = {pair: index for index, pair in enumerate(self.pairs)}
 
     def at(self, params):
+        if not self.pairs:
+            raise ValueError("No matchups with walk-ins are available")
         if "pair" in params:
             index = self.positions[params["pair"][0]]
         elif "index" in params:
@@ -47,20 +49,31 @@ class TopicMatchups:
         self.media = root / "public" / "media" / "people"
         media_index = root / "media-index.json"
         self.media_index = set(load(media_index)) if media_index.is_file() else set()
-        self.everyone = Schedule(self.people, "impact-matchups")
+        self.walkin_entrants = {
+            person_id for person_id in self.people
+            if self.has_media(person_id + ".mp4")
+        }
+        self.everyone = Schedule(self.walkin_entrants, "impact-matchups")
         self.career = {}
+        qualified_by_topic = {}
         for topic, question in self.questions.items():
-            qualified = [
+            qualified = {
                 person_id for person_id, profile in self.profiles.items()
                 if question["evidence"] in profile["evidence"]
-            ]
+            }
             if len(qualified) < 2:
                 raise ValueError("Add career evidence for at least two people under " + topic)
-            self.career[topic] = Schedule(qualified, topic)
-        self.daily = research["main_events"]
-        for topic, left, right in self.daily:
-            if pair_key(left, right) not in self.career[topic].positions:
+            qualified_by_topic[topic] = qualified
+            self.career[topic] = Schedule(qualified & self.walkin_entrants, topic)
+        self.daily = []
+        for topic, left, right in research["main_events"]:
+            if left == right or not {left, right} <= qualified_by_topic[topic]:
                 raise ValueError("A main event is missing career evidence")
+            if pair_key(left, right) in self.career[topic].positions:
+                self.daily.append((topic, left, right))
+
+    def has_media(self, filename):
+        return filename in self.media_index or (self.media / filename).is_file()
 
     def ballot_exists(self, ballot):
         topic, separator, pair = ballot.partition("~")
@@ -70,13 +83,11 @@ class TopicMatchups:
         person = self.people[person_id]
         profile = self.profiles.get(person_id, {})
         base = "/media/people/" + person_id
-        still = person_id + ".jpg"
-        clip = person_id + ".mp4"
         return {
             **person,
             "field": profile.get("field", person["field"]),
-            "poster": base + ".jpg" if still in self.media_index or (self.media / still).is_file() else None,
-            "clip": base + ".mp4" if clip in self.media_index or (self.media / clip).is_file() else None,
+            "poster": base + ".jpg" if self.has_media(person_id + ".jpg") else None,
+            "clip": base + ".mp4" if person_id in self.walkin_entrants else None,
             "pronoun": profile.get("pronoun"),
         }
 
@@ -105,6 +116,8 @@ class TopicMatchups:
         return f"{person['name']} comes to this matchup from the world of {field.lower()}."
 
     def main_event(self, day, start):
+        if not self.daily:
+            return None
         topic, left, right = self.daily[(day - start).days % len(self.daily)]
         pair = pair_key(left, right)
         return {
@@ -118,8 +131,12 @@ class TopicMatchups:
 
     def catalog(self):
         return [
-            {key: question[key] for key in ("id", "category", "question")}
+            {
+                **{key: question[key] for key in ("id", "category", "question")},
+                "career_available": bool(self.career[question["id"]].pairs),
+            }
             for question in self.questions.values()
+            if self.everyone.pairs
         ]
 
     def lineup(self, params, featured):

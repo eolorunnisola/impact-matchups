@@ -118,7 +118,11 @@ function setVoteStatus(message, announceOnly = false) {
 
 async function request(url, options) {
   const response = await fetch(url, options);
-  if (!response.ok) throw new Error("Vote service unavailable");
+  if (!response.ok) {
+    const error = new Error("Vote service unavailable");
+    error.status = response.status;
+    throw error;
+  }
   return response.json();
 }
 
@@ -400,7 +404,7 @@ async function showMatchup(url) {
     if (controller.signal.aborted) return;
     lineup = state.lineup;
     results = state;
-    const isFeatured = lineup.id === lineup.main_event.id;
+    const isFeatured = lineup.id === lineup.main_event?.id;
     const progress = document.querySelector("#progress");
     const type = lineup.mode === "random" ? "Surprise me" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup";
     progress.textContent = isFeatured
@@ -430,14 +434,15 @@ async function showMatchup(url) {
       renderResults();
       await preloadLineups(mediaController.signal);
     }
-  } catch {
+  } catch (error) {
     if (controller.signal.aborted) return;
     if (hadLineup) {
       setVoteStatus("Couldn’t load that matchup.");
       retry.hidden = false;
     } else {
-      matchupLoadStatus.textContent = "Couldn’t load that matchup.";
-      retryMatchup.hidden = false;
+      const unavailable = error.status === 404;
+      matchupLoadStatus.textContent = unavailable ? "This matchup is unavailable." : "Couldn’t load that matchup.";
+      retryMatchup.hidden = unavailable;
       matchupLoadStatus.focus({ preventScroll: true });
     }
   } finally {
@@ -522,7 +527,7 @@ function syncQuestionControls() {
   modeOptions.querySelector('[value="random"]').checked = !career;
   document.querySelector("#mode-help").textContent = career
     ? "Both contenders have experience relevant to the question."
-    : "Contenders can come from any background.";
+    : "Contenders with walk-ins can come from any background.";
 }
 
 function saveQuestionPreferences() {
@@ -548,13 +553,21 @@ function renderQuestions() {
     }
     const item = document.createElement("li");
     const link = document.createElement("a");
+    const action = document.createElement("span");
     const arrow = document.createElement("span");
+    const surpriseOnly = mode === "career" && question.career_available === false;
     link.className = "question-option";
-    link.href = matchupAddress({ topic: question.id, mode });
+    link.href = matchupAddress({ topic: question.id, mode: surpriseOnly ? "random" : mode });
     link.dataset.route = "";
+    if (surpriseOnly) {
+      const modeNote = document.createElement("small");
+      modeNote.textContent = "Surprise only";
+      action.append(modeNote);
+    }
     arrow.setAttribute("aria-hidden", "true");
     arrow.textContent = "→";
-    link.append(question.question, arrow);
+    action.append(arrow);
+    link.append(question.question, action);
     item.append(link);
     groups.get(question.category).querySelector("ul").append(item);
   }
@@ -567,7 +580,7 @@ function renderQuestions() {
     : count === 1 ? "1 question" : formatter.format(count) + " questions";
 }
 
-function renderCatalog(featured) {
+function renderDirectory() {
   const categories = ["All", ...new Set(catalog.map(question => question.category))];
   filters.replaceChildren(...categories.map(category => {
     const button = document.createElement("button");
@@ -580,10 +593,6 @@ function renderCatalog(featured) {
     });
     return button;
   }));
-  document.querySelector("#daily-question").textContent = featured.question;
-  document.querySelector("#daily-people").textContent = featured.people.join(" vs. ");
-  dailyCard.href = matchupAddress({ topic: featured.topic, pair: featured.pair, mode: "career" });
-  dailyCard.hidden = false;
   renderQuestions();
 }
 
@@ -595,7 +604,14 @@ async function loadCatalog() {
   try {
     const data = await request("/api/questions");
     catalog = data.questions;
-    renderCatalog(data.main_event);
+    const featured = data.main_event;
+    dailyCard.hidden = !featured;
+    if (featured) {
+      document.querySelector("#daily-question").textContent = featured.question;
+      document.querySelector("#daily-people").textContent = featured.people.join(" vs. ");
+      dailyCard.href = matchupAddress({ topic: featured.topic, pair: featured.pair, mode: "career" });
+    }
+    renderDirectory();
   } catch {
     catalogStatus.textContent = "Couldn’t load the questions.";
     catalogRetry.hidden = false;

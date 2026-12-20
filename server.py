@@ -15,11 +15,14 @@ from topics import TopicMatchups
 from votes import initialize, sqlite_state
 
 ROOT = Path(__file__).resolve().parent
-ROTATION = build_rotation(ROOT / "roster.json")
+TOPICS = TopicMatchups(ROOT)
+ROTATION = [
+    matchup for matchup in build_rotation(ROOT / "roster.json")
+    if all(person["id"] in TOPICS.walkin_entrants for person in matchup["people"])
+]
 POSITIONS = {matchup["id"]: index for index, matchup in enumerate(ROTATION)}
 DAILY_START = date(2026, 12, 19)
 DAILY_PAIRS = [key for key in MAIN_EVENTS if key in POSITIONS]
-TOPICS = TopicMatchups(ROOT)
 try:
     DAILY_TIMEZONE = ZoneInfo("America/New_York")
 except ZoneInfoNotFoundError:
@@ -28,6 +31,8 @@ COOKIE = "lineup_voter"
 
 
 def main_event(day):
+    if not DAILY_PAIRS:
+        return ROTATION[0]["id"]
     return DAILY_PAIRS[(day - DAILY_START).days % len(DAILY_PAIRS)]
 
 
@@ -63,6 +68,8 @@ def rotation_lineup(params):
     if "topic" in params or "mode" in params:
         return TOPICS.lineup(params, TOPICS.main_event(today, DAILY_START))
 
+    if not ROTATION:
+        raise ValueError("No matchups with walk-ins are available")
     featured_id = main_event(today)
     if "pair" in params:
         index = POSITIONS[params["pair"][0]]
