@@ -1,0 +1,154 @@
+[
+  {
+    "id": "aura-first",
+    "category": "Presence",
+    "question": "Who has more aura before they even say a word?",
+    "evidence": "presence",
+    "angle": "Look at what happens before either person speaks.",
+    "hypothetical": "The question is whether their entrance alone would hold the room."
+  },
+  {
+    "id": "one-mic",
+    "category": "Music",
+    "question": "One mic, no backing track. Who’s winning?",
+    "evidence": "voice",
+    "angle": "With one mic, every breath and pitch change is out in the open.",
+    "hypothetical": "Picture an unaccompanied performance with nowhere for the voice to hide."
+  },
+  {
+    "id": "dead-party",
+    "category": "Music",
+    "question": "Who could save a dead party with one song?",
+    "evidence": "party",
+    "angle": "The test is which song gets people moving first.",
+    "hypothetical": "Think of the one song that could get this room back on its feet."
+  },
+  {
+    "id": "dance-off",
+    "category": "Performance",
+    "question": "Who’s winning a dance-off with zero rehearsal?",
+    "evidence": "dance",
+    "angle": "A dance-off comes down to timing, control, and what they do on the spot.",
+    "hypothetical": "Imagine an unfamiliar beat and a dance floor with no rehearsal."
+  },
+  {
+    "id": "three-song-halftime",
+    "category": "Performance",
+    "question": "Three songs to headline the Super Bowl. Who are you booking?",
+    "evidence": "show",
+    "angle": "Which three songs would land in a stadium?",
+    "hypothetical": "Picture a halftime set with room for only three songs."
+  },
+  {
+    "id": "stadium-singalong",
+    "category": "Performance",
+    "question": "Who could get a whole stadium to sing louder than them?",
+    "evidence": "singalong",
+    "angle": "The question is whose chorus the crowd would take over first.",
+    "hypothetical": "Which song would strangers in the same stadium know by heart?"
+  },
+  {
+    "id": "bigger-prime",
+    "category": "Legacy",
+    "question": "Whose prime was the bigger “you just had to be there” era?",
+    "evidence": "peak",
+    "angle": "Compare what it felt like when their work was everywhere.",
+    "hypothetical": "Think of the stretch when people couldn’t stop talking about them."
+  },
+  {
+    "id": "silhouette",
+    "category": "Style",
+    "question": "Whose signature look would you recognize in silhouette?",
+    "evidence": "signature",
+    "angle": "Picture the outline with no face or name attached.",
+    "hypothetical": "What would still give them away if all you saw was the outline?"
+  },
+  {
+    "id": "prime-100m",
+    "category": "Sports",
+    "question": "Both in their prime. Who wins a 100-meter dash?",
+    "evidence": "sprint",
+    "angle": "Different tracks and conditions make this a hypothetical race.",
+    "hypothetical": "A prime-versus-prime sprint is a prediction."
+  },
+  {
+    "id": "last-shot",
+    "category": "Sports",
+    "question": "One shot to save the game. Who gets the ball?",
+    "evidence": "nba",
+    "angle": "This is about who you trust with one NBA possession.",
+    "hypothetical": "Imagine one basketball possession with the game on the line."
+  },
+  {
+    "id": "counted-out",
+    "category": "Competition",
+    "question": "Who’s more likely to win after everybody counted them out?",
+    "evidence": "comeback",
+    "angle": "Weigh how they handled a real setback.",
+    "hypothetical": "Think about how they might react when the room has written them off."
+  },
+  {
+    "id": "viral-interview",
+    "category": "Wild card",
+    "question": "Who could turn a painfully awkward interview into a viral clip?",
+    "evidence": "interview",
+    "angle": "Look at how they handle a conversation that goes off script.",
+    "hypothetical": "Picture a dead microphone, a long silence, and a camera that’s still rolling."
+  },
+  {
+    "id": "wedding-plus-one",
+    "category": "Wild card",
+    "question": "Who would be the better plus-one at a wedding where you know nobody?",
+    "evidence": "social",
+    "angle": "The wedding is imaginary, so judge who would make a room of strangers easier to walk into.",
+    "hypothetical": "Picture introducing them to a table full of people neither of you knows."
+  },
+  {
+    "id": "win-over-crowd",
+    "category": "Presence",
+    "question": "Who could win over a crowd that showed up rooting against them?",
+    "evidence": "crowd",
+    "angle": "The test is whether they can make a skeptical room pay attention.",
+    "hypothetical": "Imagine a room that came in expecting to cheer for someone else."
+  },
+  {
+    "id": "better-singer",
+    "category": "Music",
+    "question": "Who’s the better singer?",
+    "evidence": "voice",
+    "angle": "Listen for phrasing, range, and the feeling they get across.",
+    "hypothetical": "Think about how their voice would carry a melody."
+  },
+  {
+    "id": "better-dancer",
+    "category": "Performance",
+    "question": "Who’s the better dancer?",
+    "evidence": "dance",
+    "angle": "Look at control, timing, and how they make a move their own.",
+    "hypothetical": "Picture each person moving to the same beat."
+  },
+  {
+    "id": "aura",
+    "category": "Presence",
+    "question": "Who has more aura?",
+    "evidence": "presence",
+    "angle": "Think about whose presence would stay with you longer.",
+    "hypothetical": "This one's about the presence you remember after the moment is over."
+  },
+  {
+    "id": "better-fashion",
+    "category": "Style",
+    "question": "Who has better fashion sense?",
+    "evidence": "style",
+    "angle": "Judge how they put a look together and make it feel like theirs.",
+    "hypothetical": "Imagine both of them getting dressed with the same brief."
+  },
+  {
+    "id": "iconic-look",
+    "category": "Style",
+    "question": "Who has the more iconic signature look?",
+    "evidence": "signature",
+    "angle": "Think about which look you can recognize from a single detail.",
+    "hypothetical": "Picture the outfit you would use to draw them from memory."
+  }
+]

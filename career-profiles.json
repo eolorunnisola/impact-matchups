@@ -1,0 +1,1001 @@
+{
+  "additions": [
+    {
+      "id": "whitney-houston",
+      "name": "Whitney Houston",
+      "field": "Pop and R&B vocals",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "mariah-carey",
+      "name": "Mariah Carey",
+      "field": "Pop and R&B vocals",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "field": "Pop, funk and rock",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "freddie-mercury",
+      "name": "Freddie Mercury",
+      "field": "Rock vocals",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "janet-jackson",
+      "name": "Janet Jackson",
+      "field": "Pop and choreography",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "missy-elliott",
+      "name": "Missy Elliott",
+      "field": "Rap and production",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "michael-jordan",
+      "name": "Michael Jordan",
+      "field": "NBA basketball",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "kobe-bryant",
+      "name": "Kobe Bryant",
+      "field": "NBA basketball",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "damian-lillard",
+      "name": "Damian Lillard",
+      "field": "NBA basketball",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "allen-iverson",
+      "name": "Allen Iverson",
+      "field": "NBA basketball",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "usain-bolt",
+      "name": "Usain Bolt",
+      "field": "Track sprinting",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "florence-griffith-joyner",
+      "name": "Florence Griffith Joyner",
+      "field": "Track sprinting",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "shelly-ann-fraser-pryce",
+      "name": "Shelly-Ann Fraser-Pryce",
+      "field": "Track sprinting",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "shacarri-richardson",
+      "name": "Sha’Carri Richardson",
+      "field": "Track sprinting",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "asap-rocky",
+      "name": "A$AP Rocky",
+      "field": "Rap and fashion",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "pharrell-williams",
+      "name": "Pharrell Williams",
+      "field": "Music and fashion design",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "grace-jones",
+      "name": "Grace Jones",
+      "field": "Music, modeling and film",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "naomi-campbell",
+      "name": "Naomi Campbell",
+      "field": "Runway modeling",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "david-bowie",
+      "name": "David Bowie",
+      "field": "Rock and stage fashion",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "robin-williams",
+      "name": "Robin Williams",
+      "field": "Comedy and film",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "dolly-parton",
+      "name": "Dolly Parton",
+      "field": "Country music",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "conan-obrien",
+      "name": "Conan O’Brien",
+      "field": "Comedy and television",
+      "side": "ensemble",
+      "entry": "new"
+    },
+    {
+      "id": "087-drake",
+      "name": "Drake",
+      "field": "Rap, melodic vocals and streetwear",
+      "side": "ensemble",
+      "entry": "restored"
+    }
+  ],
+  "profiles": {
+    "whitney-houston": {
+      "field": "Pop and R&B vocals",
+      "pronoun": "she",
+      "intro": "Whitney Houston took a gospel-trained voice into pop and R&B.",
+      "evidence": {
+        "voice": {
+          "detail": "Her recording of “I Will Always Love You” lets the vocal carry the opening before the instruments arrive.",
+          "source": "https://www.grammy.com/news/deep-10-whitney-houstons-the-bodyguard-original-soundtrack-album/"
+        },
+        "presence": {
+          "detail": "Her 1991 Super Bowl anthem became one of her most widely remembered televised performances.",
+          "source": "https://www.grammy.com/news/yolanda-adams-and-cece-winans-perform-we-will-always-love-you-grammy-salute-whitney/"
+        },
+        "peak": {
+          "detail": "The Bodyguard soundtrack put six new Houston recordings alongside her first starring film role in 1992.",
+          "source": "https://www.grammy.com/news/deep-10-whitney-houstons-the-bodyguard-original-soundtrack-album/"
+        }
+      }
+    },
+    "mariah-carey": {
+      "field": "Pop and R&B vocals",
+      "pronoun": "she",
+      "intro": "Mariah Carey built her career around pop and R&B vocals.",
+      "evidence": {
+        "voice": {
+          "detail": "On “Emotions,” she jumps from a full lead vocal into whistle notes.",
+          "source": "https://live.grammy.com/news/mariah-carey-discography-albums-songs-butterfly-anniversary-glitter-all-i-want-for-christmas-is-you-queen-music-box-songbird-supreme-songbook/"
+        },
+        "party": {
+          "detail": "The bounce of “Fantasy” comes partly from its sample of Tom Tom Club’s “Genius of Love.”",
+          "source": "https://live.grammy.com/news/mariah-carey-discography-albums-songs-butterfly-anniversary-glitter-all-i-want-for-christmas-is-you-queen-music-box-songbird-supreme-songbook/"
+        },
+        "comeback": {
+          "detail": "Her 2005 album The Emancipation of Mimi brought her back to the center of pop with “We Belong Together.”",
+          "source": "https://www.grammy.com/news/mariah-carey-emancipation-of-mimi-legacy-collaborators-interview/"
+        },
+        "peak": {
+          "detail": "Her mid-1990s run paired big ballads with hip-hop collaborations on songs like “Fantasy.”",
+          "source": "https://live.grammy.com/news/mariah-carey-discography-albums-songs-butterfly-anniversary-glitter-all-i-want-for-christmas-is-you-queen-music-box-songbird-supreme-songbook/"
+        }
+      }
+    },
+    "prince": {
+      "field": "Pop, funk and rock",
+      "pronoun": "he",
+      "intro": "Prince was a singer and multi-instrumentalist who moved between funk, rock and pop.",
+      "evidence": {
+        "voice": {
+          "detail": "On “Purple Rain,” he stretches the vocal lines before handing the melody back to the guitar.",
+          "source": "https://rockhall.com/inductees/prince/"
+        },
+        "show": {
+          "detail": "At the 2007 Super Bowl, he closed with “Purple Rain” in a downpour.",
+          "source": "https://www.cbssports.com/nfl/news/remembering-princes-epic-purple-rain-super-bowl-xli-halftime-show/"
+        },
+        "crowd": {
+          "detail": "At the 2007 Super Bowl, he closed with “Purple Rain” in a downpour.",
+          "source": "https://www.cbssports.com/nfl/news/remembering-princes-epic-purple-rain-super-bowl-xli-halftime-show/"
+        },
+        "signature": {
+          "detail": "The white Cloud guitar he used in Purple Rain became part of his visual identity.",
+          "source": "https://rockhall.com/inductees/prince/"
+        },
+        "style": {
+          "detail": "The white Cloud guitar he used in Purple Rain became part of his visual identity.",
+          "source": "https://rockhall.com/inductees/prince/"
+        },
+        "presence": {
+          "detail": "The white Cloud guitar he used in Purple Rain became part of his visual identity.",
+          "source": "https://rockhall.com/inductees/prince/"
+        },
+        "peak": {
+          "detail": "Purple Rain made his music, stage clothes and screen persona part of the same moment in 1984.",
+          "source": "https://rockhall.com/inductees/prince/"
+        }
+      }
+    },
+    "freddie-mercury": {
+      "field": "Rock vocals",
+      "pronoun": "he",
+      "intro": "Freddie Mercury was Queen’s lead singer.",
+      "evidence": {
+        "voice": {
+          "detail": "Queen’s recordings put his projecting lead vocal against intricate stacked harmonies.",
+          "source": "https://rockhall.com/inductees/queen/"
+        },
+        "singalong": {
+          "detail": "At Live Aid in 1985, he turned the Wembley audience into part of Queen’s set with a call-and-response.",
+          "source": "https://library.rockhall.com/greatest_festival_moments/live_aid_1985"
+        },
+        "show": {
+          "detail": "At Live Aid in 1985, he turned the Wembley audience into part of Queen’s set with a call-and-response.",
+          "source": "https://library.rockhall.com/greatest_festival_moments/live_aid_1985"
+        },
+        "presence": {
+          "detail": "At Live Aid in 1985, he turned the Wembley audience into part of Queen’s set with a call-and-response.",
+          "source": "https://library.rockhall.com/greatest_festival_moments/live_aid_1985"
+        },
+        "crowd": {
+          "detail": "At Live Aid in 1985, he turned the Wembley audience into part of Queen’s set with a call-and-response.",
+          "source": "https://library.rockhall.com/greatest_festival_moments/live_aid_1985"
+        },
+        "peak": {
+          "detail": "Queen’s Live Aid set in 1985 became one of the event’s defining performances.",
+          "source": "https://library.rockhall.com/greatest_festival_moments/live_aid_1985"
+        }
+      }
+    },
+    "janet-jackson": {
+      "field": "Pop and choreography",
+      "pronoun": "she",
+      "intro": "Janet Jackson built dance into the way her pop records were performed.",
+      "evidence": {
+        "dance": {
+          "detail": "In the “Rhythm Nation” video, she hits sharp stops and direction changes in formation with her dancers.",
+          "source": "https://www.youtube.com/watch?v=OAwaNWGLM0c"
+        },
+        "signature": {
+          "detail": "The cap, dark uniform and straight lines in “Rhythm Nation” give the video a distinct silhouette.",
+          "source": "https://www.youtube.com/watch?v=OAwaNWGLM0c"
+        },
+        "style": {
+          "detail": "The cap, dark uniform and straight lines in “Rhythm Nation” give the video a distinct silhouette.",
+          "source": "https://www.youtube.com/watch?v=OAwaNWGLM0c"
+        },
+        "peak": {
+          "detail": "Control and Rhythm Nation 1814 made her one of the defining pop acts of the late 1980s.",
+          "source": "https://rockhall.com/inductees/janet-jackson/"
+        }
+      }
+    },
+    "missy-elliott": {
+      "field": "Rap and production",
+      "pronoun": "she",
+      "intro": "Missy Elliott is a rapper, songwriter and producer.",
+      "evidence": {
+        "party": {
+          "detail": "Her Rock Hall induction set put “Get Ur Freak On,” “Work It” and “Lose Control” in the same room.",
+          "source": "https://www.youtube.com/watch?v=_vMJcF3OprY"
+        },
+        "show": {
+          "detail": "Her Rock Hall induction set put “Get Ur Freak On,” “Work It” and “Lose Control” in the same room.",
+          "source": "https://www.youtube.com/watch?v=_vMJcF3OprY"
+        },
+        "crowd": {
+          "detail": "Her Rock Hall induction set put “Get Ur Freak On,” “Work It” and “Lose Control” in the same room.",
+          "source": "https://www.youtube.com/watch?v=_vMJcF3OprY"
+        },
+        "style": {
+          "detail": "She wore an inflated black jumpsuit in “The Rain,” turning the costume’s shape into part of the video.",
+          "source": "https://rockhall.com/inductees/missy-elliott/"
+        },
+        "signature": {
+          "detail": "She wore an inflated black jumpsuit in “The Rain,” turning the costume’s shape into part of the video.",
+          "source": "https://rockhall.com/inductees/missy-elliott/"
+        },
+        "peak": {
+          "detail": "Her breakthrough made the videos for “The Rain” and “Get Ur Freak On” as central to her work as the records.",
+          "source": "https://rockhall.com/inductees/missy-elliott/"
+        }
+      }
+    },
+    "michael-jordan": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Michael Jordan is a six-time NBA champion with the Chicago Bulls.",
+      "evidence": {
+        "nba": {
+          "detail": "His go-ahead jumper in Game 6 of the 1998 Finals clinched the title on Utah’s floor.",
+          "source": "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998"
+        },
+        "crowd": {
+          "detail": "His go-ahead jumper in Game 6 of the 1998 Finals clinched the title on Utah’s floor.",
+          "source": "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998"
+        },
+        "peak": {
+          "detail": "His Bulls title run carried his signature basketball shoes into mainstream culture.",
+          "source": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+        },
+        "style": {
+          "detail": "His Bulls title run carried his signature basketball shoes into mainstream culture.",
+          "source": "https://www.nba.com/news/history-nba-legend-michael-jordan"
+        }
+      }
+    },
+    "kobe-bryant": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Kobe Bryant spent his NBA career with the Los Angeles Lakers.",
+      "evidence": {
+        "nba": {
+          "detail": "In Game 4 against Phoenix in 2006, he forced overtime with a layup and won it with a jumper at the buzzer.",
+          "source": "https://www.nba.com/suns/gallery/through-theyears-suns-vs-kobe"
+        },
+        "peak": {
+          "detail": "As a young Lakers guard, he helped win three straight NBA titles from 2000 through 2002.",
+          "source": "https://www.nba.com/lakers/news/the-best-of-no-8-082424"
+        }
+      }
+    },
+    "damian-lillard": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Damian Lillard became a franchise lead guard in Portland.",
+      "evidence": {
+        "nba": {
+          "detail": "He ended Oklahoma City’s 2019 playoff series with a 37-foot three as time expired.",
+          "source": "https://www.nba.com/news/nba-reacts-damian-lillard-game-winner-okc"
+        }
+      }
+    },
+    "allen-iverson": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Allen Iverson was an NBA scoring guard and league MVP.",
+      "evidence": {
+        "nba": {
+          "detail": "He scored 48 in Game 1 of the 2001 Finals and hit the overtime jumper remembered for his step over Tyronn Lue.",
+          "source": "https://www.nba.com/news/history-finals-moments-allen-iverson-crossover-2001"
+        },
+        "crowd": {
+          "detail": "He scored 48 in Game 1 of the 2001 Finals and hit the overtime jumper remembered for his step over Tyronn Lue.",
+          "source": "https://www.nba.com/news/history-finals-moments-allen-iverson-crossover-2001"
+        },
+        "style": {
+          "detail": "The braids, headband and shooting sleeve became part of a look other NBA guards copied.",
+          "source": "https://www.nba.com/clippers/news/paul-iverson-had-biggest-effect-on-nba-culture"
+        },
+        "signature": {
+          "detail": "The braids, headband and shooting sleeve became part of a look other NBA guards copied.",
+          "source": "https://www.nba.com/clippers/news/paul-iverson-had-biggest-effect-on-nba-culture"
+        }
+      }
+    },
+    "usain-bolt": {
+      "field": "Track sprinting",
+      "pronoun": "he",
+      "intro": "Usain Bolt competed for Jamaica in the short sprints.",
+      "evidence": {
+        "sprint": {
+          "detail": "He ran the 100 meters in 9.58 seconds in Berlin in 2009.",
+          "source": "https://www.worldathletics.org/en/athletes/usain-bolt-14201847/bests"
+        }
+      }
+    },
+    "florence-griffith-joyner": {
+      "field": "Track sprinting",
+      "pronoun": "she",
+      "intro": "Florence Griffith Joyner was an American Olympic sprinter.",
+      "evidence": {
+        "sprint": {
+          "detail": "Her 100-meter personal best was 10.49 seconds, set in 1988.",
+          "source": "https://www.worldathletics.org/athletes/_/14359548"
+        }
+      }
+    },
+    "shelly-ann-fraser-pryce": {
+      "field": "Track sprinting",
+      "pronoun": "she",
+      "intro": "Shelly-Ann Fraser-Pryce runs the short sprints for Jamaica.",
+      "evidence": {
+        "sprint": {
+          "detail": "She ran 10.60 seconds in Lausanne and won a fifth world 100-meter title in 2022.",
+          "source": "https://www.worldathletics.org/en/news/wch-oregon22-report-women-100m"
+        }
+      }
+    },
+    "shacarri-richardson": {
+      "field": "Track sprinting",
+      "pronoun": "she",
+      "intro": "Sha’Carri Richardson is an American sprinter.",
+      "evidence": {
+        "sprint": {
+          "detail": "She won the 2023 world 100-meter final in Budapest in 10.65 seconds.",
+          "source": "https://www.worldathletics.org/en/news/2023-review-sprints"
+        },
+        "comeback": {
+          "detail": "After missing the Tokyo Olympics, she won the 2023 world 100-meter title from lane nine.",
+          "source": "https://www.worldathletics.org/en/news/2023-review-sprints"
+        }
+      }
+    },
+    "asap-rocky": {
+      "field": "Rap and fashion",
+      "pronoun": "he",
+      "intro": "A$AP Rocky moved between rap and fashion early in his career.",
+      "evidence": {
+        "style": {
+          "detail": "He arrived at the 2021 Met Gala wrapped in a multicolored ERL quilt.",
+          "source": "https://www.vogue.com/slideshow/asap-rocky-erl-met-gala-2021-quilt-american-fashion"
+        },
+        "signature": {
+          "detail": "He arrived at the 2021 Met Gala wrapped in a multicolored ERL quilt.",
+          "source": "https://www.vogue.com/slideshow/asap-rocky-erl-met-gala-2021-quilt-american-fashion"
+        },
+        "presence": {
+          "detail": "He arrived at the 2021 Met Gala wrapped in a multicolored ERL quilt.",
+          "source": "https://www.vogue.com/slideshow/asap-rocky-erl-met-gala-2021-quilt-american-fashion"
+        }
+      }
+    },
+    "pharrell-williams": {
+      "field": "Music and fashion design",
+      "pronoun": "he",
+      "intro": "Pharrell Williams is a producer, performer and menswear designer.",
+      "evidence": {
+        "style": {
+          "detail": "His 2023 Louis Vuitton menswear debut staged a runway show on the Pont Neuf bridge in Paris.",
+          "source": "https://www.vogue.com/article/a-star-studded-ode-to-paris-pharrell-makes-his-louis-vuitton-debut"
+        },
+        "presence": {
+          "detail": "His 2023 Louis Vuitton menswear debut staged a runway show on the Pont Neuf bridge in Paris.",
+          "source": "https://www.vogue.com/article/a-star-studded-ode-to-paris-pharrell-makes-his-louis-vuitton-debut"
+        }
+      }
+    },
+    "grace-jones": {
+      "field": "Music, modeling and film",
+      "pronoun": "she",
+      "intro": "Grace Jones carried a model’s eye for shape into music and film.",
+      "evidence": {
+        "style": {
+          "detail": "Her pink Alaïa hood in A View to a Kill makes May Day recognizable by the outline alone.",
+          "source": "https://www.vogue.pt/english-version-history-fashion-music-issue"
+        },
+        "signature": {
+          "detail": "Her pink Alaïa hood in A View to a Kill makes May Day recognizable by the outline alone.",
+          "source": "https://www.vogue.pt/english-version-history-fashion-music-issue"
+        },
+        "presence": {
+          "detail": "Her pink Alaïa hood in A View to a Kill makes May Day recognizable by the outline alone.",
+          "source": "https://www.vogue.pt/english-version-history-fashion-music-issue"
+        }
+      }
+    },
+    "naomi-campbell": {
+      "field": "Runway modeling",
+      "pronoun": "she",
+      "intro": "Naomi Campbell became one of the defining runway models of the 1990s.",
+      "evidence": {
+        "style": {
+          "detail": "The V&A’s retrospective drew from decades of her wardrobe and runway work.",
+          "source": "https://www.vogue.com/article/naomi-campbells-v-and-a-exhibition"
+        },
+        "presence": {
+          "detail": "The V&A’s retrospective drew from decades of her wardrobe and runway work.",
+          "source": "https://www.vogue.com/article/naomi-campbells-v-and-a-exhibition"
+        },
+        "peak": {
+          "detail": "The V&A’s retrospective drew from decades of her wardrobe and runway work.",
+          "source": "https://www.vogue.com/article/naomi-campbells-v-and-a-exhibition"
+        }
+      }
+    },
+    "david-bowie": {
+      "field": "Rock and stage fashion",
+      "pronoun": "he",
+      "intro": "David Bowie changed his stage persona as often as he changed his sound.",
+      "evidence": {
+        "style": {
+          "detail": "The Ziggy Stardust bodysuits and Kansai Yamamoto costumes made the shape of his stage clothes part of the character.",
+          "source": "https://www.vam.ac.uk/__data/assets/pdf_file/0004/233878/Bowie-Press-Release.pdf"
+        },
+        "signature": {
+          "detail": "The Ziggy Stardust bodysuits and Kansai Yamamoto costumes made the shape of his stage clothes part of the character.",
+          "source": "https://www.vam.ac.uk/__data/assets/pdf_file/0004/233878/Bowie-Press-Release.pdf"
+        },
+        "presence": {
+          "detail": "The Ziggy Stardust bodysuits and Kansai Yamamoto costumes made the shape of his stage clothes part of the character.",
+          "source": "https://www.vam.ac.uk/__data/assets/pdf_file/0004/233878/Bowie-Press-Release.pdf"
+        },
+        "peak": {
+          "detail": "His early-1970s stage costumes trace how quickly Ziggy Stardust and Aladdin Sane became recognizable personas.",
+          "source": "https://www.vam.ac.uk/__data/assets/pdf_file/0004/233878/Bowie-Press-Release.pdf"
+        }
+      }
+    },
+    "robin-williams": {
+      "field": "Comedy and film",
+      "pronoun": "he",
+      "intro": "Robin Williams brought stand-up improvisation into film and late-night interviews.",
+      "evidence": {
+        "interview": {
+          "detail": "On Johnny Carson’s Tonight Show, he turned a Shakespeare prompt into an improvised routine.",
+          "source": "https://www.youtube.com/watch?v=oU73kj5Sw9M"
+        },
+        "social": {
+          "detail": "On Johnny Carson’s Tonight Show, he turned a Shakespeare prompt into an improvised routine.",
+          "source": "https://www.youtube.com/watch?v=oU73kj5Sw9M"
+        },
+        "crowd": {
+          "detail": "On Johnny Carson’s Tonight Show, he turned a Shakespeare prompt into an improvised routine.",
+          "source": "https://www.youtube.com/watch?v=oU73kj5Sw9M"
+        }
+      }
+    },
+    "dolly-parton": {
+      "field": "Country music",
+      "pronoun": "she",
+      "intro": "Dolly Parton is a country singer and songwriter.",
+      "evidence": {
+        "voice": {
+          "detail": "Her original “I Will Always Love You” relies on light phrasing and space between lines.",
+          "source": "https://www.grammy.com/news/lifetime-achievement-award-dolly-parton/"
+        },
+        "peak": {
+          "detail": "Her run of songs including “Jolene” and “I Will Always Love You” established her far beyond country radio.",
+          "source": "https://www.grammy.com/news/lifetime-achievement-award-dolly-parton/"
+        }
+      }
+    },
+    "conan-obrien": {
+      "field": "Comedy and television",
+      "pronoun": "he",
+      "intro": "Conan O’Brien went from comedy writing to late-night hosting.",
+      "evidence": {
+        "interview": {
+          "detail": "On Hot Ones, he turned the escalating discomfort into a bit that involved bringing his own doctor.",
+          "source": "https://www.youtube.com/watch?v=FALlhXl6CmA"
+        },
+        "social": {
+          "detail": "On Hot Ones, he turned the escalating discomfort into a bit that involved bringing his own doctor.",
+          "source": "https://www.youtube.com/watch?v=FALlhXl6CmA"
+        },
+        "comeback": {
+          "detail": "After his short Tonight Show run ended, he returned to late night with a new cable show.",
+          "source": "https://www.televisionacademy.com/features/news/features/say-it-isnt-so"
+        }
+      }
+    },
+    "087-drake": {
+      "field": "Rap, melodic vocals and streetwear",
+      "pronoun": "he",
+      "intro": "Drake moves between rapping and sung hooks.",
+      "evidence": {
+        "voice": {
+          "detail": "“Hotline Bling” won the Grammy in the rap/sung performance category.",
+          "source": "https://www.grammy.com/awards/categories/best-rap-sung-performance/2017/"
+        },
+        "party": {
+          "detail": "“One Dance” is the dance-floor pick from his catalog for this question.",
+          "source": "https://www.grammy.com/news/drake-grammys-nominations-wins-performances-timeline-videos-2024-grammys/"
+        },
+        "style": {
+          "detail": "His NOCTA collaboration with Nike brings sportswear into his fashion work.",
+          "source": "https://www.nike.com/vn/launch/t/nocta-golf-apparel-collection-fa21"
+        }
+      }
+    },
+    "067-beyonce": {
+      "field": "Pop and R&B",
+      "pronoun": "she",
+      "intro": "Beyoncé rose to fame with Destiny’s Child and built a solo career in pop and R&B.",
+      "evidence": {
+        "voice": {
+          "detail": "The chorus of “Love on Top” goes up a key four times while she keeps adding vocal runs.",
+          "source": "https://online.berklee.edu/takenote/modulation-101-berklee-online-instructors-on-how-to-leap-into-a-key-change/"
+        },
+        "dance": {
+          "detail": "Her 2018 Homecoming performance paired detailed choreography with a marching band.",
+          "source": "https://www.womenshistory.org/stories/biographies/beyonce-knowles-carter"
+        },
+        "show": {
+          "detail": "At the 2013 Super Bowl, she brought Destiny’s Child back together during her halftime set.",
+          "source": "https://www.nfl.com/_amp/beyonce-destiny-s-child-reunite-for-super-bowl-halftime-show-0ap1000000134896"
+        },
+        "style": {
+          "detail": "The yellow collegiate hoodie she wore at Coachella was a custom Balmain design.",
+          "source": "https://www.vogue.com/article/balmain-beyonce-coachella-2018"
+        },
+        "signature": {
+          "detail": "The yellow collegiate hoodie she wore at Coachella was a custom Balmain design.",
+          "source": "https://www.vogue.com/article/balmain-beyonce-coachella-2018"
+        },
+        "presence": {
+          "detail": "Her 2018 Coachella set brought a full marching band and historically Black college performance traditions to the headlining slot.",
+          "source": "https://www.womenshistory.org/stories/biographies/beyonce-knowles-carter"
+        },
+        "peak": {
+          "detail": "Her 2018 Coachella set brought a full marching band and historically Black college performance traditions to the headlining slot.",
+          "source": "https://www.womenshistory.org/stories/biographies/beyonce-knowles-carter"
+        }
+      },
+      "copy": {
+        "better-singer": [
+          "Start with “Love on Top.”",
+          "The chorus goes up a key four times, and Beyoncé keeps slipping little runs between the lines.",
+          "By the last chorus, she still sounds relaxed on the highest notes."
+        ]
+      }
+    },
+    "072-rihanna": {
+      "field": "Pop and R&B",
+      "pronoun": "she",
+      "intro": "Rihanna is a Barbadian singer who moves between ballads and club records.",
+      "evidence": {
+        "voice": {
+          "detail": "“Stay” puts her beside a piano and another voice, while “Love on the Brain” leans into a raspier delivery.",
+          "source": "https://pitchfork.com/features/lists-and-guides/10075-loveeeeeee-songs-rihannas-52-singles-ranked/?page=2"
+        },
+        "party": {
+          "detail": "“Love on the Brain” and “Stay” show the quieter side of an artist whose dance singles include “We Found Love.”",
+          "source": "https://pitchfork.com/features/lists-and-guides/10075-loveeeeeee-songs-rihannas-52-singles-ranked/?page=2"
+        },
+        "show": {
+          "detail": "At the 2023 Super Bowl, her red Loewe flight suit stood out against the stage and her dancers.",
+          "source": "https://www.loewe.com/int/en/stories-collection/Rihanna-superbowl-custom-look.html"
+        },
+        "presence": {
+          "detail": "At the 2023 Super Bowl, her red Loewe flight suit stood out against the stage and her dancers.",
+          "source": "https://www.loewe.com/int/en/stories-collection/Rihanna-superbowl-custom-look.html"
+        },
+        "style": {
+          "detail": "At the 2023 Super Bowl, her red Loewe flight suit stood out against the stage and her dancers.",
+          "source": "https://www.loewe.com/int/en/stories-collection/Rihanna-superbowl-custom-look.html"
+        },
+        "signature": {
+          "detail": "At the 2023 Super Bowl, her red Loewe flight suit stood out against the stage and her dancers.",
+          "source": "https://www.loewe.com/int/en/stories-collection/Rihanna-superbowl-custom-look.html"
+        }
+      },
+      "copy": {
+        "better-singer": [
+          "On “Stay,” Rihanna has little more than a piano and another voice to lean on.",
+          "She sings it like a conversation you probably shouldn’t be overhearing.",
+          "Then there’s “Love on the Brain,” where the rasp in her voice gives the chorus some bite."
+        ]
+      }
+    },
+    "michael-jackson": {
+      "field": "Pop and dance",
+      "pronoun": "he",
+      "intro": "Michael Jackson went from the Jackson 5 to a solo career in pop.",
+      "evidence": {
+        "voice": {
+          "detail": "“Billie Jean” layers his lead vocal with tightly timed breaths and accents.",
+          "source": "https://rockhall.com/inductees/michael-jackson/"
+        },
+        "dance": {
+          "detail": "The choreography in his videos and televised “Billie Jean” performances helped make the moonwalk a signature.",
+          "source": "https://rockhall.com/inductees/michael-jackson/"
+        },
+        "presence": {
+          "detail": "At the 1993 Super Bowl he held the crowd’s attention for about 90 seconds by standing still.",
+          "source": "https://www.washingtonpost.com/graphics/sports/superbowl-halftime-show-history/"
+        },
+        "show": {
+          "detail": "At the 1993 Super Bowl he held the crowd’s attention for about 90 seconds by standing still.",
+          "source": "https://www.washingtonpost.com/graphics/sports/superbowl-halftime-show-history/"
+        },
+        "crowd": {
+          "detail": "At the 1993 Super Bowl he held the crowd’s attention for about 90 seconds by standing still.",
+          "source": "https://www.washingtonpost.com/graphics/sports/superbowl-halftime-show-history/"
+        },
+        "peak": {
+          "detail": "Thriller turned his records and long-form videos into events on MTV.",
+          "source": "https://rockhall.com/inductees/michael-jackson/"
+        }
+      },
+      "copy": {
+        "aura": [
+          "At the 1993 Super Bowl, Michael Jackson stood still for about 90 seconds before he started performing.",
+          "The crowd screamed through the wait.",
+          "He had a stadium hanging on a move he hadn’t made yet."
+        ]
+      }
+    },
+    "van-gogh": {
+      "field": "Painting",
+      "pronoun": "he",
+      "intro": "Vincent van Gogh was a Dutch Post-Impressionist painter.",
+      "evidence": {
+        "presence": {
+          "detail": "In an 1889 self-portrait, his reddish beard and steady gaze stand out against the blue paint.",
+          "source": "https://www.nga.gov/stories/articles/understanding-van-gogh-through-one-his-final-self-portraits"
+        }
+      },
+      "copy": {
+        "aura": [
+          "Van Gogh painted himself dozens of times.",
+          "In one from 1889, the blue background makes his red beard and steady stare stand out.",
+          "Look at it for a moment and it starts to feel like he’s the one sizing you up."
+        ]
+      }
+    },
+    "128-lebron-james": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "LeBron James has spent his NBA career as a scorer and playmaker.",
+      "evidence": {
+        "nba": {
+          "detail": "He ended Game 5 against Indiana in 2018 with a three-pointer at the buzzer.",
+          "source": "https://www.nba.com/news/pacers-cavaliers-game-5-lebron-james-fixes-problems-delivers-knockout"
+        },
+        "comeback": {
+          "detail": "He scored 41 in Game 5 of the 2016 Finals as Cleveland began its comeback from a 3–1 deficit.",
+          "source": "https://www.nba.com/news/40-defining-moments-lebron-james-career"
+        },
+        "peak": {
+          "detail": "He scored 41 in Game 5 of the 2016 Finals as Cleveland began its comeback from a 3–1 deficit.",
+          "source": "https://www.nba.com/news/40-defining-moments-lebron-james-career"
+        }
+      }
+    },
+    "129-stephen-curry": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Stephen Curry built Golden State’s offense around shooting range and movement.",
+      "evidence": {
+        "nba": {
+          "detail": "His 38-foot winner in Oklahoma City in 2016 came from well beyond the arc.",
+          "source": "https://www.nba.com/warriors/news-blogs/tdiwh-curry-at-okc"
+        }
+      }
+    },
+    "132-shai-gilgeous-alexander": {
+      "field": "NBA basketball",
+      "pronoun": "he",
+      "intro": "Shai Gilgeous-Alexander is an NBA guard known for creating his own shot.",
+      "evidence": {
+        "nba": {
+          "detail": "He scored 15 points in the final stretch of Game 4 of the 2025 Finals as Oklahoma City rallied in Indiana.",
+          "source": "https://www.nba.com/news/starting-5-june-14-mvp-hours-sga-plays-hero-as-okc-rallies-to-tie-finals"
+        },
+        "crowd": {
+          "detail": "He scored 15 points in the final stretch of Game 4 of the 2025 Finals as Oklahoma City rallied in Indiana.",
+          "source": "https://www.nba.com/news/starting-5-june-14-mvp-hours-sga-plays-hero-as-okc-rallies-to-tie-finals"
+        }
+      }
+    },
+    "100-usher": {
+      "field": "R&B and dance",
+      "pronoun": "he",
+      "intro": "Usher combines R&B vocals with choreographed live shows.",
+      "evidence": {
+        "dance": {
+          "detail": "He moved across the 2024 Super Bowl stage on roller skates in the middle of his set.",
+          "source": "https://www.cbssports.com/nfl/news/2024-super-bowl-halftime-show-usher-takes-the-stage-set-list-full-video-of-singers-performance/"
+        },
+        "party": {
+          "detail": "He closed his 2024 Super Bowl set by reuniting with Lil Jon and Ludacris for “Yeah!”",
+          "source": "https://www.cbssports.com/nfl/news/2024-super-bowl-halftime-show-usher-takes-the-stage-set-list-full-video-of-singers-performance/"
+        },
+        "show": {
+          "detail": "He closed his 2024 Super Bowl set by reuniting with Lil Jon and Ludacris for “Yeah!”",
+          "source": "https://www.cbssports.com/nfl/news/2024-super-bowl-halftime-show-usher-takes-the-stage-set-list-full-video-of-singers-performance/"
+        },
+        "singalong": {
+          "detail": "He closed his 2024 Super Bowl set by reuniting with Lil Jon and Ludacris for “Yeah!”",
+          "source": "https://www.cbssports.com/nfl/news/2024-super-bowl-halftime-show-usher-takes-the-stage-set-list-full-video-of-singers-performance/"
+        }
+      }
+    },
+    "076-shakira": {
+      "field": "Latin pop and dance",
+      "pronoun": "she",
+      "intro": "Shakira is a Colombian singer and performer.",
+      "evidence": {
+        "dance": {
+          "detail": "Her 2020 Super Bowl set paired live singing with fast footwork and a group of dancers.",
+          "source": "https://www.youtube.com/watch?v=pILCn6VO_RU"
+        },
+        "show": {
+          "detail": "Her 2020 Super Bowl set paired live singing with fast footwork and a group of dancers.",
+          "source": "https://www.youtube.com/watch?v=pILCn6VO_RU"
+        },
+        "party": {
+          "detail": "“Waka Waka” became the official song of the 2010 FIFA World Cup.",
+          "source": "https://www.sonymusic.com/sonymusic/fifa-and-sony-music-entertainment-select-waka-waka-this-time-for-africa-by-shakira-featuring-freshlyground-as-fifa-world-cup-2010-official-song/"
+        },
+        "singalong": {
+          "detail": "“Waka Waka” became the official song of the 2010 FIFA World Cup.",
+          "source": "https://www.sonymusic.com/sonymusic/fifa-and-sony-music-entertainment-select-waka-waka-this-time-for-africa-by-shakira-featuring-freshlyground-as-fifa-world-cup-2010-official-song/"
+        }
+      }
+    },
+    "088-kanye-west-ye": {
+      "field": "Rap and fashion",
+      "pronoun": "he",
+      "intro": "Kanye West, also known as Ye, works across rap, production and fashion.",
+      "evidence": {
+        "style": {
+          "detail": "He staged Yeezy Season 3 at Madison Square Garden alongside the debut of The Life of Pablo.",
+          "source": "https://www.vogue.com/article/kanye-west-yeezy-collection-in-defense-of"
+        }
+      }
+    },
+    "157-zendaya": {
+      "field": "Acting and fashion",
+      "pronoun": "she",
+      "intro": "Zendaya works in film and television and collaborates with stylist Law Roach.",
+      "evidence": {
+        "style": {
+          "detail": "At the 2019 Met Gala, her Cinderella gown lit up on the steps with help from Roach’s wand.",
+          "source": "https://www.vogue.com/article/zendaya-law-roach-disney-princess-transformative-moment-met-gala-2019"
+        },
+        "signature": {
+          "detail": "At the 2019 Met Gala, her Cinderella gown lit up on the steps with help from Roach’s wand.",
+          "source": "https://www.vogue.com/article/zendaya-law-roach-disney-princess-transformative-moment-met-gala-2019"
+        },
+        "presence": {
+          "detail": "At the 2019 Met Gala, her Cinderella gown lit up on the steps with help from Roach’s wand.",
+          "source": "https://www.vogue.com/article/zendaya-law-roach-disney-princess-transformative-moment-met-gala-2019"
+        }
+      }
+    },
+    "160-kevin-hart": {
+      "field": "Stand-up and film",
+      "pronoun": "he",
+      "intro": "Kevin Hart brings stand-up timing to his film and talk-show appearances.",
+      "evidence": {
+        "interview": {
+          "detail": "On The Graham Norton Show, he turned a story about a camel on the Jumanji set into a comedy routine.",
+          "source": "https://www.youtube.com/watch?v=uigo61akfXs"
+        },
+        "social": {
+          "detail": "On Graham Norton’s crowded sofa, he found a way to make a story about filming with a camel work for a room of guests.",
+          "source": "https://www.youtube.com/watch?v=uigo61akfXs"
+        }
+      }
+    },
+    "158-dwayne-the-rock-johnson": {
+      "field": "Wrestling and film",
+      "pronoun": "he",
+      "intro": "Dwayne Johnson went from professional wrestling to leading roles in films such as Jumanji.",
+      "evidence": {
+        "interview": {
+          "detail": "On The Graham Norton Show, his teasing exchange with Kevin Hart became part of the interview rather than an interruption.",
+          "source": "https://www.youtube.com/watch?v=udT_oXFGCLg"
+        },
+        "social": {
+          "detail": "His banter with Kevin Hart on Graham Norton shows how he plays off somebody else in a group.",
+          "source": "https://www.youtube.com/watch?v=udT_oXFGCLg"
+        }
+      }
+    },
+    "096-snoop-dogg": {
+      "field": "Rap and television",
+      "pronoun": "he",
+      "intro": "Snoop Dogg has taken his laid-back delivery from rap records to television hosting.",
+      "evidence": {
+        "social": {
+          "detail": "He and Martha Stewart built a dinner-party show around cooking together and hosting guests.",
+          "source": "https://www.televisionacademy.com/features/news/online-originals/oddest-odd-couples"
+        },
+        "interview": {
+          "detail": "His talks with Martha Stewart about their unlikely friendship draw on their cooking segments and a comedy roast.",
+          "source": "https://www.televisionacademy.com/features/news/online-originals/oddest-odd-couples"
+        }
+      }
+    },
+    "028-emma-chamberlain": {
+      "field": "Interviews and digital media",
+      "pronoun": "she",
+      "intro": "Emma Chamberlain went from YouTube to hosting red-carpet interviews.",
+      "evidence": {
+        "interview": {
+          "detail": "Her quick exchange with Jack Harlow at the 2022 Met Gala became a callback when he returned the next year.",
+          "source": "https://www.vogue.com/video/watch/met-gala-jack-harlow-reunites-with-emma"
+        },
+        "social": {
+          "detail": "Her Met Gala interviews put her in the position of making a brief conversation work with people passing through.",
+          "source": "https://www.vogue.com/video/watch/met-gala-jack-harlow-reunites-with-emma"
+        }
+      }
+    },
+    "068-ariana-grande": {
+      "field": "Pop vocals",
+      "pronoun": "she",
+      "intro": "Ariana Grande went from acting on Victorious to recording pop and R&B.",
+      "evidence": {
+        "voice": {
+          "detail": "On “The Way,” her light phrasing makes the upper-register jumps feel conversational.",
+          "source": "https://www.grammy.com/news/ariana-grande-songs-musical-growth-albums-discography/"
+        }
+      }
+    },
+    "092-doja-cat": {
+      "field": "Rap and pop",
+      "pronoun": "she",
+      "intro": "Doja Cat works across rap and sung pop.",
+      "evidence": {
+        "voice": {
+          "detail": "“Say So” switches between a light sung hook and rapped passages.",
+          "source": "https://www.grammy.com/news/doja-cat-goes-futuristic-say-so-performance-2021-grammy-awards-show/"
+        },
+        "party": {
+          "detail": "“Say So” is her disco-pop pick for a room that needs a beat.",
+          "source": "https://www.grammy.com/news/doja-cat-goes-futuristic-say-so-performance-2021-grammy-awards-show/"
+        }
+      }
+    }
+  },
+  "main_events": [
+    [
+      "last-shot",
+      "128-lebron-james",
+      "129-stephen-curry"
+    ],
+    [
+      "better-singer",
+      "067-beyonce",
+      "072-rihanna"
+    ],
+    [
+      "aura",
+      "van-gogh",
+      "michael-jackson"
+    ],
+    [
+      "prime-100m",
+      "florence-griffith-joyner",
+      "shelly-ann-fraser-pryce"
+    ],
+    [
+      "better-fashion",
+      "088-kanye-west-ye",
+      "asap-rocky"
+    ],
+    [
+      "three-song-halftime",
+      "prince",
+      "100-usher"
+    ],
+    [
+      "viral-interview",
+      "robin-williams",
+      "conan-obrien"
+    ],
+    [
+      "counted-out",
+      "mariah-carey",
+      "shacarri-richardson"
+    ]
+  ]
+}

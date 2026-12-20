@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.vercel/
+data/
+*.sqlite*
+.DS_Store
+.vercel
+.env*

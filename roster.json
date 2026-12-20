@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "van-gogh",
+    "name": "Vincent van Gogh",
+    "field": "Painting",
+    "side": "left"
+  },
+  {
+    "id": "michael-jackson",
+    "name": "Michael Jackson",
+    "field": "Music",
+    "side": "right"
+  },
+  {
+    "id": "benjamin-franklin",
+    "name": "Benjamin Franklin",
+    "field": "Science and statesmanship",
+    "side": "left"
+  },
+  {
+    "id": "tiger-woods",
+    "name": "Tiger Woods",
+    "field": "Golf",
+    "side": "right"
+  },
+  {
+    "id": "001-mrbeast-jimmy-donaldson",
+    "name": "MrBeast",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "002-khaby-lame",
+    "name": "Khaby Lame",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "003-kai-cenat",
+    "name": "Kai Cenat",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "004-ishowspeed-darren-watkins-jr",
+    "name": "IShowSpeed",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "005-charli-d-amelio",
+    "name": "Charli D'Amelio",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "006-addison-rae",
+    "name": "Addison Rae",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "007-alix-earle",
+    "name": "Alix Earle",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "008-bella-poarch",
+    "name": "Bella Poarch",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "009-zach-king",
+    "name": "Zach King",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "010-druski-drew-desbordes",
+    "name": "Druski",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "011-keith-lee",
+    "name": "Keith Lee",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "012-jordan-howlett-jordan-the-stallion",
+    "name": "Jordan Howlett",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "013-quenlin-blackwell",
+    "name": "Quenlin Blackwell",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "014-mark-rober",
+    "name": "Mark Rober",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "015-marques-brownlee-mkbhd",
+    "name": "Marques Brownlee",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "016-fanum-roberto-escanio",
+    "name": "Fanum",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "017-adin-ross",
+    "name": "Adin Ross",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "018-plaqueboymax-maxwell-elliot-dent",
+    "name": "PlaqueBoyMax",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "019-valkyrae-rachell-hofstetter",
+    "name": "Valkyrae",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "020-markiplier-mark-fischbach",
+    "name": "Markiplier",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "021-pewdiepie-felix-kjellberg",
+    "name": "PewDiePie",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "022-dude-perfect",
+    "name": "Dude Perfect",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "ensemble"
+  },
+  {
+    "id": "023-brooke-monk",
+    "name": "Brooke Monk",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "024-logan-paul",
+    "name": "Logan Paul",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "025-brent-rivera",
+    "name": "Brent Rivera",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "026-lele-pons",
+    "name": "Lele Pons",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "027-liza-koshy",
+    "name": "Liza Koshy",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "028-emma-chamberlain",
+    "name": "Emma Chamberlain",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "029-drew-afualo",
+    "name": "Drew Afualo",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "030-pokimane-imane-anys",
+    "name": "Pokimane",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "031-ms-rachel",
+    "name": "Ms. Rachel",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "032-tabitha-brown",
+    "name": "Tabitha Brown",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "033-wisdom-kaye",
+    "name": "Wisdom Kaye",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "034-mikayla-nogueira",
+    "name": "Mikayla Nogueira",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "right"
+  },
+  {
+    "id": "035-katie-fang",
+    "name": "Katie Fang",
+    "field": "Viral TikTok, YouTube & Streaming Stars",
+    "side": "left"
+  },
+  {
+    "id": "036-joe-rogan",
+    "name": "Joe Rogan",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "037-alex-cooper",
+    "name": "Alex Cooper",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "038-steven-bartlett",
+    "name": "Steven Bartlett",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "039-theo-von",
+    "name": "Theo Von",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "040-andrew-huberman",
+    "name": "Andrew Huberman",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "041-mel-robbins",
+    "name": "Mel Robbins",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "042-jay-shetty",
+    "name": "Jay Shetty",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "043-charlamagne-tha-god",
+    "name": "Charlamagne Tha God",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "044-joe-budden",
+    "name": "Joe Budden",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "045-lex-fridman",
+    "name": "Lex Fridman",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "046-travis-kelce",
+    "name": "Travis Kelce",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "047-jason-kelce",
+    "name": "Jason Kelce",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "048-pat-mcafee",
+    "name": "Pat McAfee",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "049-shams-charania",
+    "name": "Shams Charania",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "left"
+  },
+  {
+    "id": "050-scott-galloway",
+    "name": "Scott Galloway",
+    "field": "Podcasters, Hosts & Media Personalities",
+    "side": "right"
+  },
+  {
+    "id": "051-huda-kattan",
+    "name": "Huda Kattan",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "052-james-charles",
+    "name": "James Charles",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "053-jackie-aina",
+    "name": "Jackie Aina",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "054-nikkietutorials",
+    "name": "NikkieTutorials",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "055-bretman-rock",
+    "name": "Bretman Rock",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "056-dr-muneeb-shah-dermdoctor",
+    "name": "Dr. Muneeb Shah",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "057-gordon-ramsay",
+    "name": "Gordon Ramsay",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "058-joshua-weissman",
+    "name": "Joshua Weissman",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "059-tini-younger",
+    "name": "Tini Younger",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "060-babs-costello-brunchwithbabs",
+    "name": "Babs Costello",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "061-leana-deeb",
+    "name": "Leana Deeb",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "062-cleo-abram",
+    "name": "Cleo Abram",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "063-casey-neistat",
+    "name": "Casey Neistat",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "064-luisito-comunica",
+    "name": "Luisito Comunica",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "right"
+  },
+  {
+    "id": "065-carryminati-ajey-nagar",
+    "name": "CarryMinati",
+    "field": "Beauty, Food, Fashion & Niche Stars",
+    "side": "left"
+  },
+  {
+    "id": "067-beyonce",
+    "name": "Beyoncé",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "068-ariana-grande",
+    "name": "Ariana Grande",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "069-selena-gomez",
+    "name": "Selena Gomez",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "070-justin-bieber",
+    "name": "Justin Bieber",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "071-billie-eilish",
+    "name": "Billie Eilish",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "072-rihanna",
+    "name": "Rihanna",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "073-dua-lipa",
+    "name": "Dua Lipa",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "074-miley-cyrus",
+    "name": "Miley Cyrus",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "075-katy-perry",
+    "name": "Katy Perry",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "076-shakira",
+    "name": "Shakira",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "077-jennifer-lopez",
+    "name": "Jennifer Lopez",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "078-bts",
+    "name": "BTS",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "ensemble"
+  },
+  {
+    "id": "079-jungkook",
+    "name": "Jungkook",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "080-blackpink",
+    "name": "BLACKPINK",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "ensemble"
+  },
+  {
+    "id": "081-lisa-lalisa-manobal",
+    "name": "Lisa",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "082-jennie-jennie-kim",
+    "name": "Jennie",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "right"
+  },
+  {
+    "id": "083-rose",
+    "name": "Rosé",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "084-katseye",
+    "name": "KATSEYE",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "ensemble"
+  },
+  {
+    "id": "085-olivia-dean",
+    "name": "Olivia Dean",
+    "field": "Pop, K-Pop & Global Groups",
+    "side": "left"
+  },
+  {
+    "id": "086-kendrick-lamar",
+    "name": "Kendrick Lamar",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "088-kanye-west-ye",
+    "name": "Kanye West",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "089-j-cole",
+    "name": "J. Cole",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "090-cardi-b",
+    "name": "Cardi B",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "091-nicki-minaj",
+    "name": "Nicki Minaj",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "092-doja-cat",
+    "name": "Doja Cat",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "093-ice-spice",
+    "name": "Ice Spice",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "094-sexyy-red",
+    "name": "Sexyy Red",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "095-youngboy-never-broke-again",
+    "name": "YoungBoy Never Broke Again",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "096-snoop-dogg",
+    "name": "Snoop Dogg",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "097-jay-z",
+    "name": "JAY-Z",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "098-don-toliver",
+    "name": "Don Toliver",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "099-chris-brown",
+    "name": "Chris Brown",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "100-usher",
+    "name": "Usher",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "101-leon-thomas",
+    "name": "Leon Thomas",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "102-teyana-taylor",
+    "name": "Teyana Taylor",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "103-tyla",
+    "name": "Tyla",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "104-bad-bunny",
+    "name": "Bad Bunny",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "105-karol-g",
+    "name": "Karol G",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "106-rosalia",
+    "name": "Rosalía",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "107-burna-boy",
+    "name": "Burna Boy",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "108-wizkid",
+    "name": "Wizkid",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "109-davido",
+    "name": "Davido",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "110-rema",
+    "name": "Rema",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "111-asake",
+    "name": "Asake",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "112-tems",
+    "name": "Tems",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "113-ayra-starr",
+    "name": "Ayra Starr",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "114-central-cee",
+    "name": "Central Cee",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "right"
+  },
+  {
+    "id": "115-ella-langley",
+    "name": "Ella Langley",
+    "field": "Hip-Hop, R&B & Afrobeats/Latin Stars",
+    "side": "left"
+  },
+  {
+    "id": "116-cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "field": "Global Soccer (Football) Stars",
+    "side": "right"
+  },
+  {
+    "id": "117-lionel-messi",
+    "name": "Lionel Messi",
+    "field": "Global Soccer (Football) Stars",
+    "side": "left"
+  },
+  {
+    "id": "118-lamine-yamal",
+    "name": "Lamine Yamal",
+    "field": "Global Soccer (Football) Stars",
+    "side": "right"
+  },
+  {
+    "id": "121-jude-bellingham",
+    "name": "Jude Bellingham",
+    "field": "Global Soccer (Football) Stars",
+    "side": "left"
+  },
+  {
+    "id": "122-neymar-jr",
+    "name": "Neymar Jr.",
+    "field": "Global Soccer (Football) Stars",
+    "side": "right"
+  },
+  {
+    "id": "123-mohamed-salah",
+    "name": "Mohamed Salah",
+    "field": "Global Soccer (Football) Stars",
+    "side": "left"
+  },
+  {
+    "id": "124-luka-modric",
+    "name": "Luka Modrić",
+    "field": "Global Soccer (Football) Stars",
+    "side": "right"
+  },
+  {
+    "id": "126-aitana-bonmati",
+    "name": "Aitana Bonmatí",
+    "field": "Global Soccer (Football) Stars",
+    "side": "right"
+  },
+  {
+    "id": "127-trinity-rodman",
+    "name": "Trinity Rodman",
+    "field": "Global Soccer (Football) Stars",
+    "side": "left"
+  },
+  {
+    "id": "128-lebron-james",
+    "name": "LeBron James",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "right"
+  },
+  {
+    "id": "129-stephen-curry",
+    "name": "Stephen Curry",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "left"
+  },
+  {
+    "id": "131-victor-wembanyama",
+    "name": "Victor Wembanyama",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "left"
+  },
+  {
+    "id": "132-shai-gilgeous-alexander",
+    "name": "Shai Gilgeous-Alexander",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "right"
+  },
+  {
+    "id": "135-cooper-flagg",
+    "name": "Cooper Flagg",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "left"
+  },
+  {
+    "id": "136-caitlin-clark",
+    "name": "Caitlin Clark",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "right"
+  },
+  {
+    "id": "137-a-ja-wilson",
+    "name": "A'ja Wilson",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "left"
+  },
+  {
+    "id": "138-saquon-barkley",
+    "name": "Saquon Barkley",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "right"
+  },
+  {
+    "id": "139-shohei-ohtani",
+    "name": "Shohei Ohtani",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "left"
+  },
+  {
+    "id": "140-aaron-judge",
+    "name": "Aaron Judge",
+    "field": "Basketball, Football & Baseball Stars",
+    "side": "right"
+  },
+  {
+    "id": "141-virat-kohli",
+    "name": "Virat Kohli",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "142-lewis-hamilton",
+    "name": "Lewis Hamilton",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "143-max-verstappen",
+    "name": "Max Verstappen",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "144-charles-leclerc",
+    "name": "Charles Leclerc",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "145-lando-norris",
+    "name": "Lando Norris",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "146-kimi-antonelli",
+    "name": "Kimi Antonelli",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "147-carlos-alcaraz",
+    "name": "Carlos Alcaraz",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "148-jannik-sinner",
+    "name": "Jannik Sinner",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "149-novak-djokovic",
+    "name": "Novak Djokovic",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "150-coco-gauff",
+    "name": "Coco Gauff",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "151-alysa-liu",
+    "name": "Alysa Liu",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "152-ilia-topuria",
+    "name": "Ilia Topuria",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "153-islam-makhachev",
+    "name": "Islam Makhachev",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "154-justin-gaethje",
+    "name": "Justin Gaethje",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "right"
+  },
+  {
+    "id": "155-alex-pereira",
+    "name": "Alex Pereira",
+    "field": "Combat, Olympic, Motorsport, Tennis & Cricket",
+    "side": "left"
+  },
+  {
+    "id": "156-sydney-sweeney",
+    "name": "Sydney Sweeney",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "157-zendaya",
+    "name": "Zendaya",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "158-dwayne-the-rock-johnson",
+    "name": "Dwayne \"The Rock\" Johnson",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "159-will-smith",
+    "name": "Will Smith",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "160-kevin-hart",
+    "name": "Kevin Hart",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "161-jacob-elordi",
+    "name": "Jacob Elordi",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "162-sadie-sink",
+    "name": "Sadie Sink",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "163-millie-bobby-brown",
+    "name": "Millie Bobby Brown",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "164-mckenna-grace",
+    "name": "Mckenna Grace",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "165-belmont-cameli",
+    "name": "Belmont Cameli",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "166-ella-bright",
+    "name": "Ella Bright",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "167-david-corenswet",
+    "name": "David Corenswet",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "168-michael-b-jordan",
+    "name": "Michael B. Jordan",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "169-glen-powell",
+    "name": "Glen Powell",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "172-vin-diesel",
+    "name": "Vin Diesel",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "173-priyanka-chopra",
+    "name": "Priyanka Chopra",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "174-alia-bhatt",
+    "name": "Alia Bhatt",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "right"
+  },
+  {
+    "id": "175-shraddha-kapoor",
+    "name": "Shraddha Kapoor",
+    "field": "Actors & Breakout Screen Stars",
+    "side": "left"
+  },
+  {
+    "id": "176-kim-kardashian",
+    "name": "Kim Kardashian",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "right"
+  },
+  {
+    "id": "177-kylie-jenner",
+    "name": "Kylie Jenner",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "left"
+  },
+  {
+    "id": "178-kendall-jenner",
+    "name": "Kendall Jenner",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "right"
+  },
+  {
+    "id": "179-khloe-kardashian",
+    "name": "Khloé Kardashian",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "left"
+  },
+  {
+    "id": "180-kourtney-kardashian",
+    "name": "Kourtney Kardashian",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "right"
+  },
+  {
+    "id": "181-paris-hilton",
+    "name": "Paris Hilton",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "left"
+  },
+  {
+    "id": "182-ellen-degeneres",
+    "name": "Ellen DeGeneres",
+    "field": "Reality TV & Pop-Culture Families",
+    "side": "right"
+  },
+  {
+    "id": "183-elon-musk",
+    "name": "Elon Musk",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "184-sam-altman",
+    "name": "Sam Altman",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "185-jensen-huang",
+    "name": "Jensen Huang",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "186-mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "187-jeff-bezos",
+    "name": "Jeff Bezos",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "188-sundar-pichai",
+    "name": "Sundar Pichai",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "189-satya-nadella",
+    "name": "Satya Nadella",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "190-dario-amodei",
+    "name": "Dario Amodei",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "191-ilya-sutskever",
+    "name": "Ilya Sutskever",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "192-larry-ellison",
+    "name": "Larry Ellison",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "193-dana-white",
+    "name": "Dana White",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "194-michael-rubin",
+    "name": "Michael Rubin",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "right"
+  },
+  {
+    "id": "195-alex-hormozi",
+    "name": "Alex Hormozi",
+    "field": "AI Leaders, Tech CEOs & Entrepreneurs",
+    "side": "left"
+  },
+  {
+    "id": "198-luiz-inacio-lula-da-silva",
+    "name": "Luiz Inácio Lula da Silva",
+    "field": "Politics & Royalty Driving Feed Discourse",
+    "side": "right"
+  },
+  {
+    "id": "200-prince-harry-duke-of-sussex",
+    "name": "Prince Harry, Duke of Sussex",
+    "field": "Politics & Royalty Driving Feed Discourse",
+    "side": "right"
+  }
+]
