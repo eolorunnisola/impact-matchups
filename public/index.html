@@ -4,59 +4,110 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1c1c18">
+  <meta name="description" content="Put famous people from different eras head to head. Pick a question, cast your vote, and see where everyone lands.">
   <title>Impact Matchups</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
 </head>
 <body class="fight-card">
   <header class="top">
-    <a class="brand" id="brand" href="/">Impact Matchups</a>
-    <button class="feature-button" id="main-event" type="button" disabled>Today’s Main Event</button>
+    <a class="brand" href="/" data-route>Impact<span>Matchups</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/" data-route aria-current="page">Home</a>
+      <a href="/questions" data-route>Questions</a>
+    </nav>
   </header>
   <main>
     <div id="home-view">
-      <div class="home-hero">
-        <div class="home-intro">
-          <h1>Pick the question.</h1>
-          <p>Put two icons head to head and make your call.</p>
-          <a class="home-jump" href="#question-picker">Browse questions <span aria-hidden="true">↓</span></a>
+      <section class="home-hero" aria-labelledby="landing-title">
+        <div class="hero-copy">
+          <h1 id="landing-title" tabindex="-1">Who was <em>greater?</em></h1>
+          <p>Put famous people from different eras head to head. Pick a question, cast your vote, and see where everyone lands.</p>
+          <a class="start-voting" href="/questions" data-route>Start voting <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="hero-lineup" aria-hidden="true">
-          <img src="/media/people/067-beyonce.jpg" alt="" width="480" height="720">
-          <img src="/media/people/michael-jackson.jpg" alt="" width="480" height="720">
+        <div class="demo-perspective" id="demo-perspective">
+          <div class="demo-card" id="demo-card">
+            <div class="demo-header">
+              <p class="eyebrow">Try a demo vote</p>
+              <h2>Who has more aura?</h2>
+            </div>
+            <div class="demo-lineup">
+              <button class="demo-person" type="button" data-demo-choice="0" aria-pressed="false" aria-label="Demo vote for Vincent van Gogh">
+                <img src="/media/people/van-gogh.jpg" alt="" width="480" height="720" decoding="async">
+                <span class="demo-name">Vincent van Gogh</span>
+              </button>
+              <span class="demo-versus" aria-hidden="true">VS</span>
+              <button class="demo-person" type="button" data-demo-choice="1" aria-pressed="false" aria-label="Demo vote for Michael Jackson">
+                <img src="/media/people/michael-jackson.jpg" alt="" width="480" height="720" decoding="async">
+                <span class="demo-name">Michael Jackson</span>
+              </button>
+            </div>
+            <div class="demo-footer">
+              <div class="demo-score" aria-hidden="true">
+                <span class="demo-percent" id="demo-percent-0"></span>
+                <span class="demo-chip">✓</span>
+                <span class="demo-percent" id="demo-percent-1"></span>
+              </div>
+              <span class="demo-caption eyebrow" id="demo-caption">Tap a portrait · AI likenesses</span>
+              <span class="sr-only" id="demo-status" role="status"></span>
+            </div>
+          </div>
         </div>
-      </div>
-      <div id="question-picker" class="question-picker">
-        <button id="daily-card" class="daily-card" type="button" hidden>
+      </section>
+      <section class="home-rules" aria-labelledby="rules-title">
+        <h2 id="rules-title">How it works</h2>
+        <ol>
+          <li><strong>Pick a question</strong><span>From the best singer to the most aura.</span></li>
+          <li><strong>See the face-off</strong><span>Two icons enter the lineup.</span></li>
+          <li><strong>Cast your vote</strong><span>See the split and send the matchup to a friend.</span></li>
+        </ol>
+        <a class="start-voting" href="/questions" data-route>Start voting <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <section id="questions-view" class="question-picker" aria-labelledby="questions-title" hidden>
+      <div class="directory-heading">
+        <div>
+          <h1 id="questions-title" tabindex="-1">Pick the question.</h1>
+          <p>Choose what to settle. We’ll bring out the contenders.</p>
+        </div>
+        <a id="daily-card" class="daily-card" data-route hidden>
           <span class="eyebrow">Today’s Main Event</span>
           <strong id="daily-question"></strong>
           <span id="daily-people"></span>
-        </button>
-        <h2>Choose a question</h2>
-        <div id="filters" class="filters" aria-label="Question categories"></div>
-        <section id="selection" class="selection" aria-label="Matchup type" hidden>
-          <strong id="selected-question"></strong>
-          <fieldset class="mode-options">
-            <legend>Choose who can appear</legend>
-            <label><input type="radio" name="mode" value="career" checked> <span><b>Matched by career</b><small>Both people have relevant career evidence.</small></span></label>
-            <label><input type="radio" name="mode" value="random"> <span><b>Surprise me</b><small>Any background. The question stays the same.</small></span></label>
-          </fieldset>
-          <button class="next" id="start-matchup" type="button">Show matchup <span aria-hidden="true">→</span></button>
-        </section>
-        <p id="catalog-status" role="status">Loading questions…</p>
-        <button class="retry" id="catalog-retry" type="button" hidden>Try again</button>
-        <div id="questions" class="question-grid"></div>
+          <span class="daily-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
-    </div>
+      <div class="directory-controls">
+        <fieldset class="mode-options">
+          <legend>Matchup type</legend>
+          <label><input type="radio" name="mode" value="career" checked aria-describedby="mode-help"> <span>Matched by career</span></label>
+          <label><input type="radio" name="mode" value="random" aria-describedby="mode-help"> <span>Surprise me</span></label>
+          <p id="mode-help"></p>
+        </fieldset>
+        <div class="question-search">
+          <label for="question-search">Search questions</label>
+          <input type="search" id="question-search" placeholder="Try “aura” or “fashion”">
+        </div>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Question categories"></div>
+      <p id="catalog-status" role="status">Loading questions…</p>
+      <button class="retry" id="catalog-retry" type="button" hidden>Try again</button>
+      <div id="questions" class="question-grid"></div>
+    </section>
     <div id="matchup-view" class="matchup-view" hidden>
-      <div class="heading">
+      <div id="matchup-pending" class="matchup-pending" hidden>
+        <p id="matchup-load-status" role="status" tabindex="-1">Loading matchup…</p>
+        <button id="retry-matchup" class="retry" type="button" hidden>Try again</button>
+        <a href="/questions" data-route>Browse questions</a>
+      </div>
+      <div id="matchup-heading" class="heading" hidden>
         <div class="matchup-kicker">
           <p id="progress" class="eyebrow">Loading matchups…</p>
-          <button class="change-question" id="change-question" type="button">← Choose a question</button>
+          <a class="change-question" href="/questions" data-route>← Choose a question</a>
         </div>
         <h1 id="matchup-question" tabindex="-1"></h1>
       </div>
-      <section class="matchup" aria-label="Current matchup">
+      <section id="matchup-content" class="matchup" aria-label="Current matchup" hidden>
         <div class="stage">
           <div class="lineups" aria-label="Lineup entrances">
             <div class="nameplate">

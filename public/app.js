@@ -5,14 +5,18 @@ const next = document.querySelector("#next");
 const previous = document.querySelector("#previous");
 const matchupView = document.querySelector("#matchup-view");
 const homeView = document.querySelector("#home-view");
-const changeQuestion = document.querySelector("#change-question");
+const questionsView = document.querySelector("#questions-view");
+const matchupHeading = document.querySelector("#matchup-heading");
+const matchupContent = document.querySelector("#matchup-content");
+const matchupPending = document.querySelector("#matchup-pending");
+const matchupLoadStatus = document.querySelector("#matchup-load-status");
+const retryMatchup = document.querySelector("#retry-matchup");
 const matchupQuestion = document.querySelector("#matchup-question");
-const mainEvent = document.querySelector("#main-event");
 const dailyCard = document.querySelector("#daily-card");
 const questionsGrid = document.querySelector("#questions");
 const filters = document.querySelector("#filters");
-const selection = document.querySelector("#selection");
-const startMatchup = document.querySelector("#start-matchup");
+const modeOptions = document.querySelector(".mode-options");
+const questionSearch = document.querySelector("#question-search");
 const catalogStatus = document.querySelector("#catalog-status");
 const catalogRetry = document.querySelector("#catalog-retry");
 const profileDialog = document.querySelector("#profile-dialog");
@@ -37,13 +41,14 @@ let loadUrl;
 let loading = false;
 let submitting = false;
 let pendingRead;
+let matchupLoad;
 let mediaController;
 let revealFrame = 0;
 let catalog;
-let featured;
-let selectedQuestion;
-let activeCategory = "All";
+let catalogLoading = false;
+let questionPreferences = { category: "All", search: "", mode: "career" };
 let historyQueued = false;
+let currentView;
 
 function formatVotes(count) {
   return formatter.format(count) + (count === 1 ? " vote" : " votes");
@@ -83,9 +88,6 @@ function renderResults(animateFrom) {
   });
   next.classList.toggle("primary", hasVoted);
   next.disabled = previous.disabled = share.disabled = !lineup || loading || submitting;
-  mainEvent.disabled = !featured || loading || submitting;
-  dailyCard.disabled = mainEvent.disabled;
-  changeQuestion.disabled = startMatchup.disabled = loading || submitting;
   profileButtons.forEach((button, index) => {
     button.disabled = loading || submitting || !lineup?.people[index].bio;
   });
@@ -294,52 +296,83 @@ function rotationUrl(params) {
   return "/api/rotation?" + new URLSearchParams(params);
 }
 
-function matchupAddress(current) {
-  const url = new URL(location.pathname, location.origin);
-  url.searchParams.set("pair", current.pair);
-  if (current.topic) {
-    url.searchParams.set("topic", current.topic);
-    url.searchParams.set("mode", current.mode);
-  }
-  return url;
+function matchupAddress({ pair, topic, mode }) {
+  const params = new URLSearchParams();
+  if (pair) params.set("pair", pair);
+  if (topic) params.set("topic", topic);
+  if (mode) params.set("mode", mode);
+  return "/matchups?" + params;
 }
 
-function goHome(updateHistory = true) {
-  if (!matchupView.hidden) mediaController?.abort();
-  videos.forEach(video => video.pause());
+function stopMatchup() {
+  mediaController?.abort();
+  for (const video of videos) {
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+  }
   if (profileDialog.open) profileDialog.close();
   if (shareDialog.open) shareDialog.close();
   pendingRead?.abort();
   pendingRead = null;
   lineup = null;
   results = null;
-  matchupView.hidden = true;
-  homeView.hidden = false;
-  mainEvent.removeAttribute("aria-current");
-  if (updateHistory && location.search) history.pushState(null, "", location.pathname);
+  matchupHeading.hidden = matchupContent.hidden = true;
   renderResults();
 }
 
-function syncLocation() {
+function activateView(view) {
+  if (currentView === view) return;
+  if (currentView === matchupView) stopMatchup();
+  currentView = view;
+  for (const element of [homeView, questionsView, matchupView]) element.hidden = element !== view;
+  homeView.classList.toggle("entering", view === homeView);
+  document.title = view === homeView ? "Impact Matchups"
+    : (view === questionsView ? "Questions" : "Matchup") + " | Impact Matchups";
+  for (const link of document.querySelectorAll(".site-nav a")) {
+    const current = view === homeView ? link.pathname === "/" : link.pathname === "/questions";
+    if (current) link.setAttribute("aria-current", view === matchupView ? "location" : "page");
+    else link.removeAttribute("aria-current");
+  }
+}
+
+function syncLocation(moveFocus = false) {
   if (loading || submitting) {
     historyQueued = true;
+    matchupLoad?.abort();
     return;
   }
   const params = new URL(location.href).searchParams;
-  if (!params.has("pair")) {
-    goHome(false);
+  let path = location.pathname.replace(/\/+$/, "") || "/";
+  if (path === "/matchups" || ((path === "/" || path === "/index.html") && params.has("pair"))) {
+    if (params.has("pair") || params.has("topic")) {
+      activateView(matchupView);
+      showMatchup(rotationUrl(params));
+      return;
+    }
+    path = "/questions";
+    history.replaceState(null, "", path);
+  }
+  if (path === "/questions") {
+    activateView(questionsView);
+    if (history.state?.questions) questionPreferences = history.state.questions;
+    syncQuestionControls();
+    if (catalog) renderQuestions();
+    else loadCatalog();
+    if (moveFocus) document.querySelector("#questions-title").focus({ preventScroll: true });
     return;
   }
-  showMatchup(rotationUrl(params), "none");
+  activateView(homeView);
+  if (moveFocus) document.querySelector("#landing-title").focus({ preventScroll: true });
 }
 
 function flushHistory() {
   if (!historyQueued) return;
   historyQueued = false;
-  syncLocation();
+  syncLocation(true);
 }
 
-async function showMatchup(url, historyAction = "replace") {
+async function showMatchup(url) {
   if (loading || submitting) return;
   if (profileDialog.open) profileDialog.close();
   if (shareDialog.open) shareDialog.close();
@@ -348,13 +381,23 @@ async function showMatchup(url, historyAction = "replace") {
   pendingRead?.abort();
   pendingRead = null;
   loading = true;
+  const controller = new AbortController();
+  matchupLoad = controller;
   retry.hidden = true;
-  if (!hadLineup) catalogStatus.textContent = "Loading matchup…";
+  if (!hadLineup) {
+    matchupPending.hidden = false;
+    retryMatchup.hidden = true;
+    matchupLoadStatus.textContent = "Loading matchup…";
+  }
   renderResults();
   const outgoing = hadLineup ? fadeMatchup(true) : Promise.resolve();
   let changed = false;
   try {
-    const [state] = await Promise.all([request(url), outgoing]);
+    const [state] = await Promise.all([
+      request(url, { signal: AbortSignal.any([controller.signal, AbortSignal.timeout(12000)]) }),
+      outgoing,
+    ]);
+    if (controller.signal.aborted) return;
     lineup = state.lineup;
     results = state;
     const isFeatured = lineup.id === lineup.main_event.id;
@@ -364,7 +407,6 @@ async function showMatchup(url, historyAction = "replace") {
       ? "Today’s Main Event"
       : type + " · Matchup " + formatter.format(lineup.position + 1) + " of " + formatter.format(lineup.total);
     progress.classList.toggle("featured", isFeatured);
-    mainEvent.setAttribute("aria-current", String(isFeatured));
     matchupQuestion.textContent = lineup.question;
     lineup.people.forEach((person, slot) => {
       document.querySelector("#name-" + slot).textContent = person.name;
@@ -377,12 +419,11 @@ async function showMatchup(url, historyAction = "replace") {
       button.textContent = prompt;
       button.setAttribute("aria-label", prompt + " About " + person.name);
     });
-    if (!historyQueued && historyAction === "push") history.pushState(null, "", matchupAddress(lineup));
-    if (!historyQueued && historyAction === "replace") history.replaceState(null, "", matchupAddress(lineup));
+    history.replaceState(null, "", matchupAddress(lineup));
+    document.title = lineup.question + " | Impact Matchups";
     setVoteStatus(state.choice === null ? "" : "Your vote is recorded.", true);
-    catalogStatus.textContent = "";
-    homeView.hidden = true;
-    matchupView.hidden = false;
+    matchupPending.hidden = true;
+    matchupHeading.hidden = matchupContent.hidden = false;
     setMedia(lineup.people);
     changed = true;
     if (hadLineup) {
@@ -390,15 +431,20 @@ async function showMatchup(url, historyAction = "replace") {
       await preloadLineups(mediaController.signal);
     }
   } catch {
+    if (controller.signal.aborted) return;
     if (hadLineup) {
       setVoteStatus("Couldn’t load that matchup.");
       retry.hidden = false;
     } else {
-      catalogStatus.textContent = "Couldn’t load that matchup. Pick a question to try another.";
+      matchupLoadStatus.textContent = "Couldn’t load that matchup.";
+      retryMatchup.hidden = false;
+      matchupLoadStatus.focus({ preventScroll: true });
     }
   } finally {
     if (changed && !historyQueued) window.scrollTo(0, 0);
-    if (hadLineup && matchupView.classList.contains("fading")) await fadeMatchup(false);
+    if (historyQueued) matchupView.classList.remove("fading");
+    else if (hadLineup && matchupView.classList.contains("fading")) await fadeMatchup(false);
+    matchupLoad = null;
     loading = false;
     renderResults();
     if (changed && !historyQueued) {
@@ -418,7 +464,7 @@ function nextInRotation(offset) {
 
 function shareMatchup() {
   if (!lineup || loading || submitting) return;
-  shareLink.value = matchupAddress(lineup).href;
+  shareLink.value = new URL(matchupAddress(lineup), location.origin).href;
   document.querySelector("#share-matchup").textContent =
     lineup.people.map(person => person.name).join(" vs. ") + " · " + lineup.question;
   copyLink.textContent = "Copy matchup link";
@@ -464,67 +510,98 @@ previous.addEventListener("click", () => nextInRotation(-1));
 share.addEventListener("click", shareMatchup);
 copyLink.addEventListener("click", copyMatchupLink);
 retry.addEventListener("click", () => {
-  if (!lineup || status.textContent === "Couldn’t load that matchup.") showMatchup(loadUrl);
+  if (status.textContent === "Couldn’t load that matchup.") showMatchup(loadUrl);
   else refresh();
 });
+retryMatchup.addEventListener("click", () => showMatchup(loadUrl));
 
-function renderQuestions() {
-  const visible = catalog.filter(question => activeCategory === "All" || question.category === activeCategory);
-  questionsGrid.replaceChildren(...visible.map(question => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "question-option";
-    button.dataset.question = question.id;
-    button.setAttribute("aria-pressed", String(selectedQuestion?.id === question.id));
-    const category = document.createElement("span");
-    category.textContent = question.category;
-    const title = document.createElement("strong");
-    title.textContent = question.question;
-    button.append(category, title);
-    return button;
-  }));
+function syncQuestionControls() {
+  questionSearch.value = questionPreferences.search;
+  const career = questionPreferences.mode === "career";
+  modeOptions.querySelector('[value="career"]').checked = career;
+  modeOptions.querySelector('[value="random"]').checked = !career;
+  document.querySelector("#mode-help").textContent = career
+    ? "Both contenders have experience relevant to the question."
+    : "Contenders can come from any background.";
 }
 
-function renderCatalog() {
+function saveQuestionPreferences() {
+  history.replaceState({ ...history.state, questions: questionPreferences }, "");
+}
+
+function renderQuestions() {
+  const { category, search, mode } = questionPreferences;
+  const query = search.trim().toLocaleLowerCase();
+  const visible = catalog.filter(question =>
+    (category === "All" || question.category === category) && question.question.toLocaleLowerCase().includes(query),
+  );
+  const groups = new Map();
+  for (const question of visible) {
+    if (!groups.has(question.category)) {
+      const group = document.createElement("section");
+      const heading = document.createElement("h2");
+      const list = document.createElement("ul");
+      group.className = "question-group";
+      heading.textContent = question.category;
+      group.append(heading, list);
+      groups.set(question.category, group);
+    }
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    const arrow = document.createElement("span");
+    link.className = "question-option";
+    link.href = matchupAddress({ topic: question.id, mode });
+    link.dataset.route = "";
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = "→";
+    link.append(question.question, arrow);
+    item.append(link);
+    groups.get(question.category).querySelector("ul").append(item);
+  }
+  questionsGrid.replaceChildren(...groups.values());
+  for (const button of filters.children) {
+    button.setAttribute("aria-pressed", String(button.textContent === category));
+  }
+  const count = visible.length;
+  catalogStatus.textContent = count === 0 ? "No questions match. Try another search or category."
+    : count === 1 ? "1 question" : formatter.format(count) + " questions";
+}
+
+function renderCatalog(featured) {
   const categories = ["All", ...new Set(catalog.map(question => question.category))];
   filters.replaceChildren(...categories.map(category => {
     const button = document.createElement("button");
     button.type = "button";
     button.textContent = category;
-    button.setAttribute("aria-pressed", String(activeCategory === category));
     button.addEventListener("click", () => {
-      activeCategory = category;
-      for (const button of filters.children) {
-        button.setAttribute("aria-pressed", String(button.textContent === category));
-      }
+      questionPreferences.category = category;
+      saveQuestionPreferences();
       renderQuestions();
     });
     return button;
   }));
   document.querySelector("#daily-question").textContent = featured.question;
   document.querySelector("#daily-people").textContent = featured.people.join(" vs. ");
+  dailyCard.href = matchupAddress({ topic: featured.topic, pair: featured.pair, mode: "career" });
   dailyCard.hidden = false;
   renderQuestions();
 }
 
 async function loadCatalog() {
+  if (catalogLoading) return;
+  catalogLoading = true;
+  catalogStatus.textContent = "Loading questions…";
   catalogRetry.hidden = true;
   try {
     const data = await request("/api/questions");
     catalog = data.questions;
-    featured = data.main_event;
-    if (!catalogStatus.textContent.startsWith("Couldn’t load that matchup")) catalogStatus.textContent = "";
-    renderCatalog();
-    renderResults();
+    renderCatalog(data.main_event);
   } catch {
     catalogStatus.textContent = "Couldn’t load the questions.";
     catalogRetry.hidden = false;
+  } finally {
+    catalogLoading = false;
   }
-}
-
-function openDaily() {
-  if (!featured) return;
-  showMatchup(rotationUrl({ topic: featured.topic, pair: featured.pair, mode: "career" }), "push");
 }
 
 function openProfile(slot) {
@@ -548,42 +625,76 @@ function openProfile(slot) {
   profileDialog.showModal();
 }
 
-questionsGrid.addEventListener("click", event => {
-  const option = event.target.closest("[data-question]");
-  if (!option || loading || submitting) return;
-  selectedQuestion = catalog.find(question => question.id === option.dataset.question);
-  for (const button of questionsGrid.children) button.setAttribute("aria-pressed", String(button === option));
-  document.querySelector("#selected-question").textContent = selectedQuestion.question;
-  selection.hidden = false;
-  selection.querySelector("input:checked").focus({ preventScroll: true });
-  selection.scrollIntoView({ block: "nearest", behavior: reducedMotion.matches ? "instant" : "smooth" });
+questionSearch.addEventListener("input", () => {
+  questionPreferences.search = questionSearch.value;
+  saveQuestionPreferences();
+  if (catalog) renderQuestions();
 });
-startMatchup.addEventListener("click", () => {
-  if (!selectedQuestion) return;
-  const mode = selection.querySelector("input:checked").value;
-  showMatchup(rotationUrl({ topic: selectedQuestion.id, mode }), "push");
+modeOptions.addEventListener("change", event => {
+  questionPreferences.mode = event.target.value;
+  saveQuestionPreferences();
+  syncQuestionControls();
+  if (catalog) renderQuestions();
 });
-changeQuestion.addEventListener("click", () => {
-  goHome();
-  (selection.hidden ? document.querySelector(".question-option") : startMatchup)?.focus();
-});
-document.querySelector("#brand").addEventListener("click", event => {
-  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+document.addEventListener("click", event => {
+  const link = event.target.closest("a[data-route]");
+  if (!link || event.defaultPrevented || event.button !== 0
+    || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  if (!loading && !submitting) {
-    goHome();
-    window.scrollTo(0, 0);
-  }
+  if (link.href === location.href) return;
+  if (currentView === questionsView) saveQuestionPreferences();
+  history.pushState(null, "", link.href);
+  window.scrollTo(0, 0);
+  syncLocation(true);
 });
 profileButtons.forEach((button, slot) => button.addEventListener("click", () => openProfile(slot)));
 catalogRetry.addEventListener("click", loadCatalog);
-mainEvent.addEventListener("click", () => {
-  if (homeView.hidden) openDaily();
-  else dailyCard.focus();
-});
-dailyCard.addEventListener("click", openDaily);
-window.addEventListener("popstate", syncLocation);
+window.addEventListener("popstate", () => syncLocation(true));
 
-loadCatalog();
+function wireDemo() {
+  const perspective = document.querySelector("#demo-perspective");
+  const card = document.querySelector("#demo-card");
+  const choices = [...card.querySelectorAll("[data-demo-choice]")];
+  const finePointer = matchMedia("(hover: hover) and (pointer: fine)");
+  let tiltFrame = 0;
+  perspective.addEventListener("pointermove", event => {
+    if (reducedMotion.matches || !finePointer.matches || event.pointerType === "touch") return;
+    cancelAnimationFrame(tiltFrame);
+    tiltFrame = requestAnimationFrame(() => {
+      const bounds = perspective.getBoundingClientRect();
+      const x = (event.clientX - bounds.left) / bounds.width - .5;
+      const y = (event.clientY - bounds.top) / bounds.height - .5;
+      card.style.setProperty("--tilt-y", Math.max(-6, Math.min(6, 12 * x)) + "deg");
+      card.style.setProperty("--tilt-x", Math.max(-6, Math.min(6, -12 * y)) + "deg");
+    });
+  }, { passive: true });
+  perspective.addEventListener("pointerleave", () => {
+    cancelAnimationFrame(tiltFrame);
+    card.style.removeProperty("--tilt-x");
+    card.style.removeProperty("--tilt-y");
+  });
+  choices.forEach((button, index) => button.addEventListener("click", () => {
+    card.dataset.picked = index;
+    const counts = [44, 55];
+    counts[index] += 1;
+    const [left, right] = percentagesFor(counts);
+    choices.forEach((choice, slot) => choice.setAttribute("aria-pressed", String(slot === index)));
+    document.querySelector("#demo-percent-0").textContent = left + "%";
+    document.querySelector("#demo-percent-1").textContent = right + "%";
+    document.querySelector("#demo-caption").textContent = "Demo result · AI likenesses";
+    document.querySelector("#demo-status").textContent =
+      "Demo result. Vincent van Gogh " + left + " percent. Michael Jackson " + right + " percent.";
+  }));
+
+  const rules = document.querySelector(".home-rules");
+  const observer = new IntersectionObserver(entries => {
+    if (!entries[0].isIntersecting) return;
+    rules.classList.add("revealed");
+    observer.disconnect();
+  }, { threshold: .18 });
+  observer.observe(rules);
+}
+
+wireDemo();
 syncLocation();
 setInterval(() => { if (!document.hidden) refresh(); }, 5000);

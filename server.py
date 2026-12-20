@@ -89,6 +89,11 @@ class VotingHandler(SimpleHTTPRequestHandler):
         self.send_header("X-Content-Type-Options", "nosniff")
         super().end_headers()
 
+    def translate_path(self, path):
+        if urlsplit(path).path.rstrip("/") in {"/questions", "/matchups"}:
+            path = "/index.html"
+        return super().translate_path(path)
+
     def voter(self):
         try:
             cookie = SimpleCookie(self.headers.get("Cookie", ""))
