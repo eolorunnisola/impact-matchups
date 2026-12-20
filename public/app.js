@@ -68,13 +68,14 @@ function renderTallies(counts, percentages, hasResults) {
 function renderResults(animateFrom) {
   const counts = results?.counts ?? [0, 0];
   const percentages = percentagesFor(counts);
-  const hasVoted = Boolean(results && results.choice !== null);
+  const votingAvailable = Boolean(results && results.voting_available !== false);
+  const hasVoted = votingAvailable && results.choice !== null;
   cancelAnimationFrame(revealFrame);
   revealFrame = 0;
   tallyLabel.textContent = hasVoted ? "Vote recorded" : "Community vote";
   voteButtons.forEach((button, index) => {
     button.hidden = hasVoted;
-    button.disabled = loading || !results || submitting || hasVoted;
+    button.disabled = loading || !votingAvailable || submitting || hasVoted;
     button.textContent = "Vote " + (lineup?.people[index].name ?? "…");
     resultRows[index].hidden = !hasVoted;
     document.querySelector("#your-vote-" + index).hidden = results?.choice !== index;
@@ -89,7 +90,7 @@ function renderResults(animateFrom) {
     button.disabled = loading || submitting || !lineup?.people[index].bio;
   });
   if (!animateFrom || reducedMotion.matches) {
-    renderTallies(counts, percentages, Boolean(results));
+    renderTallies(counts, percentages, votingAvailable);
     return;
   }
 
@@ -140,7 +141,7 @@ async function refresh() {
 }
 
 async function submitVote(choice) {
-  if (loading || !results || submitting || results.choice !== null) return;
+  if (loading || !results || results.voting_available === false || submitting || results.choice !== null) return;
   const moveFocus = document.activeElement === voteButtons[choice];
   pendingRead?.abort();
   pendingRead = null;

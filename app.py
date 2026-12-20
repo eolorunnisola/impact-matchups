@@ -27,14 +27,14 @@ def state(matchup, choice=None, lineup=None):
     voter, fresh = voter_id(request.cookies.get(COOKIE))
     database_url = os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL")
     if ON_VERCEL and not database_url:
-        return {"error": "Vote storage is unavailable."}, 503
+        return storage_unavailable(choice, lineup)
 
     if database_url:
         try:
             payload = postgres_state(database_url, matchup, voter, choice)
         except psycopg.Error as error:
             app.logger.error("Vote storage error: %s", type(error).__name__)
-            return {"error": "Vote storage is temporarily unavailable."}, 503
+            return storage_unavailable(choice, lineup)
     else:
         initialize(LOCAL_VOTES)
         payload = sqlite_state(LOCAL_VOTES, matchup, voter, choice)
@@ -45,6 +45,15 @@ def state(matchup, choice=None, lineup=None):
         response.set_cookie(COOKIE, voter, max_age=31536000, httponly=True,
                             secure=ON_VERCEL or request.is_secure, samesite="Lax")
     return response
+
+
+def storage_unavailable(choice, lineup):
+    if choice is not None:
+        return {"error": "Vote storage is temporarily unavailable."}, 503
+    payload = {"counts": None, "choice": None, "voting_available": False}
+    if lineup is not None:
+        payload["lineup"] = lineup
+    return payload
 
 
 @app.get("/api/questions")
