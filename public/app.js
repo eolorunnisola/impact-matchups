@@ -50,6 +50,7 @@ let mediaController;
 let revealFrame = 0;
 let questionGroups;
 let catalogLoading = false;
+let directoryFade;
 let historyQueued = false;
 let currentView;
 
@@ -331,6 +332,7 @@ function stopMatchup() {
 function activateView(view) {
   if (currentView === view) return;
   if (currentView === matchupView) stopMatchup();
+  if (currentView === questionsView) cancelDirectoryFade();
   currentView = view;
   for (const element of [homeView, questionsView, matchupView]) element.hidden = element !== view;
   homeView.classList.toggle("entering", view === homeView);
@@ -361,10 +363,14 @@ function syncLocation(moveFocus = false) {
     history.replaceState(null, "", path);
   }
   if (path === "/questions") {
+    const fade = currentView === questionsView;
     activateView(questionsView);
-    if (questionGroups) renderDirectory();
-    else loadCatalog();
-    if (moveFocus) questionsTitle.focus({ preventScroll: true });
+    if (questionGroups) {
+      showDirectoryStep({ fade, moveFocus });
+    } else {
+      loadCatalog();
+      if (moveFocus) questionsTitle.focus({ preventScroll: true });
+    }
     return;
   }
   activateView(homeView);
@@ -522,10 +528,42 @@ retry.addEventListener("click", () => {
 retryMatchup.addEventListener("click", () => showMatchup(loadUrl));
 
 function openQuestionStep(category, mode) {
+  if (questionsView.inert) return;
   history.pushState({ questions: { category, mode } }, "");
+  showDirectoryStep({ fade: true, moveFocus: true, scrollToTop: true });
+}
+
+function cancelDirectoryFade() {
+  directoryFade?.cancel();
+  directoryFade = null;
+  questionsView.inert = false;
+}
+
+async function showDirectoryStep({ fade, moveFocus, scrollToTop = false }) {
+  const animate = fade && !reducedMotion.matches && typeof questionsView.animate === "function";
+  const opacity = animate ? Number(getComputedStyle(questionsView).opacity) : 1;
+  cancelDirectoryFade();
+  if (animate && opacity > 0) {
+    const outgoing = questionsView.animate({ opacity: [opacity, 0] }, {
+      duration: 135, easing: "ease-in", fill: "forwards",
+    });
+    questionsView.inert = true;
+    directoryFade = outgoing;
+    try {
+      await outgoing.finished;
+    } catch {
+      return;
+    }
+    if (directoryFade !== outgoing) return;
+  }
+
   renderDirectory();
-  window.scrollTo(0, 0);
-  questionsTitle.focus({ preventScroll: true });
+  cancelDirectoryFade();
+  if (scrollToTop) window.scrollTo(0, 0);
+  if (animate && !reducedMotion.matches) {
+    directoryFade = questionsView.animate({ opacity: [0, 1] }, { duration: 205, easing: "ease-out" });
+  }
+  if (moveFocus) questionsTitle.focus({ preventScroll: true });
 }
 
 function renderDirectory() {
@@ -646,6 +684,9 @@ document.addEventListener("click", event => {
 profileButtons.forEach((button, slot) => button.addEventListener("click", () => openProfile(slot)));
 catalogRetry.addEventListener("click", loadCatalog);
 window.addEventListener("popstate", () => syncLocation(true));
+reducedMotion.addEventListener("change", event => {
+  if (event.matches) directoryFade?.finish();
+});
 
 function wireDemo() {
   const perspective = document.querySelector("#demo-perspective");
