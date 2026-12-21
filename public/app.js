@@ -784,7 +784,8 @@ async function loadCatalog() {
 function openProfile(slot) {
   const person = lineup?.people[slot];
   if (!person?.bio) return;
-  document.querySelector("#profile-topic").textContent = lineup.question;
+  document.querySelector("#profile-topic").textContent = person.career_match === false
+    ? "Career highlights" : lineup.question;
   document.querySelector("#profile-name").textContent = person.name;
   document.querySelector("#profile-role").textContent = person.field;
   document.querySelector("#profile-copy").textContent = person.bio.join(" ");

@@ -1,8 +1,17 @@
 [
   {
+    "id": "aura",
+    "category": "Presence",
+    "question": "Who has more aura?",
+    "evidence": "presence",
+    "angle": "Think about whose presence would stay with you longer.",
+    "hypothetical": "This one's about the presence you remember after the moment is over."
+  },
+  {
     "id": "aura-first",
     "category": "Presence",
-    "question": "Who has more aura before they even say a word?",
+    "question": "Who has more aura?",
+    "listed": false,
     "evidence": "presence",
     "angle": "Look at what happens before either person speaks.",
     "hypothetical": "The question is whether their entrance alone would hold the room."
@@ -126,14 +135,6 @@
     "evidence": "dance",
     "angle": "Look at control, timing, and how they make a move their own.",
     "hypothetical": "Picture each person moving to the same beat."
-  },
-  {
-    "id": "aura",
-    "category": "Presence",
-    "question": "Who has more aura?",
-    "evidence": "presence",
-    "angle": "Think about whose presence would stay with you longer.",
-    "hypothetical": "This one's about the presence you remember after the moment is over."
   },
   {
     "id": "better-fashion",

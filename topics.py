@@ -40,11 +40,14 @@ class TopicMatchups:
         people = load(root / "roster.json")
         research = load(root / "career-profiles.json")
         self.profiles = research["profiles"]
+        self.general_bios = load(root / "general-bios.json")
         self.people = {person["id"]: person for person in people + research["additions"]}
         if len(self.people) != len(people) + len(research["additions"]):
             raise ValueError("Duplicate entrant ID in the question roster")
         if not self.profiles.keys() <= self.people.keys():
             raise ValueError("A career profile references a missing entrant")
+        if not self.general_bios.keys() <= self.people.keys():
+            raise ValueError("A general bio references a missing entrant")
 
         self.media = root / "public" / "media" / "people"
         media_index = root / "media-index.json"
@@ -100,20 +103,16 @@ class TopicMatchups:
             bio = exact or [profile["intro"], fact["detail"], question["angle"]]
             return {**person, "bio": bio, "source": fact["source"], "career_match": True}
 
-        intro = profile["intro"] if profile else self.roster_intro(person)
-        bio = [
-            intro,
-            question["hypothetical"],
-            "This profile has no career evidence for that comparison, so it’s a what-if.",
-        ]
-        return {**person, "bio": bio, "source": None, "career_match": False}
+        return {**person, "bio": self.general_bio(person_id, profile),
+                "source": None, "career_match": False}
 
-    @staticmethod
-    def roster_intro(person):
-        field = person["field"]
-        if "," in field or "&" in field or "Stars" in field:
-            return f"{person['name']} appears in the roster’s {field.lower()} group."
-        return f"{person['name']} comes to this matchup from the world of {field.lower()}."
+    def general_bio(self, person_id, profile):
+        if person_id in self.general_bios:
+            return self.general_bios[person_id]
+        if profile:
+            details = dict.fromkeys(fact["detail"] for fact in profile["evidence"].values())
+            return [profile["intro"], *details][:3]
+        return None
 
     def main_event(self, day, start):
         if not self.daily:
@@ -136,7 +135,7 @@ class TopicMatchups:
                 "career_available": bool(self.career[question["id"]].pairs),
             }
             for question in self.questions.values()
-            if self.everyone.pairs
+            if question.get("listed", True) and self.everyone.pairs
         ]
 
     def lineup(self, params, featured):
