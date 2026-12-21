@@ -160,6 +160,622 @@
       "field": "Rap, melodic vocals and streetwear",
       "side": "ensemble",
       "entry": "restored"
+    },
+    {
+      "id": "203-nelson-mandela",
+      "name": "Nelson Mandela",
+      "field": "Civil rights and South African politics",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "204-martin-luther-king-jr",
+      "name": "Martin Luther King Jr.",
+      "field": "Civil rights",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "205-mahatma-gandhi",
+      "name": "Mahatma Gandhi",
+      "field": "Indian independence",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "206-princess-diana",
+      "name": "Princess Diana",
+      "field": "Royalty and humanitarian work",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "207-queen-elizabeth-ii",
+      "name": "Queen Elizabeth II",
+      "field": "British monarchy",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "208-abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "field": "U.S. politics",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "209-john-f-kennedy",
+      "name": "John F. Kennedy",
+      "field": "U.S. politics",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "211-volodymyr-zelenskyy",
+      "name": "Volodymyr Zelenskyy",
+      "field": "Ukrainian politics and television",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "212-imran-khan",
+      "name": "Imran Khan",
+      "field": "Cricket and Pakistani politics",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "214-winston-churchill",
+      "name": "Winston Churchill",
+      "field": "British politics",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "215-rosa-parks",
+      "name": "Rosa Parks",
+      "field": "Civil rights",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "216-malcolm-x",
+      "name": "Malcolm X",
+      "field": "Civil rights and public speaking",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "217-pope-francis",
+      "name": "Pope Francis",
+      "field": "Catholic leadership",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "218-malala-yousafzai",
+      "name": "Malala Yousafzai",
+      "field": "Education advocacy",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "219-greta-thunberg",
+      "name": "Greta Thunberg",
+      "field": "Climate activism",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "221-serena-williams",
+      "name": "Serena Williams",
+      "field": "Tennis",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "222-muhammad-ali",
+      "name": "Muhammad Ali",
+      "field": "Boxing",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "223-mike-tyson",
+      "name": "Mike Tyson",
+      "field": "Boxing",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "224-zinedine-zidane",
+      "name": "Zinedine Zidane",
+      "field": "Soccer",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "225-simone-biles",
+      "name": "Simone Biles",
+      "field": "Gymnastics",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "226-tom-brady",
+      "name": "Tom Brady",
+      "field": "American football",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "228-roger-federer",
+      "name": "Roger Federer",
+      "field": "Tennis",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "229-rafael-nadal",
+      "name": "Rafael Nadal",
+      "field": "Tennis",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "230-pele",
+      "name": "Pelé",
+      "field": "Soccer",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "231-diego-maradona",
+      "name": "Diego Maradona",
+      "field": "Soccer",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "232-michael-phelps",
+      "name": "Michael Phelps",
+      "field": "Swimming",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "233-conor-mcgregor",
+      "name": "Conor McGregor",
+      "field": "Mixed martial arts",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "234-alex-morgan",
+      "name": "Alex Morgan",
+      "field": "Soccer",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "235-patrick-mahomes",
+      "name": "Patrick Mahomes",
+      "field": "American football",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "237-manny-pacquiao",
+      "name": "Manny Pacquiao",
+      "field": "Boxing",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "238-sachin-tendulkar",
+      "name": "Sachin Tendulkar",
+      "field": "Cricket",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "239-naomi-osaka",
+      "name": "Naomi Osaka",
+      "field": "Tennis",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "240-khabib-nurmagomedov",
+      "name": "Khabib Nurmagomedov",
+      "field": "Mixed martial arts",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "241-megan-thee-stallion",
+      "name": "Megan Thee Stallion",
+      "field": "Hip-hop",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "242-eminem",
+      "name": "Eminem",
+      "field": "Hip-hop",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "243-the-weeknd",
+      "name": "The Weeknd",
+      "field": "Pop and R&B",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "244-tupac-shakur",
+      "name": "Tupac Shakur",
+      "field": "Hip-hop and acting",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "245-lady-gaga",
+      "name": "Lady Gaga",
+      "field": "Pop and film",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "246-adele",
+      "name": "Adele",
+      "field": "Pop and soul",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "247-bruno-mars",
+      "name": "Bruno Mars",
+      "field": "Pop and funk",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "248-sabrina-carpenter",
+      "name": "Sabrina Carpenter",
+      "field": "Pop",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "249-olivia-rodrigo",
+      "name": "Olivia Rodrigo",
+      "field": "Pop and rock",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "250-sza",
+      "name": "SZA",
+      "field": "R&B",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "251-elvis-presley",
+      "name": "Elvis Presley",
+      "field": "Rock and pop",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "252-bob-marley",
+      "name": "Bob Marley",
+      "field": "Reggae",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "253-madonna",
+      "name": "Madonna",
+      "field": "Pop and performance",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "254-ed-sheeran",
+      "name": "Ed Sheeran",
+      "field": "Pop songwriting",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "255-travis-scott",
+      "name": "Travis Scott",
+      "field": "Hip-hop",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "256-harry-styles",
+      "name": "Harry Styles",
+      "field": "Pop and fashion",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "257-ozzy-osbourne",
+      "name": "Ozzy Osbourne",
+      "field": "Heavy metal",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "258-john-lennon",
+      "name": "John Lennon",
+      "field": "Rock songwriting",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "259-paul-mccartney",
+      "name": "Paul McCartney",
+      "field": "Rock and pop",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "260-post-malone",
+      "name": "Post Malone",
+      "field": "Pop, hip-hop, and country",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "261-chappell-roan",
+      "name": "Chappell Roan",
+      "field": "Pop and performance",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "264-tom-cruise",
+      "name": "Tom Cruise",
+      "field": "Film acting and stunt performance",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "265-keanu-reeves",
+      "name": "Keanu Reeves",
+      "field": "Action cinema",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "266-shah-rukh-khan",
+      "name": "Shah Rukh Khan",
+      "field": "Hindi cinema",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "267-adam-sandler",
+      "name": "Adam Sandler",
+      "field": "Comedy and film",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "268-margot-robbie",
+      "name": "Margot Robbie",
+      "field": "Film acting and producing",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "269-timothee-chalamet",
+      "name": "Timothée Chalamet",
+      "field": "Film acting",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "270-jenna-ortega",
+      "name": "Jenna Ortega",
+      "field": "Film and television",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "273-pedro-pascal",
+      "name": "Pedro Pascal",
+      "field": "Film and television",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "274-johnny-depp",
+      "name": "Johnny Depp",
+      "field": "Film acting",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "275-emma-watson",
+      "name": "Emma Watson",
+      "field": "Film acting and advocacy",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "277-bruce-lee",
+      "name": "Bruce Lee",
+      "field": "Martial arts and film",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "278-oprah-winfrey",
+      "name": "Oprah Winfrey",
+      "field": "Television and media entrepreneurship",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "279-rowan-atkinson",
+      "name": "Rowan Atkinson",
+      "field": "Comedy performance",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "280-john-cena",
+      "name": "John Cena",
+      "field": "Professional wrestling and film",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "281-arnold-schwarzenegger",
+      "name": "Arnold Schwarzenegger",
+      "field": "Bodybuilding, film, and politics",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "282-albert-einstein",
+      "name": "Albert Einstein",
+      "field": "Physics",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "283-steve-jobs",
+      "name": "Steve Jobs",
+      "field": "Technology entrepreneurship",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "284-bill-gates",
+      "name": "Bill Gates",
+      "field": "Technology and philanthropy",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "285-nikola-tesla",
+      "name": "Nikola Tesla",
+      "field": "Electrical engineering",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "286-walt-disney",
+      "name": "Walt Disney",
+      "field": "Animation and entertainment",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "287-stephen-hawking",
+      "name": "Stephen Hawking",
+      "field": "Physics and science writing",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "288-j-robert-oppenheimer",
+      "name": "J. Robert Oppenheimer",
+      "field": "Physics",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "289-marie-curie",
+      "name": "Marie Curie",
+      "field": "Chemistry and physics",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "290-warren-buffett",
+      "name": "Warren Buffett",
+      "field": "Investing",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "291-thomas-edison",
+      "name": "Thomas Edison",
+      "field": "Invention and business",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "292-neil-armstrong",
+      "name": "Neil Armstrong",
+      "field": "Spaceflight",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "293-jack-ma",
+      "name": "Jack Ma",
+      "field": "Technology entrepreneurship",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "294-jane-goodall",
+      "name": "Jane Goodall",
+      "field": "Primatology and conservation",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "295-frida-kahlo",
+      "name": "Frida Kahlo",
+      "field": "Painting",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "296-pablo-picasso",
+      "name": "Pablo Picasso",
+      "field": "Painting and sculpture",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "297-coco-chanel",
+      "name": "Coco Chanel",
+      "field": "Fashion design",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "298-salvador-dali",
+      "name": "Salvador Dalí",
+      "field": "Surrealist art",
+      "side": "right",
+      "entry": "new"
+    },
+    {
+      "id": "299-virgil-abloh",
+      "name": "Virgil Abloh",
+      "field": "Fashion design",
+      "side": "left",
+      "entry": "new"
+    },
+    {
+      "id": "300-jean-michel-basquiat",
+      "name": "Jean-Michel Basquiat",
+      "field": "Painting",
+      "side": "right",
+      "entry": "new"
     }
   ],
   "profiles": {
@@ -952,6 +1568,1326 @@
         "party": {
           "detail": "“Say So” is her disco-pop pick for a room that needs a beat.",
           "source": "https://www.grammy.com/news/doja-cat-goes-futuristic-say-so-performance-2021-grammy-awards-show/"
+        }
+      }
+    },
+    "203-nelson-mandela": {
+      "field": "Civil rights and South African politics",
+      "pronoun": "he",
+      "intro": "Nelson Mandela helped lead the struggle against apartheid and became South Africa’s president.",
+      "evidence": {
+        "presence": {
+          "detail": "At the 1995 Rugby World Cup final he wore the Springboks jersey, a gesture of unity in a newly democratic country.",
+          "source": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        },
+        "peak": {
+          "detail": "At the 1995 Rugby World Cup final he wore the Springboks jersey, a gesture of unity in a newly democratic country.",
+          "source": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        }
+      }
+    },
+    "204-martin-luther-king-jr": {
+      "field": "Civil rights",
+      "pronoun": "he",
+      "intro": "Martin Luther King Jr. was a Baptist minister and a leader of the U.S. civil rights movement.",
+      "evidence": {
+        "presence": {
+          "detail": "His address at the 1963 March on Washington tied the case for civil rights to a vision a huge crowd could immediately picture.",
+          "source": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+        },
+        "peak": {
+          "detail": "His address at the 1963 March on Washington tied the case for civil rights to a vision a huge crowd could immediately picture.",
+          "source": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+        }
+      }
+    },
+    "205-mahatma-gandhi": {
+      "field": "Indian independence",
+      "pronoun": "he",
+      "intro": "Mahatma Gandhi helped lead India’s independence movement through nonviolent civil resistance.",
+      "evidence": {
+        "presence": {
+          "detail": "During the 1930 Salt March, a simple act of making salt became a public challenge to British rule.",
+          "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+        },
+        "peak": {
+          "detail": "During the 1930 Salt March, a simple act of making salt became a public challenge to British rule.",
+          "source": "https://en.wikipedia.org/wiki/Mahatma_Gandhi"
+        }
+      }
+    },
+    "206-princess-diana": {
+      "field": "Royalty and humanitarian work",
+      "pronoun": "she",
+      "intro": "Princess Diana used her public platform to draw attention to issues including HIV and landmines.",
+      "evidence": {
+        "style": {
+          "detail": "Her off-duty cycling shorts and oversized sweatshirt became a recognizable look alongside her formal royal wardrobe.",
+          "source": "https://en.wikipedia.org/wiki/Diana%2C_Princess_of_Wales"
+        },
+        "signature": {
+          "detail": "Her off-duty cycling shorts and oversized sweatshirt became a recognizable look alongside her formal royal wardrobe.",
+          "source": "https://en.wikipedia.org/wiki/Diana%2C_Princess_of_Wales"
+        }
+      }
+    },
+    "207-queen-elizabeth-ii": {
+      "field": "British monarchy",
+      "pronoun": "she",
+      "intro": "Elizabeth II reigned as queen from 1952 to 2022.",
+      "evidence": {
+        "style": {
+          "detail": "Her brightly colored coats and matching hats made her easy to spot at public engagements.",
+          "source": "https://en.wikipedia.org/wiki/Elizabeth_II"
+        },
+        "signature": {
+          "detail": "Her brightly colored coats and matching hats made her easy to spot at public engagements.",
+          "source": "https://en.wikipedia.org/wiki/Elizabeth_II"
+        }
+      }
+    },
+    "208-abraham-lincoln": {
+      "field": "U.S. politics",
+      "pronoun": "he",
+      "intro": "Abraham Lincoln led the United States through the Civil War and issued the Emancipation Proclamation.",
+      "evidence": {
+        "signature": {
+          "detail": "His tall stovepipe hat and beard became defining features of his public image.",
+          "source": "https://en.wikipedia.org/wiki/Abraham_Lincoln"
+        }
+      }
+    },
+    "209-john-f-kennedy": {
+      "field": "U.S. politics",
+      "pronoun": "he",
+      "intro": "John F. Kennedy was the 35th U.S. president and set the goal of landing Americans on the Moon.",
+      "evidence": {
+        "presence": {
+          "detail": "His 1961 inaugural address gave his short presidency one of its most recognizable public moments.",
+          "source": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+        },
+        "peak": {
+          "detail": "His 1961 inaugural address gave his short presidency one of its most recognizable public moments.",
+          "source": "https://en.wikipedia.org/wiki/John_F._Kennedy"
+        }
+      }
+    },
+    "211-volodymyr-zelenskyy": {
+      "field": "Ukrainian politics and television",
+      "pronoun": "he",
+      "intro": "Volodymyr Zelenskyy went from starring in Ukrainian television to becoming Ukraine’s president.",
+      "evidence": {
+        "presence": {
+          "detail": "In February 2022 he filmed himself and other officials outdoors in Kyiv to show that they had stayed in the capital.",
+          "source": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy"
+        }
+      }
+    },
+    "212-imran-khan": {
+      "field": "Cricket and Pakistani politics",
+      "pronoun": "he",
+      "intro": "Imran Khan captained Pakistan’s cricket team before becoming the country’s prime minister.",
+      "evidence": {
+        "peak": {
+          "detail": "Pakistan recovered from a difficult start to the 1992 Cricket World Cup and won the tournament under his captaincy.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        },
+        "comeback": {
+          "detail": "Pakistan recovered from a difficult start to the 1992 Cricket World Cup and won the tournament under his captaincy.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        }
+      }
+    },
+    "214-winston-churchill": {
+      "field": "British politics",
+      "pronoun": "he",
+      "intro": "Winston Churchill led Britain as prime minister during most of the Second World War.",
+      "evidence": {
+        "presence": {
+          "detail": "His 1940 wartime speeches helped define the public tone of Britain’s resistance.",
+          "source": "https://en.wikipedia.org/wiki/Winston_Churchill"
+        },
+        "peak": {
+          "detail": "His 1940 wartime speeches helped define the public tone of Britain’s resistance.",
+          "source": "https://en.wikipedia.org/wiki/Winston_Churchill"
+        }
+      }
+    },
+    "215-rosa-parks": {
+      "field": "Civil rights",
+      "pronoun": "she",
+      "intro": "Rosa Parks was a civil rights organizer whose arrest helped set off the Montgomery bus boycott.",
+      "evidence": {
+        "presence": {
+          "detail": "Her refusal to give up her seat in December 1955 became a clear and recognizable symbol of resistance to segregation.",
+          "source": "https://en.wikipedia.org/wiki/Rosa_Parks"
+        }
+      }
+    },
+    "216-malcolm-x": {
+      "field": "Civil rights and public speaking",
+      "pronoun": "he",
+      "intro": "Malcolm X was a public speaker and activist who became a leading voice on Black self-determination.",
+      "evidence": {
+        "presence": {
+          "detail": "His “The Ballot or the Bullet” speech pressed his audience to think about political power and how to use it.",
+          "source": "https://en.wikipedia.org/wiki/Malcolm_X"
+        }
+      }
+    },
+    "217-pope-francis": {
+      "field": "Catholic leadership",
+      "pronoun": "he",
+      "intro": "Pope Francis was an Argentine Jesuit who became the first pope from Latin America.",
+      "evidence": {
+        "signature": {
+          "detail": "He often wore a simple white cassock and a plain pectoral cross at public appearances.",
+          "source": "https://en.wikipedia.org/wiki/Pope_Francis"
+        }
+      }
+    },
+    "218-malala-yousafzai": {
+      "field": "Education advocacy",
+      "pronoun": "she",
+      "intro": "Malala Yousafzai became a global advocate for girls’ access to education.",
+      "evidence": {
+        "comeback": {
+          "detail": "She survived an attack in 2012 and returned to advocacy, addressing the United Nations the following year.",
+          "source": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/facts/"
+        },
+        "presence": {
+          "detail": "She survived an attack in 2012 and returned to advocacy, addressing the United Nations the following year.",
+          "source": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/facts/"
+        }
+      }
+    },
+    "219-greta-thunberg": {
+      "field": "Climate activism",
+      "pronoun": "she",
+      "intro": "Greta Thunberg started a school strike in Sweden that helped inspire an international youth climate movement.",
+      "evidence": {
+        "presence": {
+          "detail": "Her direct address to world leaders at the 2019 UN Climate Action Summit drew attention far beyond the room.",
+          "source": "https://en.wikipedia.org/wiki/Greta_Thunberg"
+        }
+      }
+    },
+    "221-serena-williams": {
+      "field": "Tennis",
+      "pronoun": "she",
+      "intro": "Serena Williams won 23 Grand Slam singles titles and helped reshape women’s tennis.",
+      "evidence": {
+        "comeback": {
+          "detail": "She returned to tour competition after giving birth and reached four more Grand Slam singles finals.",
+          "source": "https://en.wikipedia.org/wiki/Serena_Williams"
+        }
+      }
+    },
+    "222-muhammad-ali": {
+      "field": "Boxing",
+      "pronoun": "he",
+      "intro": "Muhammad Ali was a heavyweight champion whose public voice was as recognizable as his boxing style.",
+      "evidence": {
+        "comeback": {
+          "detail": "He regained the heavyweight title against George Foreman in 1974 after entering the fight as the underdog.",
+          "source": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+        },
+        "peak": {
+          "detail": "He regained the heavyweight title against George Foreman in 1974 after entering the fight as the underdog.",
+          "source": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+        }
+      }
+    },
+    "223-mike-tyson": {
+      "field": "Boxing",
+      "pronoun": "he",
+      "intro": "Mike Tyson became heavyweight champion at 20 with a pressure style built around explosive punches.",
+      "evidence": {
+        "presence": {
+          "detail": "His rapid rise in the 1980s made the opening moments of his fights feel decisive.",
+          "source": "https://en.wikipedia.org/wiki/Mike_Tyson"
+        },
+        "peak": {
+          "detail": "His rapid rise in the 1980s made the opening moments of his fights feel decisive.",
+          "source": "https://en.wikipedia.org/wiki/Mike_Tyson"
+        }
+      }
+    },
+    "224-zinedine-zidane": {
+      "field": "Soccer",
+      "pronoun": "he",
+      "intro": "Zinedine Zidane was a French midfielder known for his control and composure on the ball.",
+      "evidence": {
+        "peak": {
+          "detail": "He headed in two goals in the 1998 World Cup final as France beat Brazil for its first title.",
+          "source": "https://www.fifa.com/en/articles/zinedine-zidane-headers-1998-final"
+        }
+      }
+    },
+    "225-simone-biles": {
+      "field": "Gymnastics",
+      "pronoun": "she",
+      "intro": "Simone Biles redefined the difficulty of women’s artistic gymnastics with several skills named for her.",
+      "evidence": {
+        "comeback": {
+          "detail": "After withdrawing from several events at the Tokyo Olympics, she returned to win the individual all-around at Paris 2024.",
+          "source": "https://en.wikipedia.org/wiki/Simone_Biles"
+        },
+        "peak": {
+          "detail": "After withdrawing from several events at the Tokyo Olympics, she returned to win the individual all-around at Paris 2024.",
+          "source": "https://en.wikipedia.org/wiki/Simone_Biles"
+        }
+      }
+    },
+    "226-tom-brady": {
+      "field": "American football",
+      "pronoun": "he",
+      "intro": "Tom Brady won seven Super Bowls over a quarterback career with New England and Tampa Bay.",
+      "evidence": {
+        "comeback": {
+          "detail": "He helped New England erase a 28–3 deficit and win Super Bowl LI in overtime.",
+          "source": "https://en.wikipedia.org/wiki/Tom_Brady"
+        }
+      }
+    },
+    "228-roger-federer": {
+      "field": "Tennis",
+      "pronoun": "he",
+      "intro": "Roger Federer won 20 major singles titles and was known for his smooth movement and attacking variety.",
+      "evidence": {
+        "comeback": {
+          "detail": "He came back from a lengthy knee-related layoff to win the 2017 Australian Open against Rafael Nadal.",
+          "source": "https://en.wikipedia.org/wiki/Roger_Federer"
+        }
+      }
+    },
+    "229-rafael-nadal": {
+      "field": "Tennis",
+      "pronoun": "he",
+      "intro": "Rafael Nadal built a career around heavy topspin, defense, and extraordinary results on clay.",
+      "evidence": {
+        "comeback": {
+          "detail": "At the 2022 Australian Open, he came back from two sets down in the final to win the title.",
+          "source": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+        },
+        "peak": {
+          "detail": "At the 2022 Australian Open, he came back from two sets down in the final to win the title.",
+          "source": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+        }
+      }
+    },
+    "230-pele": {
+      "field": "Soccer",
+      "pronoun": "he",
+      "intro": "Pelé helped make Brazilian football recognizable around the world.",
+      "evidence": {
+        "peak": {
+          "detail": "He scored twice in the 1958 World Cup final at 17 and went on to be part of three title-winning Brazil squads.",
+          "source": "https://inside.fifa.com/organisation/president/news/fifa-president-pays-tribute-to-pele-one-year-on-from-his-passing"
+        }
+      }
+    },
+    "231-diego-maradona": {
+      "field": "Soccer",
+      "pronoun": "he",
+      "intro": "Diego Maradona was an Argentine playmaker renowned for control in tight spaces.",
+      "evidence": {
+        "peak": {
+          "detail": "His captaining of Argentina to the 1986 title included the long solo run against England remembered as the Goal of the Century.",
+          "source": "https://publications.fifa.com/en/annual-report-2020/obituaries-20/"
+        },
+        "presence": {
+          "detail": "His captaining of Argentina to the 1986 title included the long solo run against England remembered as the Goal of the Century.",
+          "source": "https://publications.fifa.com/en/annual-report-2020/obituaries-20/"
+        }
+      }
+    },
+    "232-michael-phelps": {
+      "field": "Swimming",
+      "pronoun": "he",
+      "intro": "Michael Phelps became the most decorated Olympian through his freestyle, butterfly, and medley events.",
+      "evidence": {
+        "peak": {
+          "detail": "At Beijing 2008 he won eight gold medals at one Games, including a finish by a hundredth of a second in the 100-metre butterfly.",
+          "source": "https://en.wikipedia.org/wiki/Michael_Phelps"
+        }
+      }
+    },
+    "233-conor-mcgregor": {
+      "field": "Mixed martial arts",
+      "pronoun": "he",
+      "intro": "Conor McGregor became a UFC champion in two divisions and drew attention through both fights and promotion.",
+      "evidence": {
+        "interview": {
+          "detail": "His press conferences became part of the build-up to his fights, mixing improvised insults with predictions about the result.",
+          "source": "https://en.wikipedia.org/wiki/Conor_McGregor"
+        },
+        "presence": {
+          "detail": "His press conferences became part of the build-up to his fights, mixing improvised insults with predictions about the result.",
+          "source": "https://en.wikipedia.org/wiki/Conor_McGregor"
+        }
+      }
+    },
+    "234-alex-morgan": {
+      "field": "Soccer",
+      "pronoun": "she",
+      "intro": "Alex Morgan played striker for the United States and won two senior World Cups.",
+      "evidence": {
+        "peak": {
+          "detail": "She scored five times in the opening game of the U.S. team’s 2019 title run.",
+          "source": "https://www.ussoccer.com/stories/2024/09/womens-soccer-icon-world-cup-champion-olympic-gold-medalist-alex-morgan-announces-retirement"
+        }
+      }
+    },
+    "235-patrick-mahomes": {
+      "field": "American football",
+      "pronoun": "he",
+      "intro": "Patrick Mahomes became the Kansas City Chiefs’ starting quarterback and led them to multiple Super Bowl wins.",
+      "evidence": {
+        "comeback": {
+          "detail": "In Super Bowl LIV the Chiefs trailed by ten points in the fourth quarter before Mahomes helped drive three straight touchdown possessions.",
+          "source": "https://en.wikipedia.org/wiki/Patrick_Mahomes"
+        }
+      }
+    },
+    "237-manny-pacquiao": {
+      "field": "Boxing",
+      "pronoun": "he",
+      "intro": "Manny Pacquiao won world boxing titles across eight weight divisions and later served in Philippine politics.",
+      "evidence": {
+        "peak": {
+          "detail": "His wins over Oscar De La Hoya, Ricky Hatton, and Miguel Cotto came within roughly a year of one another.",
+          "source": "https://en.wikipedia.org/wiki/Manny_Pacquiao"
+        }
+      }
+    },
+    "238-sachin-tendulkar": {
+      "field": "Cricket",
+      "pronoun": "he",
+      "intro": "Sachin Tendulkar became one of cricket’s best-known batters during more than two decades with India.",
+      "evidence": {
+        "peak": {
+          "detail": "He was part of India’s 2011 Cricket World Cup win and reached 100 international centuries the following year.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      }
+    },
+    "239-naomi-osaka": {
+      "field": "Tennis",
+      "pronoun": "she",
+      "intro": "Naomi Osaka won four Grand Slam singles titles and became a prominent voice on athlete mental health.",
+      "evidence": {
+        "peak": {
+          "detail": "She won the 2018 U.S. Open and the 2019 Australian Open in consecutive Grand Slam appearances.",
+          "source": "https://en.wikipedia.org/wiki/Naomi_Osaka"
+        }
+      }
+    },
+    "240-khabib-nurmagomedov": {
+      "field": "Mixed martial arts",
+      "pronoun": "he",
+      "intro": "Khabib Nurmagomedov became UFC lightweight champion with a style built around grappling and pressure.",
+      "evidence": {
+        "presence": {
+          "detail": "He entered the UFC title picture undefeated and finished his career undefeated after defending the belt.",
+          "source": "https://www.ufc.com/athlete/khabib-nurmagomedov"
+        },
+        "peak": {
+          "detail": "He entered the UFC title picture undefeated and finished his career undefeated after defending the belt.",
+          "source": "https://www.ufc.com/athlete/khabib-nurmagomedov"
+        }
+      }
+    },
+    "241-megan-thee-stallion": {
+      "field": "Hip-hop",
+      "pronoun": "she",
+      "intro": "Megan Thee Stallion rose from Houston freestyle clips to Grammy-winning rap records.",
+      "evidence": {
+        "party": {
+          "detail": "Her “Savage” hook became an online dance staple before the Beyoncé remix won two rap Grammys.",
+          "source": "https://www.grammy.com/news/megan-thee-stallion-best-new-artist-acceptance-speech-video-2021-grammys-rewind/"
+        },
+        "singalong": {
+          "detail": "Her “Savage” hook became an online dance staple before the Beyoncé remix won two rap Grammys.",
+          "source": "https://www.grammy.com/news/megan-thee-stallion-best-new-artist-acceptance-speech-video-2021-grammys-rewind/"
+        },
+        "peak": {
+          "detail": "Her “Savage” hook became an online dance staple before the Beyoncé remix won two rap Grammys.",
+          "source": "https://www.grammy.com/news/megan-thee-stallion-best-new-artist-acceptance-speech-video-2021-grammys-rewind/"
+        }
+      }
+    },
+    "242-eminem": {
+      "field": "Hip-hop",
+      "pronoun": "he",
+      "intro": "Eminem brought Detroit battle-rap technique into records and films that reached an international audience.",
+      "evidence": {
+        "party": {
+          "detail": "His escalating delivery on “Lose Yourself” builds toward a hook crowds can pick up immediately.",
+          "source": "https://en.wikipedia.org/wiki/Eminem"
+        },
+        "singalong": {
+          "detail": "His escalating delivery on “Lose Yourself” builds toward a hook crowds can pick up immediately.",
+          "source": "https://en.wikipedia.org/wiki/Eminem"
+        },
+        "show": {
+          "detail": "His escalating delivery on “Lose Yourself” builds toward a hook crowds can pick up immediately.",
+          "source": "https://en.wikipedia.org/wiki/Eminem"
+        }
+      }
+    },
+    "243-the-weeknd": {
+      "field": "Pop and R&B",
+      "pronoun": "he",
+      "intro": "The Weeknd took a shadowy R&B sound into pop arenas through albums such as After Hours.",
+      "evidence": {
+        "party": {
+          "detail": "“Blinding Lights” paired a synth hook with the red-suit character that defined his After Hours era.",
+          "source": "https://en.wikipedia.org/wiki/The_Weeknd"
+        },
+        "singalong": {
+          "detail": "“Blinding Lights” paired a synth hook with the red-suit character that defined his After Hours era.",
+          "source": "https://en.wikipedia.org/wiki/The_Weeknd"
+        },
+        "signature": {
+          "detail": "“Blinding Lights” paired a synth hook with the red-suit character that defined his After Hours era.",
+          "source": "https://en.wikipedia.org/wiki/The_Weeknd"
+        }
+      }
+    },
+    "244-tupac-shakur": {
+      "field": "Hip-hop and acting",
+      "pronoun": "he",
+      "intro": "Tupac Shakur built a brief and influential career across rap, poetry, and acting.",
+      "evidence": {
+        "party": {
+          "detail": "“California Love” brought his voice together with Dr. Dre and a hook designed for a crowd.",
+          "source": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+        },
+        "peak": {
+          "detail": "“California Love” brought his voice together with Dr. Dre and a hook designed for a crowd.",
+          "source": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+        }
+      }
+    },
+    "245-lady-gaga": {
+      "field": "Pop and film",
+      "pronoun": "she",
+      "intro": "Lady Gaga broke through in dance-pop before building a parallel career as an actor and vocalist.",
+      "evidence": {
+        "style": {
+          "detail": "Her meat dress at the 2010 MTV Video Music Awards became one of the most recognizable outfits in pop award-show history.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "signature": {
+          "detail": "Her meat dress at the 2010 MTV Video Music Awards became one of the most recognizable outfits in pop award-show history.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "presence": {
+          "detail": "Her meat dress at the 2010 MTV Video Music Awards became one of the most recognizable outfits in pop award-show history.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "voice": {
+          "detail": "On “Shallow,” she lets the vocal build from a quiet opening to a note that fills the room.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "show": {
+          "detail": "On “Shallow,” she lets the vocal build from a quiet opening to a note that fills the room.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "singalong": {
+          "detail": "On “Shallow,” she lets the vocal build from a quiet opening to a note that fills the room.",
+          "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        }
+      }
+    },
+    "246-adele": {
+      "field": "Pop and soul",
+      "pronoun": "she",
+      "intro": "Adele became known for pop ballads led by her voice and conversational lyrics.",
+      "evidence": {
+        "voice": {
+          "detail": "On “Someone Like You,” she carries the melody against a spare piano part and leaves room for the audience to sing it back.",
+          "source": "https://en.wikipedia.org/wiki/Adele"
+        },
+        "singalong": {
+          "detail": "On “Someone Like You,” she carries the melody against a spare piano part and leaves room for the audience to sing it back.",
+          "source": "https://en.wikipedia.org/wiki/Adele"
+        },
+        "show": {
+          "detail": "On “Someone Like You,” she carries the melody against a spare piano part and leaves room for the audience to sing it back.",
+          "source": "https://en.wikipedia.org/wiki/Adele"
+        }
+      }
+    },
+    "247-bruno-mars": {
+      "field": "Pop and funk",
+      "pronoun": "he",
+      "intro": "Bruno Mars combines pop singing with choreography and funk-band arrangements.",
+      "evidence": {
+        "dance": {
+          "detail": "His 2016 Super Bowl guest set used “Uptown Funk” to bring synchronized footwork and a call-and-response hook onto the field.",
+          "source": "https://en.wikipedia.org/wiki/Bruno_Mars"
+        },
+        "party": {
+          "detail": "His 2016 Super Bowl guest set used “Uptown Funk” to bring synchronized footwork and a call-and-response hook onto the field.",
+          "source": "https://en.wikipedia.org/wiki/Bruno_Mars"
+        },
+        "show": {
+          "detail": "His 2016 Super Bowl guest set used “Uptown Funk” to bring synchronized footwork and a call-and-response hook onto the field.",
+          "source": "https://en.wikipedia.org/wiki/Bruno_Mars"
+        },
+        "singalong": {
+          "detail": "His 2016 Super Bowl guest set used “Uptown Funk” to bring synchronized footwork and a call-and-response hook onto the field.",
+          "source": "https://en.wikipedia.org/wiki/Bruno_Mars"
+        }
+      }
+    },
+    "248-sabrina-carpenter": {
+      "field": "Pop",
+      "pronoun": "she",
+      "intro": "Sabrina Carpenter became a global pop headliner in the Short n’ Sweet era.",
+      "evidence": {
+        "party": {
+          "detail": "“Espresso” turned a clipped vocal hook and a relaxed disco groove into a crowd-ready single.",
+          "source": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+        },
+        "singalong": {
+          "detail": "“Espresso” turned a clipped vocal hook and a relaxed disco groove into a crowd-ready single.",
+          "source": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+        },
+        "peak": {
+          "detail": "“Espresso” turned a clipped vocal hook and a relaxed disco groove into a crowd-ready single.",
+          "source": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+        }
+      }
+    },
+    "249-olivia-rodrigo": {
+      "field": "Pop and rock",
+      "pronoun": "she",
+      "intro": "Olivia Rodrigo broke through as a singer-songwriter with SOUR after working in television.",
+      "evidence": {
+        "voice": {
+          "detail": "“drivers license” starts with a close, restrained vocal and builds toward a bridge that fans can sing along with word for word.",
+          "source": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
+        },
+        "singalong": {
+          "detail": "“drivers license” starts with a close, restrained vocal and builds toward a bridge that fans can sing along with word for word.",
+          "source": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
+        },
+        "peak": {
+          "detail": "“drivers license” starts with a close, restrained vocal and builds toward a bridge that fans can sing along with word for word.",
+          "source": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
+        }
+      }
+    },
+    "250-sza": {
+      "field": "R&B",
+      "pronoun": "she",
+      "intro": "SZA builds R&B songs around elastic phrasing and conversational lyrics.",
+      "evidence": {
+        "voice": {
+          "detail": "“Kill Bill” made a quietly delivered, instantly identifiable chorus the center of one of SOS’s biggest singles.",
+          "source": "https://en.wikipedia.org/wiki/SZA"
+        },
+        "singalong": {
+          "detail": "“Kill Bill” made a quietly delivered, instantly identifiable chorus the center of one of SOS’s biggest singles.",
+          "source": "https://en.wikipedia.org/wiki/SZA"
+        },
+        "peak": {
+          "detail": "“Kill Bill” made a quietly delivered, instantly identifiable chorus the center of one of SOS’s biggest singles.",
+          "source": "https://en.wikipedia.org/wiki/SZA"
+        }
+      }
+    },
+    "251-elvis-presley": {
+      "field": "Rock and pop",
+      "pronoun": "he",
+      "intro": "Elvis Presley became a defining performer in the early years of American rock and roll.",
+      "evidence": {
+        "dance": {
+          "detail": "His 1950s television performances made the way he moved onstage as recognizable as his voice.",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+        },
+        "presence": {
+          "detail": "His 1950s television performances made the way he moved onstage as recognizable as his voice.",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+        },
+        "peak": {
+          "detail": "His 1950s television performances made the way he moved onstage as recognizable as his voice.",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+        },
+        "style": {
+          "detail": "Jeweled jumpsuits and high collars defined the silhouette of his later Las Vegas performances.",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+        },
+        "signature": {
+          "detail": "Jeweled jumpsuits and high collars defined the silhouette of his later Las Vegas performances.",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley"
+        }
+      }
+    },
+    "252-bob-marley": {
+      "field": "Reggae",
+      "pronoun": "he",
+      "intro": "Bob Marley helped bring Jamaican reggae to international audiences through records and tours with the Wailers.",
+      "evidence": {
+        "singalong": {
+          "detail": "“One Love” turns its chorus into an invitation for other voices, a quality that helped the song travel beyond his own concerts.",
+          "source": "https://en.wikipedia.org/wiki/Bob_Marley"
+        },
+        "party": {
+          "detail": "“One Love” turns its chorus into an invitation for other voices, a quality that helped the song travel beyond his own concerts.",
+          "source": "https://en.wikipedia.org/wiki/Bob_Marley"
+        },
+        "show": {
+          "detail": "“One Love” turns its chorus into an invitation for other voices, a quality that helped the song travel beyond his own concerts.",
+          "source": "https://en.wikipedia.org/wiki/Bob_Marley"
+        }
+      }
+    },
+    "253-madonna": {
+      "field": "Pop and performance",
+      "pronoun": "she",
+      "intro": "Madonna built her pop career around changing her sound and image between albums and tours.",
+      "evidence": {
+        "dance": {
+          "detail": "“Vogue” brought ballroom movement into a pop video and anchored her 1990 MTV Video Music Awards performance.",
+          "source": "https://en.wikipedia.org/wiki/Madonna"
+        },
+        "party": {
+          "detail": "“Vogue” brought ballroom movement into a pop video and anchored her 1990 MTV Video Music Awards performance.",
+          "source": "https://en.wikipedia.org/wiki/Madonna"
+        },
+        "show": {
+          "detail": "“Vogue” brought ballroom movement into a pop video and anchored her 1990 MTV Video Music Awards performance.",
+          "source": "https://en.wikipedia.org/wiki/Madonna"
+        },
+        "style": {
+          "detail": "Jean Paul Gaultier’s cone bra became a defining image of her Blond Ambition tour.",
+          "source": "https://en.wikipedia.org/wiki/Madonna"
+        },
+        "signature": {
+          "detail": "Jean Paul Gaultier’s cone bra became a defining image of her Blond Ambition tour.",
+          "source": "https://en.wikipedia.org/wiki/Madonna"
+        }
+      }
+    },
+    "254-ed-sheeran": {
+      "field": "Pop songwriting",
+      "pronoun": "he",
+      "intro": "Ed Sheeran went from playing solo sets to selling out stadiums with songs built around acoustic guitar and melody.",
+      "evidence": {
+        "voice": {
+          "detail": "His solo shows use a loop pedal to build arrangements live, leaving the lead vocal and songs like “Shape of You” out in front.",
+          "source": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+        },
+        "singalong": {
+          "detail": "His solo shows use a loop pedal to build arrangements live, leaving the lead vocal and songs like “Shape of You” out in front.",
+          "source": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+        },
+        "show": {
+          "detail": "His solo shows use a loop pedal to build arrangements live, leaving the lead vocal and songs like “Shape of You” out in front.",
+          "source": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+        }
+      }
+    },
+    "255-travis-scott": {
+      "field": "Hip-hop",
+      "pronoun": "he",
+      "intro": "Travis Scott expanded his rap career into live spectacle, sneaker design, and gaming collaborations.",
+      "evidence": {
+        "party": {
+          "detail": "“Sicko Mode” uses abrupt beat changes and a recognizable opening to create several crowd moments inside one song.",
+          "source": "https://en.wikipedia.org/wiki/Travis_Scott"
+        },
+        "show": {
+          "detail": "“Sicko Mode” uses abrupt beat changes and a recognizable opening to create several crowd moments inside one song.",
+          "source": "https://en.wikipedia.org/wiki/Travis_Scott"
+        },
+        "peak": {
+          "detail": "“Sicko Mode” uses abrupt beat changes and a recognizable opening to create several crowd moments inside one song.",
+          "source": "https://en.wikipedia.org/wiki/Travis_Scott"
+        }
+      }
+    },
+    "256-harry-styles": {
+      "field": "Pop and fashion",
+      "pronoun": "he",
+      "intro": "Harry Styles went from One Direction to a solo career combining pop records and expressive stage fashion.",
+      "evidence": {
+        "party": {
+          "detail": "“As It Was” pairs a bright synth part with a simple vocal refrain that carried into his arena shows.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+        },
+        "singalong": {
+          "detail": "“As It Was” pairs a bright synth part with a simple vocal refrain that carried into his arena shows.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+        },
+        "show": {
+          "detail": "“As It Was” pairs a bright synth part with a simple vocal refrain that carried into his arena shows.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+        },
+        "style": {
+          "detail": "His solo touring wardrobe often paired high-waisted trousers with glitter, bright colors, or a feather boa.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+        },
+        "signature": {
+          "detail": "His solo touring wardrobe often paired high-waisted trousers with glitter, bright colors, or a feather boa.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Styles"
+        }
+      }
+    },
+    "257-ozzy-osbourne": {
+      "field": "Heavy metal",
+      "pronoun": "he",
+      "intro": "Ozzy Osbourne sang for Black Sabbath and later built his own career as a metal performer and television personality.",
+      "evidence": {
+        "presence": {
+          "detail": "Round tinted glasses, dark clothes, and a distinctive voice gave him a look that carried from concert stages onto television.",
+          "source": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        "signature": {
+          "detail": "Round tinted glasses, dark clothes, and a distinctive voice gave him a look that carried from concert stages onto television.",
+          "source": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        "show": {
+          "detail": "“Crazy Train” opens with an instantly recognizable vocal call and guitar figure that suit a large crowd.",
+          "source": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        "singalong": {
+          "detail": "“Crazy Train” opens with an instantly recognizable vocal call and guitar figure that suit a large crowd.",
+          "source": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        }
+      }
+    },
+    "258-john-lennon": {
+      "field": "Rock songwriting",
+      "pronoun": "he",
+      "intro": "John Lennon co-wrote many Beatles records before making solo music and working publicly for peace.",
+      "evidence": {
+        "voice": {
+          "detail": "“Imagine” leaves his lead voice exposed against piano and gives the audience a melody simple enough to join immediately.",
+          "source": "https://en.wikipedia.org/wiki/John_Lennon"
+        },
+        "singalong": {
+          "detail": "“Imagine” leaves his lead voice exposed against piano and gives the audience a melody simple enough to join immediately.",
+          "source": "https://en.wikipedia.org/wiki/John_Lennon"
+        },
+        "show": {
+          "detail": "“Imagine” leaves his lead voice exposed against piano and gives the audience a melody simple enough to join immediately.",
+          "source": "https://en.wikipedia.org/wiki/John_Lennon"
+        }
+      }
+    },
+    "259-paul-mccartney": {
+      "field": "Rock and pop",
+      "pronoun": "he",
+      "intro": "Paul McCartney wrote and performed with the Beatles, Wings, and as a solo artist.",
+      "evidence": {
+        "voice": {
+          "detail": "“Hey Jude” turns its long final refrain into a singalong that can outlast the lead vocal.",
+          "source": "https://en.wikipedia.org/wiki/Paul_McCartney"
+        },
+        "singalong": {
+          "detail": "“Hey Jude” turns its long final refrain into a singalong that can outlast the lead vocal.",
+          "source": "https://en.wikipedia.org/wiki/Paul_McCartney"
+        },
+        "show": {
+          "detail": "“Hey Jude” turns its long final refrain into a singalong that can outlast the lead vocal.",
+          "source": "https://en.wikipedia.org/wiki/Paul_McCartney"
+        }
+      }
+    },
+    "260-post-malone": {
+      "field": "Pop, hip-hop, and country",
+      "pronoun": "he",
+      "intro": "Post Malone built a career across melodic rap and pop before releasing a country album.",
+      "evidence": {
+        "singalong": {
+          "detail": "“Circles” wraps a repetitive chorus around a guitar loop, making one of his best-known songs easy to sing back live.",
+          "source": "https://en.wikipedia.org/wiki/Post_Malone"
+        },
+        "party": {
+          "detail": "“Circles” wraps a repetitive chorus around a guitar loop, making one of his best-known songs easy to sing back live.",
+          "source": "https://en.wikipedia.org/wiki/Post_Malone"
+        },
+        "show": {
+          "detail": "“Circles” wraps a repetitive chorus around a guitar loop, making one of his best-known songs easy to sing back live.",
+          "source": "https://en.wikipedia.org/wiki/Post_Malone"
+        }
+      }
+    },
+    "261-chappell-roan": {
+      "field": "Pop and performance",
+      "pronoun": "she",
+      "intro": "Chappell Roan became a pop headliner with The Rise and Fall of a Midwest Princess and drag-inspired live looks.",
+      "evidence": {
+        "dance": {
+          "detail": "“HOT TO GO!” gives audiences a dance they can do together while they chant the title.",
+          "source": "https://en.wikipedia.org/wiki/Chappell_Roan"
+        },
+        "party": {
+          "detail": "“HOT TO GO!” gives audiences a dance they can do together while they chant the title.",
+          "source": "https://en.wikipedia.org/wiki/Chappell_Roan"
+        },
+        "singalong": {
+          "detail": "“HOT TO GO!” gives audiences a dance they can do together while they chant the title.",
+          "source": "https://en.wikipedia.org/wiki/Chappell_Roan"
+        },
+        "signature": {
+          "detail": "Her stage wardrobe uses drag, theatrical makeup, and themed costumes as part of each show’s identity.",
+          "source": "https://en.wikipedia.org/wiki/Chappell_Roan"
+        },
+        "style": {
+          "detail": "Her stage wardrobe uses drag, theatrical makeup, and themed costumes as part of each show’s identity.",
+          "source": "https://en.wikipedia.org/wiki/Chappell_Roan"
+        }
+      }
+    },
+    "264-tom-cruise": {
+      "field": "Film acting and stunt performance",
+      "pronoun": "he",
+      "intro": "Tom Cruise built his career around star-led action films and increasingly elaborate on-camera stunts.",
+      "evidence": {
+        "presence": {
+          "detail": "Top Gun put him at the center of a major 1980s box-office hit, while the Mission: Impossible films later made stunt work part of his screen identity.",
+          "source": "https://en.wikipedia.org/wiki/Tom_Cruise"
+        },
+        "peak": {
+          "detail": "Top Gun put him at the center of a major 1980s box-office hit, while the Mission: Impossible films later made stunt work part of his screen identity.",
+          "source": "https://en.wikipedia.org/wiki/Tom_Cruise"
+        }
+      }
+    },
+    "265-keanu-reeves": {
+      "field": "Action cinema",
+      "pronoun": "he",
+      "intro": "Keanu Reeves became an action-film lead through Speed, The Matrix, and John Wick.",
+      "evidence": {
+        "signature": {
+          "detail": "Neo’s long dark coat and narrow sunglasses made the character recognizable even from a distance.",
+          "source": "https://en.wikipedia.org/wiki/Keanu_Reeves"
+        },
+        "presence": {
+          "detail": "Neo’s long dark coat and narrow sunglasses made the character recognizable even from a distance.",
+          "source": "https://en.wikipedia.org/wiki/Keanu_Reeves"
+        }
+      }
+    },
+    "266-shah-rukh-khan": {
+      "field": "Hindi cinema",
+      "pronoun": "he",
+      "intro": "Shah Rukh Khan is a Hindi-film star whose roles range from romantic leads to large-scale action films.",
+      "evidence": {
+        "presence": {
+          "detail": "His open-arm pose in romantic films became a gesture audiences could recognize before he delivered a line.",
+          "source": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan"
+        },
+        "peak": {
+          "detail": "His open-arm pose in romantic films became a gesture audiences could recognize before he delivered a line.",
+          "source": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan"
+        }
+      }
+    },
+    "267-adam-sandler": {
+      "field": "Comedy and film",
+      "pronoun": "he",
+      "intro": "Adam Sandler moved from Saturday Night Live to leading comedy films such as Happy Gilmore and The Waterboy.",
+      "evidence": {
+        "peak": {
+          "detail": "His late-1990s run turned an exaggerated comic voice and outsized reactions into a recognizable style across several film hits.",
+          "source": "https://en.wikipedia.org/wiki/Adam_Sandler"
+        }
+      }
+    },
+    "268-margot-robbie": {
+      "field": "Film acting and producing",
+      "pronoun": "she",
+      "intro": "Margot Robbie became a film lead through roles ranging from Harley Quinn to Barbie and co-founded LuckyChap Entertainment.",
+      "evidence": {
+        "style": {
+          "detail": "Her Barbie press tour recreated looks from the doll’s fashion history at successive appearances.",
+          "source": "https://en.wikipedia.org/wiki/Margot_Robbie"
+        },
+        "signature": {
+          "detail": "Her Barbie press tour recreated looks from the doll’s fashion history at successive appearances.",
+          "source": "https://en.wikipedia.org/wiki/Margot_Robbie"
+        }
+      }
+    },
+    "269-timothee-chalamet": {
+      "field": "Film acting",
+      "pronoun": "he",
+      "intro": "Timothée Chalamet moved from coming-of-age dramas to leading Dune and Wonka.",
+      "evidence": {
+        "style": {
+          "detail": "His red-carpet appearances have included an open-back red halter look in Venice, a sharp break from the standard suit.",
+          "source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+        },
+        "signature": {
+          "detail": "His red-carpet appearances have included an open-back red halter look in Venice, a sharp break from the standard suit.",
+          "source": "https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+        }
+      }
+    },
+    "270-jenna-ortega": {
+      "field": "Film and television",
+      "pronoun": "she",
+      "intro": "Jenna Ortega became closely associated with horror and dark comedy through Wednesday and the Scream films.",
+      "evidence": {
+        "dance": {
+          "detail": "She devised the deliberately offbeat dance for Wednesday’s school formal, a scene later widely recreated online.",
+          "source": "https://en.wikipedia.org/wiki/Jenna_Ortega"
+        },
+        "signature": {
+          "detail": "She devised the deliberately offbeat dance for Wednesday’s school formal, a scene later widely recreated online.",
+          "source": "https://en.wikipedia.org/wiki/Jenna_Ortega"
+        }
+      }
+    },
+    "273-pedro-pascal": {
+      "field": "Film and television",
+      "pronoun": "he",
+      "intro": "Pedro Pascal became a fixture of prestige and genre television through The Mandalorian and The Last of Us.",
+      "evidence": {
+        "peak": {
+          "detail": "He went from the helmeted lead of The Mandalorian to playing Joel in The Last of Us within a few years.",
+          "source": "https://en.wikipedia.org/wiki/Pedro_Pascal"
+        }
+      }
+    },
+    "274-johnny-depp": {
+      "field": "Film acting",
+      "pronoun": "he",
+      "intro": "Johnny Depp became known for stylized screen characters, including Edward Scissorhands and Captain Jack Sparrow.",
+      "evidence": {
+        "signature": {
+          "detail": "Jack Sparrow’s braids, tricorn hat, and uneven gait let audiences recognize the pirate before he spoke.",
+          "source": "https://en.wikipedia.org/wiki/Johnny_Depp"
+        },
+        "presence": {
+          "detail": "Jack Sparrow’s braids, tricorn hat, and uneven gait let audiences recognize the pirate before he spoke.",
+          "source": "https://en.wikipedia.org/wiki/Johnny_Depp"
+        }
+      }
+    },
+    "275-emma-watson": {
+      "field": "Film acting and advocacy",
+      "pronoun": "she",
+      "intro": "Emma Watson played Hermione Granger in the Harry Potter series and later worked as a UN Women Goodwill Ambassador.",
+      "evidence": {
+        "presence": {
+          "detail": "Her 2014 speech launching HeForShe asked men to take a visible part in the campaign for gender equality.",
+          "source": "https://en.wikipedia.org/wiki/Emma_Watson"
+        }
+      }
+    },
+    "277-bruce-lee": {
+      "field": "Martial arts and film",
+      "pronoun": "he",
+      "intro": "Bruce Lee helped popularize martial arts cinema internationally and developed the approach he called Jeet Kune Do.",
+      "evidence": {
+        "signature": {
+          "detail": "The yellow jumpsuit associated with Game of Death became a visual shorthand for Lee’s movement and screen presence.",
+          "source": "https://en.wikipedia.org/wiki/Bruce_Lee"
+        },
+        "presence": {
+          "detail": "The yellow jumpsuit associated with Game of Death became a visual shorthand for Lee’s movement and screen presence.",
+          "source": "https://en.wikipedia.org/wiki/Bruce_Lee"
+        }
+      }
+    },
+    "278-oprah-winfrey": {
+      "field": "Television and media entrepreneurship",
+      "pronoun": "she",
+      "intro": "Oprah Winfrey built a media career around The Oprah Winfrey Show, interviews, and production.",
+      "evidence": {
+        "interview": {
+          "detail": "Her talk show made room for vulnerable conversations while keeping a live studio audience part of the exchange.",
+          "source": "https://en.wikipedia.org/wiki/Oprah_Winfrey"
+        },
+        "crowd": {
+          "detail": "Her talk show made room for vulnerable conversations while keeping a live studio audience part of the exchange.",
+          "source": "https://en.wikipedia.org/wiki/Oprah_Winfrey"
+        }
+      }
+    },
+    "279-rowan-atkinson": {
+      "field": "Comedy performance",
+      "pronoun": "he",
+      "intro": "Rowan Atkinson became internationally recognizable as Mr. Bean and as the lead of Blackadder.",
+      "evidence": {
+        "presence": {
+          "detail": "Mr. Bean’s tweed jacket, red tie, and expressive gestures let Atkinson carry scenes with very little dialogue.",
+          "source": "https://en.wikipedia.org/wiki/Rowan_Atkinson"
+        },
+        "signature": {
+          "detail": "Mr. Bean’s tweed jacket, red tie, and expressive gestures let Atkinson carry scenes with very little dialogue.",
+          "source": "https://en.wikipedia.org/wiki/Rowan_Atkinson"
+        }
+      }
+    },
+    "280-john-cena": {
+      "field": "Professional wrestling and film",
+      "pronoun": "he",
+      "intro": "John Cena went from being a WWE headliner to acting in projects such as Peacemaker.",
+      "evidence": {
+        "presence": {
+          "detail": "His entrance music and “You Can’t See Me” gesture became audience cues that traveled well beyond wrestling.",
+          "source": "https://en.wikipedia.org/wiki/John_Cena"
+        },
+        "crowd": {
+          "detail": "His entrance music and “You Can’t See Me” gesture became audience cues that traveled well beyond wrestling.",
+          "source": "https://en.wikipedia.org/wiki/John_Cena"
+        }
+      }
+    },
+    "281-arnold-schwarzenegger": {
+      "field": "Bodybuilding, film, and politics",
+      "pronoun": "he",
+      "intro": "Arnold Schwarzenegger became a bodybuilding champion, an action-film lead, and governor of California.",
+      "evidence": {
+        "signature": {
+          "detail": "The sunglasses and leather jacket of the Terminator gave one of his most famous characters a silhouette recognizable without dialogue.",
+          "source": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+        },
+        "presence": {
+          "detail": "The sunglasses and leather jacket of the Terminator gave one of his most famous characters a silhouette recognizable without dialogue.",
+          "source": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+        }
+      }
+    },
+    "282-albert-einstein": {
+      "field": "Physics",
+      "pronoun": "he",
+      "intro": "Albert Einstein transformed modern physics with work on relativity and helped establish quantum theory.",
+      "evidence": {
+        "peak": {
+          "detail": "His 1905 papers addressed the photoelectric effect and special relativity, two subjects that reshaped the field.",
+          "source": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+        }
+      }
+    },
+    "283-steve-jobs": {
+      "field": "Technology entrepreneurship",
+      "pronoun": "he",
+      "intro": "Steve Jobs co-founded Apple and led its return to prominence through products such as the iPod and iPhone.",
+      "evidence": {
+        "signature": {
+          "detail": "His black turtleneck, jeans, and deliberately paced keynotes became part of the public image of an Apple product launch.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Jobs"
+        },
+        "presence": {
+          "detail": "His black turtleneck, jeans, and deliberately paced keynotes became part of the public image of an Apple product launch.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Jobs"
+        }
+      }
+    },
+    "284-bill-gates": {
+      "field": "Technology and philanthropy",
+      "pronoun": "he",
+      "intro": "Bill Gates co-founded Microsoft and helped make personal-computer software a mass-market business.",
+      "evidence": {
+        "peak": {
+          "detail": "Microsoft’s Windows launch in the mid-1990s put the company at the center of a shift toward home and office computing.",
+          "source": "https://en.wikipedia.org/wiki/Bill_Gates"
+        }
+      }
+    },
+    "285-nikola-tesla": {
+      "field": "Electrical engineering",
+      "pronoun": "he",
+      "intro": "Nikola Tesla worked on alternating-current motors and wireless experiments during the expansion of electric power.",
+      "evidence": {
+        "peak": {
+          "detail": "His alternating-current motor patents helped make practical large-scale AC power distribution a reality.",
+          "source": "https://en.wikipedia.org/wiki/Nikola_Tesla"
+        }
+      }
+    },
+    "286-walt-disney": {
+      "field": "Animation and entertainment",
+      "pronoun": "he",
+      "intro": "Walt Disney co-founded the studio that brought Mickey Mouse and feature-length animated films to mass audiences.",
+      "evidence": {
+        "peak": {
+          "detail": "Snow White and the Seven Dwarfs showed that an animated feature could draw a mainstream theatrical audience.",
+          "source": "https://en.wikipedia.org/wiki/Walt_Disney"
+        }
+      }
+    },
+    "287-stephen-hawking": {
+      "field": "Physics and science writing",
+      "pronoun": "he",
+      "intro": "This depiction shows Stephen Hawking as an Oxford student, before his later work on black holes made him famous.",
+      "evidence": {
+        "peak": {
+          "detail": "A Brief History of Time brought questions about the Big Bang and black holes to readers who did not study physics.",
+          "source": "https://www.hawking.org.uk/biography"
+        }
+      }
+    },
+    "288-j-robert-oppenheimer": {
+      "field": "Physics",
+      "pronoun": "he",
+      "intro": "J. Robert Oppenheimer led the Los Alamos laboratory during the Manhattan Project.",
+      "evidence": {
+        "peak": {
+          "detail": "His leadership at Los Alamos put him at the center of one of the most consequential scientific projects of the twentieth century.",
+          "source": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer"
+        }
+      }
+    },
+    "289-marie-curie": {
+      "field": "Chemistry and physics",
+      "pronoun": "she",
+      "intro": "Marie Curie helped establish the study of radioactivity and discovered polonium and radium with Pierre Curie.",
+      "evidence": {
+        "peak": {
+          "detail": "She received Nobel Prizes in physics and chemistry for work that changed how scientists understood radioactive elements.",
+          "source": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+        }
+      }
+    },
+    "290-warren-buffett": {
+      "field": "Investing",
+      "pronoun": "he",
+      "intro": "Warren Buffett built Berkshire Hathaway into a conglomerate through long-term investing and acquisitions.",
+      "evidence": {
+        "presence": {
+          "detail": "His long-running shareholder letters and annual meetings made him one of the few investors whose explanations draw a general audience.",
+          "source": "https://en.wikipedia.org/wiki/Warren_Buffett"
+        }
+      }
+    },
+    "291-thomas-edison": {
+      "field": "Invention and business",
+      "pronoun": "he",
+      "intro": "Thomas Edison developed and commercialized inventions in sound recording, lighting, and film.",
+      "evidence": {
+        "peak": {
+          "detail": "His Menlo Park laboratory paired the development of electric lighting with work on a system that could deliver it to customers.",
+          "source": "https://en.wikipedia.org/wiki/Thomas_Edison"
+        }
+      }
+    },
+    "292-neil-armstrong": {
+      "field": "Spaceflight",
+      "pronoun": "he",
+      "intro": "Neil Armstrong was a NASA astronaut and commander of Apollo 11.",
+      "evidence": {
+        "presence": {
+          "detail": "Millions watched as he stepped onto the Moon in 1969 and delivered a line that became part of the public memory of spaceflight.",
+          "source": "https://en.wikipedia.org/wiki/Neil_Armstrong"
+        },
+        "peak": {
+          "detail": "Millions watched as he stepped onto the Moon in 1969 and delivered a line that became part of the public memory of spaceflight.",
+          "source": "https://en.wikipedia.org/wiki/Neil_Armstrong"
+        }
+      }
+    },
+    "293-jack-ma": {
+      "field": "Technology entrepreneurship",
+      "pronoun": "he",
+      "intro": "Jack Ma co-founded Alibaba and helped expand e-commerce in China.",
+      "evidence": {
+        "peak": {
+          "detail": "Alibaba grew from an online marketplace for businesses into a consumer commerce business serving shoppers at enormous scale.",
+          "source": "https://en.wikipedia.org/wiki/Jack_Ma"
+        }
+      }
+    },
+    "294-jane-goodall": {
+      "field": "Primatology and conservation",
+      "pronoun": "she",
+      "intro": "Jane Goodall transformed the study of chimpanzees through fieldwork at Gombe and later became a conservation advocate.",
+      "evidence": {
+        "peak": {
+          "detail": "Her observation of wild chimpanzees making and using tools changed assumptions about what distinguished humans from other animals.",
+          "source": "https://en.wikipedia.org/wiki/Jane_Goodall"
+        }
+      }
+    },
+    "295-frida-kahlo": {
+      "field": "Painting",
+      "pronoun": "she",
+      "intro": "Frida Kahlo used self-portraits to explore identity, illness, and her life in Mexico.",
+      "evidence": {
+        "style": {
+          "detail": "Her braided hair and Tehuana clothing appear repeatedly in the self-portraits that made her image recognizable.",
+          "source": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+        },
+        "signature": {
+          "detail": "Her braided hair and Tehuana clothing appear repeatedly in the self-portraits that made her image recognizable.",
+          "source": "https://en.wikipedia.org/wiki/Frida_Kahlo"
+        }
+      }
+    },
+    "296-pablo-picasso": {
+      "field": "Painting and sculpture",
+      "pronoun": "he",
+      "intro": "Pablo Picasso helped develop Cubism and worked across painting, sculpture, and printmaking.",
+      "evidence": {
+        "peak": {
+          "detail": "Guernica turned the bombing of a Spanish town into one of his most widely recognized political paintings.",
+          "source": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+        }
+      }
+    },
+    "297-coco-chanel": {
+      "field": "Fashion design",
+      "pronoun": "she",
+      "intro": "Gabrielle “Coco” Chanel helped change twentieth-century women’s fashion through simpler cuts and practical fabrics.",
+      "evidence": {
+        "style": {
+          "detail": "Her tweed suits and little black dresses gave her fashion house a visual vocabulary that outlasted her own career.",
+          "source": "https://www.vam.ac.uk/articles/what-makes-chanel-so-iconic"
+        },
+        "signature": {
+          "detail": "Her tweed suits and little black dresses gave her fashion house a visual vocabulary that outlasted her own career.",
+          "source": "https://www.vam.ac.uk/articles/what-makes-chanel-so-iconic"
+        }
+      }
+    },
+    "298-salvador-dali": {
+      "field": "Surrealist art",
+      "pronoun": "he",
+      "intro": "Salvador Dalí turned dreamlike imagery into paintings, films, and public performances.",
+      "evidence": {
+        "presence": {
+          "detail": "His pointed mustache and theatrical manner made the painter’s public appearance almost as recognizable as his melting clocks.",
+          "source": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+        },
+        "signature": {
+          "detail": "His pointed mustache and theatrical manner made the painter’s public appearance almost as recognizable as his melting clocks.",
+          "source": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+        }
+      }
+    },
+    "299-virgil-abloh": {
+      "field": "Fashion design",
+      "pronoun": "he",
+      "intro": "Virgil Abloh founded Off-White and became artistic director of Louis Vuitton menswear.",
+      "evidence": {
+        "style": {
+          "detail": "He brought streetwear references into luxury fashion through Off-White and his work in Louis Vuitton’s menswear studio.",
+          "source": "https://www.lvmh.com/en/publications/the-passing-of-virgil-abloh"
+        },
+        "signature": {
+          "detail": "He brought streetwear references into luxury fashion through Off-White and his work in Louis Vuitton’s menswear studio.",
+          "source": "https://www.lvmh.com/en/publications/the-passing-of-virgil-abloh"
+        }
+      }
+    },
+    "300-jean-michel-basquiat": {
+      "field": "Painting",
+      "pronoun": "he",
+      "intro": "Jean-Michel Basquiat went from making street art in New York to exhibiting paintings internationally.",
+      "evidence": {
+        "peak": {
+          "detail": "His early-1980s paintings combined repeated words, figures, and references to race and celebrity as his work reached a gallery audience.",
+          "source": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
         }
       }
     }
