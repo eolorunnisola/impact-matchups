@@ -100,75 +100,77 @@
         <button id="retry-matchup" class="retry" type="button" hidden>Try again</button>
         <a href="/questions" data-route>Browse questions</a>
       </div>
-      <div id="matchup-heading" class="heading" hidden>
-        <div class="matchup-kicker">
-          <p id="progress" class="eyebrow">Loading matchups…</p>
-          <a class="change-question" href="/questions" data-route>← Choose a question</a>
-        </div>
-        <h1 id="matchup-question" tabindex="-1"></h1>
-        <div class="scenario-brief" id="scenario-brief" hidden>
-          <strong id="scenario-title"></strong>
-          <p id="scenario-stakes"></p>
-        </div>
-      </div>
       <section id="matchup-content" class="matchup" aria-label="Current matchup" hidden>
-        <div class="lineups">
-          <article class="contender choice" aria-labelledby="name-0">
-            <div class="lineup-media">
-              <video id="intro-0" muted playsinline preload="auto" hidden></video>
-              <img id="portrait-0" class="lineup-portrait" alt="" hidden>
-              <div id="standin-0" class="lineup-standin" hidden>
-                <span id="monogram-0" aria-hidden="true"></span><strong id="standin-name-0"></strong>
+        <div class="matchup-frame">
+          <div id="matchup-heading" class="heading" hidden>
+            <div class="matchup-kicker">
+              <p id="progress" class="eyebrow">Loading matchups…</p>
+              <a class="change-question" href="/questions" data-route>← Choose a question</a>
+            </div>
+            <h1 id="matchup-question" tabindex="-1"></h1>
+            <div class="scenario-brief" id="scenario-brief" hidden>
+              <strong id="scenario-title"></strong>
+              <p id="scenario-stakes"></p>
+            </div>
+          </div>
+          <div class="lineups">
+            <article class="contender choice" aria-labelledby="name-0">
+              <div class="lineup-media">
+                <video id="intro-0" muted playsinline preload="auto" hidden></video>
+                <img id="portrait-0" class="lineup-portrait" alt="" hidden>
+                <div id="standin-0" class="lineup-standin" hidden>
+                  <span id="monogram-0" aria-hidden="true"></span><strong id="standin-name-0"></strong>
+                </div>
               </div>
-            </div>
-            <div class="nameplate">
-              <h2 id="name-0"></h2>
-              <p class="field" id="field-0"></p>
-              <button class="feature-button profile-button" data-profile="0" type="button" disabled>About</button>
-            </div>
-            <dl class="power-card" id="power-0" hidden>
-              <dt>Power</dt>
-              <dd><strong></strong><span></span></dd>
-              <dt>Weakness</dt>
-              <dd></dd>
-            </dl>
-            <div class="ballot">
-              <button type="button" class="vote" data-choice="0" disabled></button>
-              <div class="result" data-result="0" hidden>
-                <span class="percentage" id="percent-0">0%</span><span class="count" id="count-0">0 votes</span>
-                <span class="your-vote" id="your-vote-0" hidden>✓ Your vote</span>
+              <div class="nameplate">
+                <h2 id="name-0"></h2>
+                <p class="field" id="field-0"></p>
+                <button class="feature-button profile-button" data-profile="0" type="button" disabled>About</button>
               </div>
-              <div class="track" aria-hidden="true"><span id="bar-0"></span></div>
-            </div>
-          </article>
-          <article class="contender choice" aria-labelledby="name-1">
-            <div class="lineup-media">
-              <video id="intro-1" muted playsinline preload="auto" hidden></video>
-              <img id="portrait-1" class="lineup-portrait" alt="" hidden>
-              <div id="standin-1" class="lineup-standin" hidden>
-                <span id="monogram-1" aria-hidden="true"></span><strong id="standin-name-1"></strong>
+              <dl class="power-card" id="power-0" hidden>
+                <dt>Power</dt>
+                <dd><strong></strong><span></span></dd>
+                <dt>Weakness</dt>
+                <dd></dd>
+              </dl>
+              <div class="ballot">
+                <button type="button" class="vote" data-choice="0" disabled></button>
+                <div class="result" data-result="0" hidden>
+                  <span class="percentage" id="percent-0">0%</span><span class="count" id="count-0">0 votes</span>
+                  <span class="your-vote" id="your-vote-0" hidden>✓ Your vote</span>
+                </div>
+                <div class="track" aria-hidden="true"><span id="bar-0"></span></div>
               </div>
-            </div>
-            <div class="nameplate">
-              <h2 id="name-1"></h2>
-              <p class="field" id="field-1"></p>
-              <button class="feature-button profile-button" data-profile="1" type="button" disabled>About</button>
-            </div>
-            <dl class="power-card" id="power-1" hidden>
-              <dt>Power</dt>
-              <dd><strong></strong><span></span></dd>
-              <dt>Weakness</dt>
-              <dd></dd>
-            </dl>
-            <div class="ballot">
-              <button type="button" class="vote" data-choice="1" disabled></button>
-              <div class="result" data-result="1" hidden>
-                <span class="percentage" id="percent-1">0%</span><span class="count" id="count-1">0 votes</span>
-                <span class="your-vote" id="your-vote-1" hidden>✓ Your vote</span>
+            </article>
+            <article class="contender choice" aria-labelledby="name-1">
+              <div class="lineup-media">
+                <video id="intro-1" muted playsinline preload="auto" hidden></video>
+                <img id="portrait-1" class="lineup-portrait" alt="" hidden>
+                <div id="standin-1" class="lineup-standin" hidden>
+                  <span id="monogram-1" aria-hidden="true"></span><strong id="standin-name-1"></strong>
+                </div>
               </div>
-              <div class="track" aria-hidden="true"><span id="bar-1"></span></div>
-            </div>
-          </article>
+              <div class="nameplate">
+                <h2 id="name-1"></h2>
+                <p class="field" id="field-1"></p>
+                <button class="feature-button profile-button" data-profile="1" type="button" disabled>About</button>
+              </div>
+              <dl class="power-card" id="power-1" hidden>
+                <dt>Power</dt>
+                <dd><strong></strong><span></span></dd>
+                <dt>Weakness</dt>
+                <dd></dd>
+              </dl>
+              <div class="ballot">
+                <button type="button" class="vote" data-choice="1" disabled></button>
+                <div class="result" data-result="1" hidden>
+                  <span class="percentage" id="percent-1">0%</span><span class="count" id="count-1">0 votes</span>
+                  <span class="your-vote" id="your-vote-1" hidden>✓ Your vote</span>
+                </div>
+                <div class="track" aria-hidden="true"><span id="bar-1"></span></div>
+              </div>
+            </article>
+          </div>
         </div>
         <footer class="actions">
           <button type="button" class="motion" id="motion"><span aria-hidden="true">▷</span> <span id="motion-label">Play intro</span></button>

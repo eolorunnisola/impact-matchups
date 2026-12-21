@@ -445,7 +445,6 @@ async function showMatchup(url) {
     progress.classList.toggle("featured", isFeatured);
     matchupQuestion.textContent = lineup.question;
     scenarioBrief.hidden = !lineup.scenario;
-    matchupView.classList.toggle("is-fictional", Boolean(lineup.scenario));
     if (lineup.scenario) {
       document.querySelector("#scenario-title").textContent = lineup.scenario.title;
       document.querySelector("#scenario-stakes").textContent = lineup.scenario.stakes;

@@ -86,51 +86,58 @@ h2 { font: 700 clamp(1.2rem, 3.1vw, 1.8rem)/1.08 var(--display); margin: 0; }
 .matchup-view {
   max-width: 1280px; margin: auto; opacity: 1; transition: opacity .28s ease-out;
 }
+body:has(.matchup-view:not([hidden])) { --matchup-header-height: 62px; }
+body:has(.matchup-view:not([hidden])) .top { min-height: var(--matchup-header-height); }
 .matchup-view.fading { opacity: 0; pointer-events: none; transition: opacity .18s ease-in; }
-.heading { margin: 12px 0 15px; }
+.heading { margin: 5px 0 11px; text-align: center; }
 .matchup-kicker {
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  margin-bottom: 3px; min-height: 24px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center;
+  gap: 4px; margin-bottom: 3px; min-height: 25px;
 }
-#progress { display: flex; align-items: center; gap: 9px; color: var(--accent); }
-#progress::before { content: ""; flex: 0 0 16px; height: 2px; background: var(--accent); }
+#progress { grid-column: 2; max-width: min(54vw, 34rem); color: var(--accent); text-wrap: balance; }
 .change-question {
-  flex-shrink: 0; min-height: 30px; padding: 3px 0 3px 5px; border: 0; background: none;
-  display: inline-flex; align-items: center; color: var(--muted); text-decoration: none; font-size: .75rem; font-weight: 650;
+  grid-column: 3; justify-self: end; min-height: 25px; padding-block: 3px;
+  display: inline-flex; align-items: center; color: var(--muted); text-align: right;
+  text-decoration: none; font-size: .75rem; font-weight: 650;
 }
 .change-question:hover { color: var(--accent); }
-#matchup-question { font-size: clamp(2.15rem, 5.2vw, 3.75rem); line-height: 1; text-transform: uppercase; text-wrap: balance; }
+#matchup-question { font-size: clamp(2.1rem, 5vw, 3.6rem); line-height: 1; text-transform: uppercase; text-wrap: balance; }
 #matchup-question:focus { outline: none; }
-.is-fictional .heading { text-align: center; }
-.is-fictional .matchup-kicker { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
-.is-fictional #progress { grid-column: 2; }
-.is-fictional #progress::before { display: none; }
-.is-fictional .change-question { grid-column: 3; justify-self: end; }
 .scenario-brief {
-  width: fit-content; max-width: min(100%, 720px); margin: 9px auto 0; padding: 7px 13px;
+  width: fit-content; max-width: min(100%, 720px); margin: 6px auto 0; padding: 5px 13px;
   border: 1px solid var(--border); border-radius: 10px; background: var(--panel);
 }
-.scenario-brief strong { color: var(--accent); font: 700 1.24rem/1.05 var(--display); }
+.scenario-brief strong { display: block; color: var(--accent); font: 700 1.24rem/1.05 var(--display); }
 .scenario-brief p { margin: 2px 0 0; color: var(--muted); font-size: .82rem; line-height: 1.4; text-wrap: pretty; }
 
 .matchup { display: grid; gap: 10px; }
+.matchup-frame {
+  --matchup-footer-room: 58px;
+  display: grid; grid-template-rows: auto 1fr;
+  min-block-size: min(760px, calc(100svh - var(--matchup-header-height) - var(--matchup-footer-room)));
+}
+.matchup-frame:has(.scenario-brief[hidden]) { min-block-size: 0; }
 .lineups {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 1.7vw, 22px);
 }
 .contender {
   display: grid; min-width: 0; gap: 9px 13px; padding: 9px;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.17fr);
   grid-template-rows: auto 1fr auto;
   grid-template-areas: "identity media" "power media" "ballot media";
   border: 4px solid var(--border); border-radius: 23px; background: var(--panel);
 }
 .contender:last-child {
-  grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr);
   grid-template-areas: "media identity" "media power" "media ballot";
 }
 .lineup-media {
-  grid-area: media; position: relative; min-width: 0; min-height: clamp(220px, 45svh, 374px); isolation: isolate;
+  grid-area: media; position: relative; min-width: 0; min-height: clamp(190px, 36svh, 300px); isolation: isolate;
   background: #302b22; border-radius: 14px; overflow: hidden;
+}
+.matchup-frame:has(.scenario-brief[hidden]) .lineup-media {
+  aspect-ratio: 2 / 3; min-height: 0;
+  max-height: calc(100svh - var(--matchup-header-height) - clamp(115px, 26svh, 200px));
 }
 .lineup-media::after {
   content: ""; position: absolute; inset: 0; z-index: 1;
@@ -146,11 +153,11 @@ h2 { font: 700 clamp(1.2rem, 3.1vw, 1.8rem)/1.08 var(--display); margin: 0; }
 .lineup-standin strong { font: 700 clamp(.9rem, 3vw, 1.5rem)/1.1 var(--display); }
 
 .nameplate {
-  grid-area: identity; min-width: 0; display: flex; flex-direction: column; align-items: start;
-  padding: 2px 3px 0; gap: 5px;
+  grid-area: identity; min-width: 0; display: flex; flex-direction: column; align-items: center;
+  padding: 2px 3px 0; gap: 4px; text-align: center;
 }
 .nameplate h2 {
-  font-size: clamp(1.5rem, 3.2vw, 2.75rem); text-transform: uppercase; overflow-wrap: anywhere;
+  font-size: clamp(1.5rem, 3.2vw, 2.75rem); text-transform: uppercase; overflow-wrap: anywhere; text-wrap: balance;
 }
 .field { color: var(--muted); margin: 0; font-size: .83rem; }
 .nameplate .field {
@@ -167,9 +174,10 @@ h2 { font: 700 clamp(1.2rem, 3.1vw, 1.8rem)/1.08 var(--display); margin: 0; }
 }
 .power-card dt {
   color: var(--accent); font: 500 .64rem/1.2 var(--mono); letter-spacing: .05em; text-transform: uppercase;
+  text-align: center;
 }
-.power-card dd { display: grid; gap: 2px; margin: 0; font-size: .8rem; line-height: 1.35; overflow-wrap: anywhere; }
-.power-card dd strong { font: 700 clamp(1.08rem, 2.4vw, 1.42rem)/1.05 var(--display); }
+.power-card dd { display: grid; gap: 2px; margin: 0; font-size: .8rem; line-height: 1.35; overflow-wrap: anywhere; text-wrap: pretty; }
+.power-card dd strong { font: 700 clamp(1.08rem, 2.4vw, 1.42rem)/1.05 var(--display); text-align: center; text-wrap: balance; }
 .power-card dt:nth-of-type(2) { margin-top: 4px; }
 .power-card dd:last-child { color: var(--muted); }
 .ballot { grid-area: ballot; min-width: 0; }
@@ -417,6 +425,7 @@ dialog[open] { animation: show-overlay .18s ease-out; }
 #share-status:empty { margin: 0; }
 @media (max-width: 720px) {
   .top { min-height: 65px; }
+  body:has(.matchup-view:not([hidden])) { --matchup-header-height: 52px; }
   .home-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 29px 0 30px; }
   .hero-copy h1 { font-size: clamp(3.9rem, 14vw, 7rem); }
   .hero-copy p { margin: 13px 0 15px; }
@@ -439,13 +448,14 @@ dialog[open] { animation: show-overlay .18s ease-out; }
   .scenario-brief strong { font-size: 1.13rem; }
   .scenario-brief p { font-size: .74rem; line-height: 1.28; }
   .matchup { gap: 7px; }
+  .matchup-frame { --matchup-footer-room: 51px; }
   .contender, .contender:last-child {
     padding: 5px; gap: 5px; border-width: 3px; border-radius: 17px;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto 1fr auto;
     grid-template-areas: "media" "identity" "power" "ballot";
   }
-  .lineup-media { min-height: clamp(108px, 23svh, 225px); border-radius: 11px; }
+  .lineup-media { min-height: clamp(105px, 16svh, 165px); border-radius: 11px; }
   .nameplate { padding: 0; gap: 3px; }
   .nameplate h2 { font-size: clamp(1.2rem, 5.5vw, 1.75rem); text-transform: none; }
   .nameplate .field {
@@ -479,17 +489,49 @@ dialog[open] { animation: show-overlay .18s ease-out; }
   :root { --gutter: 14px; }
 }
 @media (max-width: 720px) and (max-height: 700px) {
-  body:has(.matchup-view:not([hidden])) .top { min-height: 49px; }
+  body:has(.matchup-view:not([hidden])) { --matchup-header-height: 49px; }
+  .matchup-frame { --matchup-footer-room: 7px; }
   .heading { margin: 4px 0 6px; }
   #matchup-question { font-size: clamp(1.35rem, 6.5vw, 2rem); }
   .scenario-brief { padding-block: 2px; }
   .contender, .contender:last-child { gap: 4px; }
-  .lineup-media { min-height: clamp(74px, 16svh, 108px); }
+  .lineup-media { min-height: clamp(80px, 15svh, 103px); }
   .nameplate .field { display: none; }
 }
 @media (max-width: 480px) and (max-height: 600px) {
+  .matchup-frame { --matchup-footer-room: 4px; }
+  .matchup-kicker { min-height: 15px; }
+  .change-question { display: none; }
   .power-card dt:first-child {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+}
+
+@supports (grid-template-rows: subgrid) {
+  /* Share the heading, power, weakness and ballot rows between the two cards. */
+  .lineups { grid-template-rows: repeat(6, auto) minmax(0, 1fr) auto; }
+  .contender, .contender:last-child {
+    grid-row: 1 / -1; grid-template-rows: subgrid; grid-template-areas: none;
+  }
+  .contender { --media-column: 2; --text-column: 1; grid-column: 1; }
+  .contender:last-child { --media-column: 1; --text-column: 2; grid-column: 2; }
+  .lineup-media { grid-column: var(--media-column); grid-row: 1 / -1; }
+  .nameplate { grid-column: var(--text-column); grid-row: 1; }
+  .power-card {
+    grid-column: var(--text-column); grid-row: 2 / 7;
+    grid-template-rows: subgrid; align-content: normal;
+  }
+  .power-card dd:first-of-type { grid-row: span 2; grid-template-rows: subgrid; }
+  .power-card dd span { align-self: end; }
+  .power-card dd:last-of-type { align-content: end; }
+  .ballot { grid-column: var(--text-column); grid-row: -2 / -1; }
+
+  @media (max-width: 720px) {
+    .lineups { grid-template-rows: minmax(min-content, 1fr) repeat(7, auto); }
+    .contender, .contender:last-child { --media-column: 1; --text-column: 1; }
+    .lineup-media { grid-row: 1; }
+    .nameplate { grid-row: 2; }
+    .power-card { grid-row: 3 / 8; }
   }
 }
 @media (prefers-reduced-motion: reduce) {
