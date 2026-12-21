@@ -1260,6 +1260,10 @@
         "peak": {
           "detail": "Her 2018 Coachella set brought a full marching band and historically Black college performance traditions to the headlining slot.",
           "source": "https://www.womenshistory.org/stories/biographies/beyonce-knowles-carter"
+        },
+        "crossover-feature": {
+          "detail": "She and Miley Cyrus traded lines on the country duet “II Most Wanted” from Cowboy Carter.",
+          "source": "https://www.grammy.com/songs/ii-most-wanted/"
         }
       },
       "copy": {
@@ -1336,6 +1340,10 @@
         "peak": {
           "detail": "Thriller turned his records and long-form videos into events on MTV.",
           "source": "https://rockhall.com/inductees/michael-jackson/"
+        },
+        "catalog-revival": {
+          "detail": "Decades after its release, “Beat It” reached No. 5 on YouTube’s U.S. Top Songs list for 2026.",
+          "source": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/"
         }
       },
       "copy": {
@@ -1391,6 +1399,10 @@
         "nba": {
           "detail": "His 38-foot winner in Oklahoma City in 2016 came from well beyond the arc.",
           "source": "https://www.nba.com/warriors/news-blogs/tdiwh-curry-at-okc"
+        },
+        "sport-highlights": {
+          "detail": "Curry hit 13 three-pointers against New Orleans in 2016, setting the NBA single-game record at the time.",
+          "source": "https://www.nba.com/warriors/news-blogs/warriors-classics-curry-13-threes-20161107"
         }
       }
     },
@@ -1452,6 +1464,10 @@
         "singalong": {
           "detail": "“Waka Waka” became the official song of the 2010 FIFA World Cup.",
           "source": "https://www.sonymusic.com/sonymusic/fifa-and-sony-music-entertainment-select-waka-waka-this-time-for-africa-by-shakira-featuring-freshlyground-as-fifa-world-cup-2010-official-song/"
+        },
+        "crossover-feature": {
+          "detail": "She teamed up with Burna Boy on “Dai Dai,” pairing a Colombian pop star with a Nigerian Afrofusion artist on the 2026 World Cup song.",
+          "source": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/"
         }
       }
     },
@@ -1780,6 +1796,10 @@
         "comeback": {
           "detail": "She returned to tour competition after giving birth and reached four more Grand Slam singles finals.",
           "source": "https://en.wikipedia.org/wiki/Serena_Williams"
+        },
+        "sport-highlights": {
+          "detail": "An all-Williams Australian Open final in 2017 ended with Serena beating Venus for her 23rd Grand Slam singles title.",
+          "source": "https://www.wtatennis.com/news/4487583/legend-bio-serena-williams"
         }
       }
     },
@@ -1836,6 +1856,10 @@
         "peak": {
           "detail": "After withdrawing from several events at the Tokyo Olympics, she returned to win the individual all-around at Paris 2024.",
           "source": "https://en.wikipedia.org/wiki/Simone_Biles"
+        },
+        "sport-highlights": {
+          "detail": "Biles landed the Yurchenko double pike vault at the 2021 U.S. Classic, a first for a woman in competition.",
+          "source": "https://usagym.org/biles-debuts-unprecedented-yurchenko-double-pike-vault-en-route-to-fifth-gk-u-s-classic-title/"
         }
       }
     },
@@ -2033,6 +2057,10 @@
         "show": {
           "detail": "His escalating delivery on “Lose Yourself” builds toward a hook crowds can pick up immediately.",
           "source": "https://en.wikipedia.org/wiki/Eminem"
+        },
+        "film-song": {
+          "detail": "Eminem wrote “Lose Yourself” for 8 Mile, and the track won the Oscar for Original Song.",
+          "source": "https://www.oscars.org/oscars/ceremonies/2003"
         }
       }
     },
@@ -2098,6 +2126,14 @@
         "singalong": {
           "detail": "On “Shallow,” she lets the vocal build from a quiet opening to a note that fills the room.",
           "source": "https://en.wikipedia.org/wiki/Lady_Gaga"
+        },
+        "catalog-revival": {
+          "detail": "Fans put “Bloody Mary” over the Wednesday dance on TikTok, sending the 2011 album track onto the Billboard Hot 100 for the first time in 2023.",
+          "source": "https://digital.abcaudio.com/news/lady-gagas-bloody-mary-debuts-hot-100-thanks-wednesday"
+        },
+        "film-song": {
+          "detail": "Gaga co-wrote “Shallow” for A Star Is Born, and the song won the 2019 Oscar for Original Song.",
+          "source": "https://www.oscars.org/oscars/ceremonies/2019"
         }
       }
     },
@@ -2117,6 +2153,10 @@
         "show": {
           "detail": "On “Someone Like You,” she carries the melody against a spare piano part and leaves room for the audience to sing it back.",
           "source": "https://en.wikipedia.org/wiki/Adele"
+        },
+        "film-song": {
+          "detail": "Adele’s “Skyfall” turned a James Bond theme into an orchestral ballad and won the Oscar for Original Song.",
+          "source": "https://www.oscars.org/oscars/ceremonies/2013"
         }
       }
     },
@@ -2270,6 +2310,10 @@
         "signature": {
           "detail": "Jean Paul Gaultier’s cone bra became a defining image of her Blond Ambition tour.",
           "source": "https://en.wikipedia.org/wiki/Madonna"
+        },
+        "catalog-revival": {
+          "detail": "“Like a Prayer” climbed Spotify’s U.S. daily chart again in 2024 after appearing in Deadpool & Wolverine.",
+          "source": "https://digital.abcaudio.com/node/79168"
         }
       }
     },
@@ -2415,6 +2459,10 @@
         "show": {
           "detail": "“Circles” wraps a repetitive chorus around a guitar loop, making one of his best-known songs easy to sing back live.",
           "source": "https://en.wikipedia.org/wiki/Post_Malone"
+        },
+        "crossover-feature": {
+          "detail": "He stepped into Nashville country with Morgan Wallen on “I Had Some Help” and Luke Combs on “Guy for That.”",
+          "source": "https://www.grammy.com/news/new-albums-august-2024-sabrina-carpenter-post-malone-tinashe/"
         }
       }
     },
@@ -2888,6 +2936,146 @@
         "peak": {
           "detail": "His early-1980s paintings combined repeated words, figures, and references to race and celebrity as his work reached a gallery audience.",
           "source": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
+        }
+      }
+    },
+    "075-katy-perry": {
+      "field": "Pop",
+      "pronoun": "she",
+      "intro": "Katy Perry built her pop career on the bright hooks and big choruses of albums like Teenage Dream.",
+      "evidence": {
+        "catalog-revival": {
+          "detail": "TikTok named “The One That Got Away” its global song of summer 2026 after fans brought the 2011 single back through covers and TV edits.",
+          "source": "https://newsroom.tiktok.com/tiktoks-global-and-us-song-of-the-summer-2026-katy-perrys-the-one-that-got-away?lang=en"
+        }
+      }
+    },
+    "070-justin-bieber": {
+      "field": "Pop and R&B",
+      "pronoun": "he",
+      "intro": "Justin Bieber broke through as a pop singer and worked more R&B into albums like Journals and Purpose.",
+      "evidence": {
+        "crossover-feature": {
+          "detail": "On the “Despacito” remix, Bieber added an English verse and sang the chorus in Spanish alongside Luis Fonsi and Daddy Yankee.",
+          "source": "https://www.grammy.com/news/justin-bieber-wins-first-latin-grammys-despacito-remix/"
+        }
+      }
+    },
+    "107-burna-boy": {
+      "field": "Afrofusion",
+      "pronoun": "he",
+      "intro": "Burna Boy is a Nigerian singer whose records blend Afrobeats with sounds from dancehall and other genres.",
+      "evidence": {
+        "crossover-feature": {
+          "detail": "He joined Shakira on the 2026 World Cup song “Dai Dai,” a collaboration between Afrofusion and Latin pop stars.",
+          "source": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en"
+        }
+      }
+    },
+    "071-billie-eilish": {
+      "field": "Pop",
+      "pronoun": "she",
+      "intro": "Billie Eilish became known for soft vocals and close collaboration with her brother Finneas.",
+      "evidence": {
+        "film-song": {
+          "detail": "On “What Was I Made For?” for Barbie, Eilish kept her vocal close and quiet over a spare piano arrangement.",
+          "source": "https://www.grammy.com/news/billie-eilish-releases-new-barbie-soundtrack-song-what-was-i-made-for/"
+        }
+      }
+    },
+    "073-dua-lipa": {
+      "field": "Pop and dance-pop",
+      "pronoun": "she",
+      "intro": "Dua Lipa built the sound of Future Nostalgia around pop hooks and disco rhythms.",
+      "evidence": {
+        "film-song": {
+          "detail": "“Dance the Night” brought Dua Lipa’s disco-pop sound to the Barbie soundtrack.",
+          "source": "https://www.grammy.com/news/creating-barbie-the-album-videos-behind-the-scenes-mark-ronson-dua-lipa-nicki-minaj/"
+        }
+      }
+    },
+    "117-lionel-messi": {
+      "field": "Football",
+      "pronoun": "he",
+      "intro": "Lionel Messi built his game around finding space between defenders and creating chances from it.",
+      "evidence": {
+        "football-playmaking": {
+          "detail": "In the 2022 World Cup quarterfinal against the Netherlands, Messi threaded a pass through the defense for Nahuel Molina to open the scoring.",
+          "source": "https://fdp.fifa.org/assetspublic/ce44/r2859/pdf/FullTimeMatchReport-English.pdf"
+        },
+        "sport-highlights": {
+          "detail": "Against the Netherlands at the 2022 World Cup, Messi played Nahuel Molina in for the opener before scoring from the penalty spot himself.",
+          "source": "https://www.laliga.com/en-GB/match/temporada-2022-2023-mundial-fifa-qatar-2022-holanda-argentina-5"
+        }
+      }
+    },
+    "118-lamine-yamal": {
+      "field": "Football",
+      "pronoun": "he",
+      "intro": "Lamine Yamal broke into Barcelona and Spain as a winger who can dribble inside from the right.",
+      "evidence": {
+        "football-playmaking": {
+          "detail": "Yamal led Euro 2024 with four assists, including the pass to Nico Williams for Spain’s opening goal in the final.",
+          "source": "https://editorial.uefa.com/resources/028f-1b6f7f14a391-e1beafb781cc-1000/euro2024_mini-tech-report_v7.pdf#page=7"
+        },
+        "sport-highlights": {
+          "detail": "Yamal curled in a goal against France in the Euro 2024 semifinal, becoming the youngest scorer in the tournament’s history.",
+          "source": "https://www.uefa.com/uefaeuro/history/news/028f-1b5e5e91b6e6-b9784b9e13fb-1000/"
+        }
+      }
+    },
+    "123-mohamed-salah": {
+      "field": "Football",
+      "pronoun": "he",
+      "intro": "Mohamed Salah creates chances for Liverpool as well as finishing them from the right side of the attack.",
+      "evidence": {
+        "football-playmaking": {
+          "detail": "Salah set up 18 Premier League goals in 2024–25, the most in the league, and finished the season as its top scorer too.",
+          "source": "https://www.premierleague.com/en/news/4314803"
+        }
+      }
+    },
+    "124-luka-modric": {
+      "field": "Football",
+      "pronoun": "he",
+      "intro": "Luka Modrić built his career in midfield, where he sets the tempo and looks for passes between defenders.",
+      "evidence": {
+        "football-playmaking": {
+          "detail": "With Real Madrid close to going out against Chelsea in 2022, Modrić curled an outside-of-the-boot pass straight to Rodrygo for a volley.",
+          "source": "https://www.uefa.com/news/0274-14e4d0f0f820-0ebe4b5ae427-1000--madrid-rally-to-eliminate-chelsea/"
+        }
+      }
+    },
+    "126-aitana-bonmati": {
+      "field": "Football",
+      "pronoun": "she",
+      "intro": "Aitana Bonmatí drives Barcelona’s midfield by carrying the ball forward and finding runners ahead of her.",
+      "evidence": {
+        "football-playmaking": {
+          "detail": "Bonmatí set up six goals in the 2023–24 Women’s Champions League, and UEFA singled out her forward passing in the final.",
+          "source": "https://www.uefa.com/womenschampionsleague/news/028d-1afcf82e54da-f7098977096b-1000--player-of-the-season-bonmati/"
+        }
+      }
+    },
+    "139-shohei-ohtani": {
+      "field": "Baseball",
+      "pronoun": "he",
+      "intro": "Shohei Ohtani brought top-level pitching and hitting together in one MLB career.",
+      "evidence": {
+        "sport-highlights": {
+          "detail": "Ohtani reached 50 home runs and 50 stolen bases against Miami in 2024, a combination no MLB player had ever recorded in one season.",
+          "source": "https://www.mlb.com/news/2024-shohei-ohtani-home-run-stolen-base-tracker"
+        }
+      }
+    },
+    "tiger-woods": {
+      "field": "Golf",
+      "pronoun": "he",
+      "intro": "Tiger Woods became one of golf’s most recognizable players through his major wins and comebacks.",
+      "evidence": {
+        "sport-highlights": {
+          "detail": "At Augusta in 2019, Woods won a fifth Masters and his first major championship since 2008.",
+          "source": "https://www.masters.com/pdf/2019_Final_Results.pdf"
         }
       }
     }

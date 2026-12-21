@@ -150,5 +150,85 @@
     "evidence": "signature",
     "angle": "Think about which look you can recognize from a single detail.",
     "hypothetical": "Picture the outfit you would use to draw them from memory."
+  },
+  {
+    "id": "celebrity-entrance",
+    "category": "Presence",
+    "question": "Who would make the most memorable entrance at an event where everyone is famous?",
+    "evidence": "presence",
+    "angle": "Picture a room full of headliners and judge whose arrival would be the story people tell afterward.",
+    "hypothetical": "Picture both people walking into the same star-studded event."
+  },
+  {
+    "id": "song-comeback",
+    "category": "Music",
+    "question": "Whose forgotten song could make the biggest comeback off one 15-second clip?",
+    "evidence": "catalog-revival",
+    "angle": "Think about which older track would make someone look up the full song after one clip.",
+    "hypothetical": "Imagine a fifteen-second edit introducing an older track to a new audience."
+  },
+  {
+    "id": "surprise-feature",
+    "category": "Music",
+    "question": "Who would make the better surprise feature on a song outside their usual genre?",
+    "evidence": "crossover-feature",
+    "angle": "Imagine the guest verse starting in a genre you’d never expect from them.",
+    "hypothetical": "Picture a guest spot on a record far outside their usual style."
+  },
+  {
+    "id": "closing-scene-song",
+    "category": "Music",
+    "question": "Whose song would you pick for the closing scene of a movie?",
+    "evidence": "film-song",
+    "angle": "Think of the song from their catalog you’d want to carry the emotion of a final scene.",
+    "hypothetical": "Picture the last scene fading out just as the song starts."
+  },
+  {
+    "id": "different-era-debut",
+    "category": "Legacy",
+    "question": "Who would have the bigger breakthrough if they debuted in the other person’s era?",
+    "evidence": "peak",
+    "angle": "Swap their debut eras and think about whose work would make the bigger first impression.",
+    "hypothetical": "Imagine each person starting out with the audience, technology and competition of the other person’s era."
+  },
+  {
+    "id": "career-documentary",
+    "category": "Legacy",
+    "question": "Whose career would make the better documentary?",
+    "evidence": "peak",
+    "angle": "Imagine the film following their rise through the moments people still talk about.",
+    "hypothetical": "You have one evening to watch a documentary about one of these two careers."
+  },
+  {
+    "id": "throwback-outfit",
+    "category": "Style",
+    "question": "Who could wear an outfit from ten years ago and make it a trend again?",
+    "evidence": "style",
+    "angle": "Pick whose older look people would be most tempted to copy today.",
+    "hypothetical": "Imagine both stepping out in outfits pulled from an earlier era of their lives."
+  },
+  {
+    "id": "sports-highlight-reel",
+    "category": "Sports",
+    "question": "Whose highlight reel would you show someone who’s never cared about sports?",
+    "evidence": "sport-highlights",
+    "angle": "Pick whose highlights would be easiest to get excited about without knowing the rules.",
+    "hypothetical": "You have one reel to get someone interested in watching a sport."
+  },
+  {
+    "id": "career-video-game",
+    "category": "Wild card",
+    "question": "Whose career would make the better video game?",
+    "evidence": "peak",
+    "angle": "Think about the skills, settings, and milestones you’d want to play through yourself.",
+    "hypothetical": "Imagine turning the biggest moments of each person’s career into playable levels."
+  },
+  {
+    "id": "winning-goal-pass",
+    "category": "Sports",
+    "question": "One pass to set up the winning goal. Who do you trust to make it?",
+    "evidence": "football-playmaking",
+    "angle": "The score is tied and there’s one opening left, so judge whose timing and vision you trust to create the chance.",
+    "hypothetical": "Picture one last football attack with a teammate waiting for the pass."
   }
 ]
