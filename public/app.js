@@ -19,8 +19,7 @@ const modeChoices = document.querySelector("#mode-choices");
 const careerChoice = modeChoices.querySelector('[data-mode="career"]');
 const questionsTitle = document.querySelector("#questions-title");
 const directoryContext = document.querySelector("#directory-context");
-const changeCategory = document.querySelector("#change-category");
-const changeMode = document.querySelector("#change-mode");
+const directoryBack = document.querySelector("#directory-back");
 const catalogStatus = document.querySelector("#catalog-status");
 const catalogRetry = document.querySelector("#catalog-retry");
 const profileDialog = document.querySelector("#profile-dialog");
@@ -51,6 +50,7 @@ let revealFrame = 0;
 let questionGroups;
 let catalogLoading = false;
 let directoryFade;
+let matchupEntryFade;
 let historyQueued = false;
 let currentView;
 
@@ -349,13 +349,14 @@ function syncLocation(moveFocus = false) {
   if (loading || submitting) {
     historyQueued = true;
     matchupLoad?.abort();
+    if (currentView === questionsView) cancelDirectoryFade();
+    matchupEntryFade?.finish();
     return;
   }
   const params = new URL(location.href).searchParams;
   let path = location.pathname.replace(/\/+$/, "") || "/";
   if (path === "/matchups" || ((path === "/" || path === "/index.html") && params.has("pair"))) {
     if (params.has("pair") || params.has("topic")) {
-      activateView(matchupView);
       showMatchup(rotationUrl(params));
       return;
     }
@@ -388,6 +389,8 @@ async function showMatchup(url) {
   if (profileDialog.open) profileDialog.close();
   if (shareDialog.open) shareDialog.close();
   const hadLineup = Boolean(lineup);
+  const fadeEntry = currentView === questionsView && canFade(questionsView);
+  if (!fadeEntry) activateView(matchupView);
   loadUrl = url;
   pendingRead?.abort();
   pendingRead = null;
@@ -401,7 +404,17 @@ async function showMatchup(url) {
     matchupLoadStatus.textContent = "Loading matchup…";
   }
   renderResults();
-  const outgoing = hadLineup ? fadeMatchup(true) : Promise.resolve();
+  let outgoing = Promise.resolve();
+  if (hadLineup) {
+    outgoing = fadeMatchup(true);
+  } else if (fadeEntry) {
+    outgoing = fadeOutDirectory().then(finished => {
+      if (finished && !controller.signal.aborted) {
+        activateView(matchupView);
+        window.scrollTo(0, 0);
+      }
+    });
+  }
   let changed = false;
   try {
     const [state] = await Promise.all([
@@ -440,8 +453,13 @@ async function showMatchup(url) {
     if (hadLineup) {
       renderResults();
       await preloadLineups(mediaController.signal);
+    } else if (fadeEntry && canFade(matchupView)) {
+      matchupView.inert = true;
+      matchupEntryFade = fadeIn(matchupView);
+      await matchupEntryFade.finished;
     }
   } catch (error) {
+    await outgoing;
     if (controller.signal.aborted) return;
     if (hadLineup) {
       setVoteStatus("Couldn’t load that matchup.");
@@ -453,6 +471,8 @@ async function showMatchup(url) {
       matchupLoadStatus.focus({ preventScroll: true });
     }
   } finally {
+    matchupEntryFade = null;
+    matchupView.inert = false;
     if (changed && !historyQueued) window.scrollTo(0, 0);
     if (historyQueued) matchupView.classList.remove("fading");
     else if (hadLineup && matchupView.classList.contains("fading")) await fadeMatchup(false);
@@ -539,30 +559,37 @@ function cancelDirectoryFade() {
   questionsView.inert = false;
 }
 
-async function showDirectoryStep({ fade, moveFocus, scrollToTop = false }) {
-  const animate = fade && !reducedMotion.matches && typeof questionsView.animate === "function";
-  const opacity = animate ? Number(getComputedStyle(questionsView).opacity) : 1;
-  cancelDirectoryFade();
-  if (animate && opacity > 0) {
-    const outgoing = questionsView.animate({ opacity: [opacity, 0] }, {
-      duration: 135, easing: "ease-in", fill: "forwards",
-    });
-    questionsView.inert = true;
-    directoryFade = outgoing;
-    try {
-      await outgoing.finished;
-    } catch {
-      return;
-    }
-    if (directoryFade !== outgoing) return;
-  }
+function canFade(view) {
+  return !reducedMotion.matches && typeof view.animate === "function";
+}
 
+function fadeIn(view) {
+  return view.animate({ opacity: [0, 1] }, { duration: 205, easing: "ease-out" });
+}
+
+async function fadeOutDirectory() {
+  const opacity = Number(getComputedStyle(questionsView).opacity);
+  cancelDirectoryFade();
+  const outgoing = questionsView.animate({ opacity: [opacity, 0] }, {
+    duration: 135, easing: "ease-in", fill: "forwards",
+  });
+  questionsView.inert = true;
+  directoryFade = outgoing;
+  try {
+    await outgoing.finished;
+  } catch {
+    return false;
+  }
+  return directoryFade === outgoing;
+}
+
+async function showDirectoryStep({ fade, moveFocus, scrollToTop = false }) {
+  const animate = fade && canFade(questionsView);
+  if (animate && !await fadeOutDirectory()) return;
   renderDirectory();
   cancelDirectoryFade();
   if (scrollToTop) window.scrollTo(0, 0);
-  if (animate && !reducedMotion.matches) {
-    directoryFade = questionsView.animate({ opacity: [0, 1] }, { duration: 205, easing: "ease-out" });
-  }
+  if (animate && canFade(questionsView)) directoryFade = fadeIn(questionsView);
   if (moveFocus) questionsTitle.focus({ preventScroll: true });
 }
 
@@ -584,8 +611,6 @@ function renderDirectory() {
   categoryChoices.hidden = !showCategories;
   modeChoices.hidden = !showModes;
   questionsList.hidden = !showQuestions;
-  changeCategory.hidden = showCategories;
-  changeMode.hidden = !showQuestions;
   dailyCard.hidden = !showCategories || !dailyCard.hasAttribute("href");
   catalogStatus.hidden = questionGroups.size > 0;
   catalogStatus.textContent = questionGroups.size ? "" : "No matchups are available right now.";
@@ -669,23 +694,36 @@ function openProfile(slot) {
 for (const button of modeChoices.querySelectorAll("[data-mode]")) {
   button.addEventListener("click", () => openQuestionStep(history.state.questions.category, button.dataset.mode));
 }
-changeCategory.addEventListener("click", () => openQuestionStep());
-changeMode.addEventListener("click", () => openQuestionStep(history.state.questions.category));
+directoryBack.addEventListener("click", () => {
+  if (history.state?.questions?.category || history.state?.enteredFromHome) {
+    history.back();
+  } else {
+    history.replaceState(null, "", "/");
+    window.scrollTo(0, 0);
+    syncLocation(true);
+  }
+});
 document.addEventListener("click", event => {
   const link = event.target.closest("a[data-route]");
   if (!link || event.defaultPrevented || event.button !== 0
     || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
   if (link.href === location.href) return;
-  history.pushState(null, "", link.href);
-  window.scrollTo(0, 0);
+  const enteredFromHome = currentView === homeView && link.pathname === "/questions";
+  history.pushState(enteredFromHome ? { enteredFromHome } : null, "", link.href);
+  if (currentView !== questionsView || link.pathname !== "/matchups" || !canFade(questionsView)) {
+    window.scrollTo(0, 0);
+  }
   syncLocation(true);
 });
 profileButtons.forEach((button, slot) => button.addEventListener("click", () => openProfile(slot)));
 catalogRetry.addEventListener("click", loadCatalog);
 window.addEventListener("popstate", () => syncLocation(true));
 reducedMotion.addEventListener("change", event => {
-  if (event.matches) directoryFade?.finish();
+  if (event.matches) {
+    directoryFade?.finish();
+    matchupEntryFade?.finish();
+  }
 });
 
 function wireDemo() {
