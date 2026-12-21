@@ -22,8 +22,8 @@
       <section class="home-hero" aria-labelledby="landing-title">
         <div class="hero-copy">
           <h1 id="landing-title" tabindex="-1">Who was <em>greater?</em></h1>
-          <p>Put famous people from different eras head to head. Pick a question, cast your vote, and see where everyone lands.</p>
-          <a class="start-voting" href="/questions" data-route>Start voting <span aria-hidden="true">↗</span></a>
+          <p>Put famous people from different eras head to head. Pick a category and a question, then vote to see where everyone lands.</p>
+          <a class="start-voting" href="/questions" data-route>Start voting</a>
         </div>
         <div class="demo-perspective" id="demo-perspective">
           <div class="demo-card" id="demo-card">
@@ -57,42 +57,43 @@
       <section class="home-rules" aria-labelledby="rules-title">
         <h2 id="rules-title">How it works</h2>
         <ol>
-          <li><strong>Pick a question</strong><span>From the best singer to the most aura.</span></li>
+          <li><strong>Pick a category</strong><span>Choose a matchup type, then pick your question.</span></li>
           <li><strong>See the face-off</strong><span>Two icons enter the lineup.</span></li>
           <li><strong>Cast your vote</strong><span>See the split and send the matchup to a friend.</span></li>
         </ol>
-        <a class="start-voting" href="/questions" data-route>Start voting <span aria-hidden="true">↗</span></a>
+        <a class="start-voting" href="/questions" data-route>Start voting</a>
       </section>
     </div>
     <section id="questions-view" class="question-picker" aria-labelledby="questions-title" hidden>
       <div class="directory-heading">
         <div>
-          <h1 id="questions-title" tabindex="-1">Pick the question.</h1>
-          <p>Choose what to settle. We’ll bring out the contenders.</p>
+          <h1 id="questions-title" tabindex="-1">Pick a category.</h1>
+          <p id="directory-context" hidden></p>
         </div>
         <a id="daily-card" class="daily-card" data-route hidden>
           <span class="eyebrow">Today’s Main Event</span>
           <strong id="daily-question"></strong>
           <span id="daily-people"></span>
-          <span class="daily-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-      <div class="directory-controls">
-        <fieldset class="mode-options">
-          <legend>Matchup type</legend>
-          <label><input type="radio" name="mode" value="career" checked aria-describedby="mode-help"> <span>Matched by career</span></label>
-          <label><input type="radio" name="mode" value="random" aria-describedby="mode-help"> <span>Surprise me</span></label>
-          <p id="mode-help"></p>
-        </fieldset>
-        <div class="question-search">
-          <label for="question-search">Search questions</label>
-          <input type="search" id="question-search" placeholder="Try “aura” or “fashion”">
-        </div>
+      <div class="directory-actions">
+        <button class="feature-button" id="change-category" type="button" hidden>Change category</button>
+        <button class="feature-button" id="change-mode" type="button" hidden>Change matchup type</button>
       </div>
-      <div id="filters" class="filters" role="group" aria-label="Question categories"></div>
+      <div id="category-choices" class="category-choices" role="group" aria-label="Question categories" hidden></div>
+      <div id="mode-choices" class="mode-choices" role="group" aria-label="Matchup types" hidden>
+        <button class="picker-card" type="button" data-mode="career" aria-labelledby="career-mode-title" aria-describedby="career-mode-description">
+          <strong id="career-mode-title">Matched by career</strong>
+          <span id="career-mode-description">Both contenders have experience relevant to the question.</span>
+        </button>
+        <button class="picker-card" type="button" data-mode="random" aria-labelledby="random-mode-title" aria-describedby="random-mode-description">
+          <strong id="random-mode-title">Randomized</strong>
+          <span id="random-mode-description">Contenders with walk-ins can come from any background.</span>
+        </button>
+      </div>
       <p id="catalog-status" role="status">Loading questions…</p>
       <button class="retry" id="catalog-retry" type="button" hidden>Try again</button>
-      <div id="questions" class="question-grid"></div>
+      <ul id="questions" class="question-list" hidden></ul>
     </section>
     <div id="matchup-view" class="matchup-view" hidden>
       <div id="matchup-pending" class="matchup-pending" hidden>

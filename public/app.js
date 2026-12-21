@@ -13,10 +13,14 @@ const matchupLoadStatus = document.querySelector("#matchup-load-status");
 const retryMatchup = document.querySelector("#retry-matchup");
 const matchupQuestion = document.querySelector("#matchup-question");
 const dailyCard = document.querySelector("#daily-card");
-const questionsGrid = document.querySelector("#questions");
-const filters = document.querySelector("#filters");
-const modeOptions = document.querySelector(".mode-options");
-const questionSearch = document.querySelector("#question-search");
+const questionsList = document.querySelector("#questions");
+const categoryChoices = document.querySelector("#category-choices");
+const modeChoices = document.querySelector("#mode-choices");
+const careerChoice = modeChoices.querySelector('[data-mode="career"]');
+const questionsTitle = document.querySelector("#questions-title");
+const directoryContext = document.querySelector("#directory-context");
+const changeCategory = document.querySelector("#change-category");
+const changeMode = document.querySelector("#change-mode");
 const catalogStatus = document.querySelector("#catalog-status");
 const catalogRetry = document.querySelector("#catalog-retry");
 const profileDialog = document.querySelector("#profile-dialog");
@@ -44,9 +48,8 @@ let pendingRead;
 let matchupLoad;
 let mediaController;
 let revealFrame = 0;
-let catalog;
+let questionGroups;
 let catalogLoading = false;
-let questionPreferences = { category: "All", search: "", mode: "career" };
 let historyQueued = false;
 let currentView;
 
@@ -359,11 +362,9 @@ function syncLocation(moveFocus = false) {
   }
   if (path === "/questions") {
     activateView(questionsView);
-    if (history.state?.questions) questionPreferences = history.state.questions;
-    syncQuestionControls();
-    if (catalog) renderQuestions();
+    if (questionGroups) renderDirectory();
     else loadCatalog();
-    if (moveFocus) document.querySelector("#questions-title").focus({ preventScroll: true });
+    if (moveFocus) questionsTitle.focus({ preventScroll: true });
     return;
   }
   activateView(homeView);
@@ -406,7 +407,7 @@ async function showMatchup(url) {
     results = state;
     const isFeatured = lineup.id === lineup.main_event?.id;
     const progress = document.querySelector("#progress");
-    const type = lineup.mode === "random" ? "Surprise me" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup";
+    const type = lineup.mode === "random" ? "Randomized" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup";
     progress.textContent = isFeatured
       ? "Today’s Main Event"
       : type + " · Matchup " + formatter.format(lineup.position + 1) + " of " + formatter.format(lineup.total);
@@ -520,92 +521,78 @@ retry.addEventListener("click", () => {
 });
 retryMatchup.addEventListener("click", () => showMatchup(loadUrl));
 
-function syncQuestionControls() {
-  questionSearch.value = questionPreferences.search;
-  const career = questionPreferences.mode === "career";
-  modeOptions.querySelector('[value="career"]').checked = career;
-  modeOptions.querySelector('[value="random"]').checked = !career;
-  document.querySelector("#mode-help").textContent = career
-    ? "Both contenders have experience relevant to the question."
-    : "Contenders with walk-ins can come from any background.";
-}
-
-function saveQuestionPreferences() {
-  history.replaceState({ ...history.state, questions: questionPreferences }, "");
-}
-
-function renderQuestions() {
-  const { category, search, mode } = questionPreferences;
-  const query = search.trim().toLocaleLowerCase();
-  const visible = catalog.filter(question =>
-    (category === "All" || question.category === category) && question.question.toLocaleLowerCase().includes(query),
-  );
-  const groups = new Map();
-  for (const question of visible) {
-    if (!groups.has(question.category)) {
-      const group = document.createElement("section");
-      const heading = document.createElement("h2");
-      const list = document.createElement("ul");
-      group.className = "question-group";
-      heading.textContent = question.category;
-      group.append(heading, list);
-      groups.set(question.category, group);
-    }
-    const item = document.createElement("li");
-    const link = document.createElement("a");
-    const action = document.createElement("span");
-    const arrow = document.createElement("span");
-    const surpriseOnly = mode === "career" && question.career_available === false;
-    link.className = "question-option";
-    link.href = matchupAddress({ topic: question.id, mode: surpriseOnly ? "random" : mode });
-    link.dataset.route = "";
-    if (surpriseOnly) {
-      const modeNote = document.createElement("small");
-      modeNote.textContent = "Surprise only";
-      action.append(modeNote);
-    }
-    arrow.setAttribute("aria-hidden", "true");
-    arrow.textContent = "→";
-    action.append(arrow);
-    link.append(question.question, action);
-    item.append(link);
-    groups.get(question.category).querySelector("ul").append(item);
-  }
-  questionsGrid.replaceChildren(...groups.values());
-  for (const button of filters.children) {
-    button.setAttribute("aria-pressed", String(button.textContent === category));
-  }
-  const count = visible.length;
-  catalogStatus.textContent = count === 0 ? "No questions match. Try another search or category."
-    : count === 1 ? "1 question" : formatter.format(count) + " questions";
+function openQuestionStep(category, mode) {
+  history.pushState({ questions: { category, mode } }, "");
+  renderDirectory();
+  window.scrollTo(0, 0);
+  questionsTitle.focus({ preventScroll: true });
 }
 
 function renderDirectory() {
-  const categories = ["All", ...new Set(catalog.map(question => question.category))];
-  filters.replaceChildren(...categories.map(category => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.textContent = category;
-    button.addEventListener("click", () => {
-      questionPreferences.category = category;
-      saveQuestionPreferences();
-      renderQuestions();
-    });
-    return button;
+  const { category, mode } = history.state?.questions ?? {};
+  const questions = questionGroups.get(category);
+  const careerQuestions = questions?.filter(question => question.career_available !== false);
+  const eligibleQuestions = mode === "random" ? questions : careerQuestions;
+  const showQuestions = Boolean(mode && eligibleQuestions?.length);
+  const showCategories = !questions;
+  const showModes = Boolean(questions && !showQuestions);
+
+  questionsTitle.textContent = showCategories ? "Pick a category."
+    : showModes ? "Choose a matchup type." : "Pick a question.";
+  directoryContext.hidden = showCategories;
+  directoryContext.textContent = showQuestions
+    ? category + " · " + (mode === "career" ? "Matched by career" : "Randomized")
+    : category ?? "";
+  categoryChoices.hidden = !showCategories;
+  modeChoices.hidden = !showModes;
+  questionsList.hidden = !showQuestions;
+  changeCategory.hidden = showCategories;
+  changeMode.hidden = !showQuestions;
+  dailyCard.hidden = !showCategories || !dailyCard.hasAttribute("href");
+  catalogStatus.hidden = questionGroups.size > 0;
+  catalogStatus.textContent = questionGroups.size ? "" : "No matchups are available right now.";
+
+  if (showModes) {
+    careerChoice.disabled = !careerQuestions.length;
+    document.querySelector("#career-mode-description").textContent = careerChoice.disabled
+      ? "Career matchups are unavailable in this category."
+      : "Both contenders have experience relevant to the question.";
+  }
+  questionsList.replaceChildren(...(showQuestions ? eligibleQuestions : []).map(question => {
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.className = "question-option";
+    link.href = matchupAddress({ topic: question.id, mode });
+    link.dataset.route = "";
+    link.textContent = question.question;
+    item.append(link);
+    return item;
   }));
-  renderQuestions();
 }
 
 async function loadCatalog() {
   if (catalogLoading) return;
   catalogLoading = true;
+  catalogStatus.hidden = false;
   catalogStatus.textContent = "Loading questions…";
   catalogRetry.hidden = true;
   try {
     const data = await request("/api/questions");
-    catalog = data.questions;
+    const groups = new Map();
+    for (const question of data.questions) {
+      if (!groups.has(question.category)) groups.set(question.category, []);
+      groups.get(question.category).push(question);
+    }
+    categoryChoices.replaceChildren(...Array.from(groups.keys(), category => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "picker-card";
+      button.textContent = category;
+      button.addEventListener("click", () => openQuestionStep(category));
+      return button;
+    }));
+    questionGroups = groups;
     const featured = data.main_event;
-    dailyCard.hidden = !featured;
     if (featured) {
       document.querySelector("#daily-question").textContent = featured.question;
       document.querySelector("#daily-people").textContent = featured.people.join(" vs. ");
@@ -641,24 +628,17 @@ function openProfile(slot) {
   profileDialog.showModal();
 }
 
-questionSearch.addEventListener("input", () => {
-  questionPreferences.search = questionSearch.value;
-  saveQuestionPreferences();
-  if (catalog) renderQuestions();
-});
-modeOptions.addEventListener("change", event => {
-  questionPreferences.mode = event.target.value;
-  saveQuestionPreferences();
-  syncQuestionControls();
-  if (catalog) renderQuestions();
-});
+for (const button of modeChoices.querySelectorAll("[data-mode]")) {
+  button.addEventListener("click", () => openQuestionStep(history.state.questions.category, button.dataset.mode));
+}
+changeCategory.addEventListener("click", () => openQuestionStep());
+changeMode.addEventListener("click", () => openQuestionStep(history.state.questions.category));
 document.addEventListener("click", event => {
   const link = event.target.closest("a[data-route]");
   if (!link || event.defaultPrevented || event.button !== 0
     || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
   if (link.href === location.href) return;
-  if (currentView === questionsView) saveQuestionPreferences();
   history.pushState(null, "", link.href);
   window.scrollTo(0, 0);
   syncLocation(true);
