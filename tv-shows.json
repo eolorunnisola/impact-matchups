@@ -1,0 +1,1996 @@
+{
+  "subcategories": [
+    {
+      "id": "80s-sitcoms",
+      "name": "’80s Sitcoms",
+      "years": "1980–1989"
+    },
+    {
+      "id": "90s-sitcoms",
+      "name": "’90s Sitcoms",
+      "years": "1990–1999"
+    },
+    {
+      "id": "2000s-sitcoms",
+      "name": "Early 2000s Sitcoms",
+      "years": "2000–2006"
+    },
+    {
+      "id": "90s-2000s-cartoons",
+      "name": "’90s & Early 2000s Cartoons",
+      "years": "1990–2006"
+    },
+    {
+      "id": "classic-anime",
+      "name": "Classic Anime",
+      "years": "1980–2006"
+    },
+    {
+      "id": "90s-2000s-teen-dramas",
+      "name": "’90s & Early 2000s Teen Dramas",
+      "years": "1990–2006"
+    },
+    {
+      "id": "2000s-crime-mystery",
+      "name": "Early 2000s Crime & Mystery",
+      "years": "2000–2006"
+    },
+    {
+      "id": "80s-90s-sci-fi-fantasy",
+      "name": "’80s & ’90s Sci-Fi & Fantasy",
+      "years": "1980–1999"
+    },
+    {
+      "id": "2000s-reality-competitions",
+      "name": "Early 2000s Reality Competitions",
+      "years": "2000–2006"
+    }
+  ],
+  "shows": [
+    {
+      "id": "cheers",
+      "name": "Cheers",
+      "year": 1982,
+      "country": "United States",
+      "premise": "Regulars and staff trade banter, rivalries, and heartbreak inside a cozy Boston neighborhood bar.",
+      "poster": "/media/tv/cheers.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/553/cheers"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/495/1238129.jpg"
+    },
+    {
+      "id": "seinfeld",
+      "name": "Seinfeld",
+      "year": 1989,
+      "country": "United States",
+      "premise": "A stand-up comedian and three neurotic Manhattan friends obsess over trivial social rules and daily inconveniences.",
+      "poster": "/media/tv/seinfeld.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/530/seinfeld"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/83/207960.jpg"
+    },
+    {
+      "id": "the-simpsons",
+      "name": "The Simpsons",
+      "year": 1989,
+      "country": "United States",
+      "premise": "A dysfunctional working-class family navigates absurd civic life in the fictional American town of Springfield.",
+      "poster": "/media/tv/the-simpsons.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/83/the-simpsons"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/637/1594614.jpg"
+    },
+    {
+      "id": "only-fools-and-horses",
+      "name": "Only Fools and Horses",
+      "year": 1981,
+      "country": "United Kingdom",
+      "premise": "Two South London brothers chase get-rich-quick schemes out of a beat-up three-wheeled van in Peckham.",
+      "poster": "/media/tv/only-fools-and-horses.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/2094/only-fools-and-horses"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/11/29077.jpg"
+    },
+    {
+      "id": "the-cosby-show",
+      "name": "The Cosby Show",
+      "year": 1984,
+      "country": "United States",
+      "premise": "An affluent Brooklyn obstetrician and his lawyer wife raise five opinionated kids with wit and discipline.",
+      "poster": "/media/tv/the-cosby-show.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/2084/the-cosby-show"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/313/782979.jpg"
+    },
+    {
+      "id": "the-golden-girls",
+      "name": "The Golden Girls",
+      "year": 1985,
+      "country": "United States",
+      "premise": "Four sharp-tongued older women share a Miami house, late-night cheesecake, and fiercely loyal friendships.",
+      "poster": "/media/tv/the-golden-girls.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/722/the-golden-girls"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15097.jpg"
+    },
+    {
+      "id": "blackadder",
+      "name": "Blackadder",
+      "year": 1983,
+      "country": "United Kingdom",
+      "premise": "Across four eras of British history, a cynical schemer and his dim-witted servant plot to climb the social ladder.",
+      "poster": "/media/tv/blackadder.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1072/blackadder"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/17102.jpg"
+    },
+    {
+      "id": "roseanne",
+      "name": "Roseanne",
+      "year": 1988,
+      "country": "United States",
+      "premise": "A blunt blue-collar couple in Illinois scrapes by financially while roasting each other and their kids.",
+      "poster": "/media/tv/roseanne.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/690/roseanne"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/50/125577.jpg"
+    },
+    {
+      "id": "family-ties",
+      "name": "Family Ties",
+      "year": 1982,
+      "country": "United States",
+      "premise": "Former 1960s hippie parents clash affectionately with their ambitious, buttoned-up teenage son in suburban Ohio.",
+      "poster": "/media/tv/family-ties.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/950/family-ties"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/495/1238844.jpg"
+    },
+    {
+      "id": "a-different-world",
+      "name": "A Different World",
+      "year": 1987,
+      "country": "United States",
+      "premise": "Students at a fictional historically Black college navigate academics, campus politics, and young adulthood.",
+      "poster": "/media/tv/a-different-world.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/7704/a-different-world"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/28/70808.jpg"
+    },
+    {
+      "id": "birds-of-a-feather",
+      "name": "Birds of a Feather",
+      "year": 1989,
+      "country": "United Kingdom",
+      "premise": "Two mismatched sisters move in together in suburban Essex after both of their husbands land in prison.",
+      "poster": "/media/tv/birds-of-a-feather.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/380/birds-of-a-feather"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/2/5559.jpg"
+    },
+    {
+      "id": "alf",
+      "name": "ALF",
+      "year": 1986,
+      "country": "United States",
+      "premise": "A sarcastic, cat-obsessed furry alien crash-lands into a suburban California garage and moves in with the family.",
+      "poster": "/media/tv/alf.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/848/alf"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15848.jpg"
+    },
+    {
+      "id": "friends",
+      "name": "Friends",
+      "year": 1994,
+      "country": "United States",
+      "premise": "Six twenty-something friends navigate careers, apartments, and tangled romances around a Manhattan coffeehouse.",
+      "poster": "/media/tv/friends.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/431/friends"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/41/104565.jpg"
+    },
+    {
+      "id": "frasier",
+      "name": "Frasier",
+      "year": 1993,
+      "country": "United States",
+      "premise": "A pompous psychiatrist hosts a Seattle call-in radio show while living with his gruff ex-cop father.",
+      "poster": "/media/tv/frasier.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/540/frasier"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/611/1528088.jpg"
+    },
+    {
+      "id": "mr-bean",
+      "name": "Mr. Bean",
+      "year": 1990,
+      "country": "United Kingdom",
+      "premise": "A childlike, mischievous loner turns everyday British errands into catastrophic slapstick disasters without saying a word.",
+      "poster": "/media/tv/mr-bean.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1719/mr-bean"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg"
+    },
+    {
+      "id": "father-ted",
+      "name": "Father Ted",
+      "year": 1995,
+      "country": "United Kingdom / Ireland",
+      "premise": "Three wildly dysfunctional Catholic priests and their tea-obsessed housekeeper endure exile on a remote Irish island.",
+      "poster": "/media/tv/father-ted.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/3254/father-ted"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/17/43679.jpg"
+    },
+    {
+      "id": "everybody-loves-raymond",
+      "name": "Everybody Loves Raymond",
+      "year": 1996,
+      "country": "United States",
+      "premise": "A mild-mannered sportswriter tries to keep peace between his wife and his overbearing parents living right across the street.",
+      "poster": "/media/tv/everybody-loves-raymond.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/573/everybody-loves-raymond"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/495/1238665.jpg"
+    },
+    {
+      "id": "yo-soy-betty-la-fea",
+      "name": "Yo soy Betty, la fea",
+      "year": 1999,
+      "country": "Colombia",
+      "premise": "A brilliant, socially awkward economist becomes assistant to a chaotic Bogotá fashion-house president.",
+      "poster": "/media/tv/yo-soy-betty-la-fea.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/40334/yo-soy-betty-la-fea"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/179/448655.jpg"
+    },
+    {
+      "id": "home-improvement",
+      "name": "Home Improvement",
+      "year": 1991,
+      "country": "United States",
+      "premise": "A macho Detroit cable-TV handyman causes endless household mishaps while raising three boys with his grounded wife.",
+      "poster": "/media/tv/home-improvement.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/544/home-improvement"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11457.jpg"
+    },
+    {
+      "id": "the-fresh-prince-of-bel-air",
+      "name": "The Fresh Prince of Bel-Air",
+      "year": 1990,
+      "country": "United States",
+      "premise": "A streetwise West Philadelphia teen moves in with his wealthy aunt and uncle in posh Bel-Air, California.",
+      "poster": "/media/tv/the-fresh-prince-of-bel-air.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/582/the-fresh-prince-of-bel-air"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11889.jpg"
+    },
+    {
+      "id": "will-grace",
+      "name": "Will & Grace",
+      "year": 1998,
+      "country": "United States",
+      "premise": "Two inseparable Manhattan best friends—a gay lawyer and a neurotic interior designer—share a home and two outrageous sidekicks.",
+      "poster": "/media/tv/will-grace.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/549/will-grace"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/524/1310566.jpg"
+    },
+    {
+      "id": "keeping-up-appearances",
+      "name": "Keeping Up Appearances",
+      "year": 1990,
+      "country": "United Kingdom",
+      "premise": "An relentlessly snobbish suburban housewife terrorizes her neighbors and husband while insisting her surname is pronounced \"Bouquet.\"",
+      "poster": "/media/tv/keeping-up-appearances.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/3837/keeping-up-appearances"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/19/48263.jpg"
+    },
+    {
+      "id": "one-foot-in-the-grave",
+      "name": "One Foot in the Grave",
+      "year": 1990,
+      "country": "United Kingdom",
+      "premise": "A perpetually exasperated forced-early retiree wages war against modern inconveniences and bizarre bad luck.",
+      "poster": "/media/tv/one-foot-in-the-grave.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/7753/one-foot-in-the-grave"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/28/71390.jpg"
+    },
+    {
+      "id": "the-vicar-of-dibley",
+      "name": "The Vicar of Dibley",
+      "year": 1994,
+      "country": "United Kingdom",
+      "premise": "A witty, chocolate-loving female vicar wins over a quirky English village council full of eccentric locals.",
+      "poster": "/media/tv/the-vicar-of-dibley.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1530/the-vicar-of-dibley"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/8/21325.jpg"
+    },
+    {
+      "id": "the-office-u-s",
+      "name": "The Office (U.S.)",
+      "year": 2005,
+      "country": "United States",
+      "premise": "A documentary crew films the awkward boss and deadpan staff of a mid-sized Pennsylvania paper company.",
+      "poster": "/media/tv/the-office-u-s.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/526/the-office"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg"
+    },
+    {
+      "id": "arrested-development",
+      "name": "Arrested Development",
+      "year": 2003,
+      "country": "United States",
+      "premise": "The only sensible son tries to hold together his wildly narcissistic, newly broke real-estate family.",
+      "poster": "/media/tv/arrested-development.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/321/arrested-development"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/338/846049.jpg"
+    },
+    {
+      "id": "the-office-uk",
+      "name": "The Office (UK)",
+      "year": 2001,
+      "country": "United Kingdom",
+      "premise": "A fame-hungry Slough paper-company manager mistakes his cringeworthy jokes for charismatic leadership in front of BBC cameras.",
+      "poster": "/media/tv/the-office-uk.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1292/the-office"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/93/234802.jpg"
+    },
+    {
+      "id": "curb-your-enthusiasm",
+      "name": "Curb Your Enthusiasm",
+      "year": 2000,
+      "country": "United States",
+      "premise": "A semi-fictionalized Larry David wanders Los Angeles turning minor social etiquette disputes into full-blown feuds.",
+      "poster": "/media/tv/curb-your-enthusiasm.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/551/curb-your-enthusiasm"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/500/1250735.jpg"
+    },
+    {
+      "id": "scrubs",
+      "name": "Scrubs",
+      "year": 2001,
+      "country": "United States",
+      "premise": "A daydreaming medical intern survives hospital chaos, a ferocious mentor, and lifelong friendship at Sacred Heart.",
+      "poster": "/media/tv/scrubs.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/532/scrubs"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11371.jpg"
+    },
+    {
+      "id": "its-always-sunny-in-philadelphia",
+      "name": "It's Always Sunny in Philadelphia",
+      "year": 2005,
+      "country": "United States",
+      "premise": "Five self-absorbed co-owners of a failing Philadelphia pub hatch increasingly petty, disastrous schemes.",
+      "poster": "/media/tv/its-always-sunny-in-philadelphia.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/347/its-always-sunny-in-philadelphia"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592247.jpg"
+    },
+    {
+      "id": "30-rock",
+      "name": "30 Rock",
+      "year": 2006,
+      "country": "United States",
+      "premise": "An overworked sketch-show head writer juggles eccentric actors and a slick corporate executive inside NBC’s headquarters.",
+      "poster": "/media/tv/30-rock.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/537/30-rock"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/467/1167896.jpg"
+    },
+    {
+      "id": "two-and-a-half-men",
+      "name": "Two and a Half Men",
+      "year": 2003,
+      "country": "United States",
+      "premise": "A carefree Malibu jingle writer’s bachelor life is upended when his uptight brother and young nephew move in.",
+      "poster": "/media/tv/two-and-a-half-men.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/130/two-and-a-half-men"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/118/296850.jpg"
+    },
+    {
+      "id": "aqui-no-hay-quien-viva",
+      "name": "Aquí no hay quien viva",
+      "year": 2003,
+      "country": "Spain",
+      "premise": "Chaotic, nosy residents of a historic Madrid apartment building wage constant warfare over hallway gossip and condo meetings.",
+      "poster": "/media/tv/aqui-no-hay-quien-viva.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/23409/aqui-no-hay-quien-viva"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/469/1172617.jpg"
+    },
+    {
+      "id": "peep-show",
+      "name": "Peep Show",
+      "year": 2003,
+      "country": "United Kingdom",
+      "premise": "First-person camera views and inner monologues expose the neurotic misadventures of two mismatched Croydon flatmates.",
+      "poster": "/media/tv/peep-show.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/383/peep-show"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/2/5567.jpg"
+    },
+    {
+      "id": "the-it-crowd",
+      "name": "The IT Crowd",
+      "year": 2006,
+      "country": "United Kingdom",
+      "premise": "Two socially awkward tech-support misfits and their tech-illiterate manager operate out of a grimy corporate basement.",
+      "poster": "/media/tv/the-it-crowd.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/539/the-it-crowd"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11405.jpg"
+    },
+    {
+      "id": "la-familia-p-luche",
+      "name": "La familia P. Luche",
+      "year": 2002,
+      "country": "Mexico",
+      "premise": "A bickering, hyper-exaggerated Mexican family lives in a surreal suburban home where everything is covered in plush fur.",
+      "poster": "/media/tv/la-familia-p-luche.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/29699/la-familia-p-luche"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/117/294975.jpg"
+    },
+    {
+      "id": "spongebob-squarepants",
+      "name": "SpongeBob SquarePants",
+      "year": 1999,
+      "country": "United States",
+      "premise": "An eternally optimistic sea sponge flips burgers and drives his grumpy squid neighbor crazy in Bikini Bottom.",
+      "poster": "/media/tv/spongebob-squarepants.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/713/spongebob-squarepants"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/594/1486607.jpg"
+    },
+    {
+      "id": "avatar-the-last-airbender",
+      "name": "Avatar: The Last Airbender",
+      "year": 2005,
+      "country": "United States",
+      "premise": "A lighthearted boy who can bend the four elements travels with young allies to restore balance to a war-torn world.",
+      "poster": "/media/tv/avatar-the-last-airbender.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/555/avatar-the-last-airbender"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/79/199224.jpg"
+    },
+    {
+      "id": "south-park",
+      "name": "South Park",
+      "year": 1997,
+      "country": "United States",
+      "premise": "Four foul-mouthed Colorado fourth-graders stumble through surreal, razor-sharp parodies of current events.",
+      "poster": "/media/tv/south-park.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/112/south-park"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/0/935.jpg"
+    },
+    {
+      "id": "family-guy",
+      "name": "Family Guy",
+      "year": 1999,
+      "country": "United States",
+      "premise": "A bumbling Rhode Island patriarch, his scheming infant, and his martini-drinking dog wreak cutaway-gag havoc.",
+      "poster": "/media/tv/family-guy.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/84/family-guy"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523259.jpg"
+    },
+    {
+      "id": "batman-the-animated-series",
+      "name": "Batman: The Animated Series",
+      "year": 1992,
+      "country": "United States",
+      "premise": "Gotham City’s dark vigilante battles tragic, stylized villains in an art-deco shadows-and-orchestra world.",
+      "poster": "/media/tv/batman-the-animated-series.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/757/batman-the-animated-series"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/80/202273.jpg"
+    },
+    {
+      "id": "futurama",
+      "name": "Futurama",
+      "year": 1999,
+      "country": "United States",
+      "premise": "A slacker pizza delivery guy wakes up 1,000 years in the future and joins a chaotic interplanetary courier crew.",
+      "poster": "/media/tv/futurama.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/538/futurama"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/633/1584696.jpg"
+    },
+    {
+      "id": "peppa-pig",
+      "name": "Peppa Pig",
+      "year": 2004,
+      "country": "United Kingdom",
+      "premise": "A cheeky young pig and her family turn puddles, playdates, and everyday errands into gentle 5-minute adventures.",
+      "poster": "/media/tv/peppa-pig.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/4972/peppa-pig"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/48/122268.jpg"
+    },
+    {
+      "id": "rugrats",
+      "name": "Rugrats",
+      "year": 1991,
+      "country": "United States",
+      "premise": "Toddlers turn ordinary living rooms and backyards into epic quests whenever their oblivious parents look away.",
+      "poster": "/media/tv/rugrats.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/421/rugrats"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007439.jpg"
+    },
+    {
+      "id": "rockos-modern-life",
+      "name": "Rocko's Modern Life",
+      "year": 1993,
+      "country": "United States",
+      "premise": "An anxious Australian wallaby struggles with adult bills, grocery runs, and bizarre neighbors in suburban O-Town.",
+      "poster": "/media/tv/rockos-modern-life.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/6322/rockos-modern-life"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/24/60503.jpg"
+    },
+    {
+      "id": "samurai-jack",
+      "name": "Samurai Jack",
+      "year": 2001,
+      "country": "United States",
+      "premise": "A noble warrior flung into a dystopian future roams silently through stylized worlds seeking a portal home.",
+      "poster": "/media/tv/samurai-jack.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1603/samurai-jack"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/8/21799.jpg"
+    },
+    {
+      "id": "teen-titans",
+      "name": "Teen Titans",
+      "year": 2003,
+      "country": "United States",
+      "premise": "Five young superheroes live together in a coastal tower, balancing adolescent drama with high-stakes supervillain battles.",
+      "poster": "/media/tv/teen-titans.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/765/teen-titans"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15290.jpg"
+    },
+    {
+      "id": "the-powerpuff-girls",
+      "name": "The Powerpuff Girls",
+      "year": 1998,
+      "country": "United States",
+      "premise": "Three kindergarten sisters created in a lab accident defend Townsville from monsters before bedtime.",
+      "poster": "/media/tv/the-powerpuff-girls.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1955/the-powerpuff-girls"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/11/27896.jpg"
+    },
+    {
+      "id": "one-piece",
+      "name": "One Piece",
+      "year": 1999,
+      "country": "Japan",
+      "premise": "A rubber-limbed pirate captain recruits a loyal crew to sail perilous seas in pursuit of the ultimate treasure.",
+      "poster": "/media/tv/one-piece.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1505/one-piece"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/504/1262497.jpg"
+    },
+    {
+      "id": "neon-genesis-evangelion",
+      "name": "Neon Genesis Evangelion",
+      "year": 1995,
+      "country": "Japan",
+      "premise": "A reluctant teenager is summoned to pilot a biomechanical giant against mysterious invaders threatening humanity.",
+      "poster": "/media/tv/neon-genesis-evangelion.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1925/neon-genesis-evangelion"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/11/27792.jpg"
+    },
+    {
+      "id": "dragon-ball-z",
+      "name": "Dragon Ball Z",
+      "year": 1989,
+      "country": "Japan",
+      "premise": "Earth’s mightiest martial artists push past human limits to defend the universe from escalating cosmic threats.",
+      "poster": "/media/tv/dragon-ball-z.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/2103/dragon-ball-z"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/11/29190.jpg"
+    },
+    {
+      "id": "cowboy-bebop",
+      "name": "Cowboy Bebop",
+      "year": 1998,
+      "country": "Japan",
+      "premise": "A ragtag crew of cash-strapped bounty hunters drifts across a colonized solar system chasing criminals and outrunning their pasts.",
+      "poster": "/media/tv/cowboy-bebop.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1121/cowboy-bebop"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/178/446548.jpg"
+    },
+    {
+      "id": "naruto",
+      "name": "Naruto",
+      "year": 2002,
+      "country": "Japan",
+      "premise": "A loud, ostracized young ninja trains relentlessly to earn his village’s respect and become its leader.",
+      "poster": "/media/tv/naruto.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/495/naruto"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/3/9744.jpg"
+    },
+    {
+      "id": "death-note",
+      "name": "Death Note",
+      "year": 2006,
+      "country": "Japan",
+      "premise": "A brilliant high schooler discovers a supernatural notebook and enters a high-stakes cat-and-mouse duel with an eccentric detective.",
+      "poster": "/media/tv/death-note.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/40/death-note"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249019.jpg"
+    },
+    {
+      "id": "sailor-moon",
+      "name": "Sailor Moon",
+      "year": 1992,
+      "country": "Japan",
+      "premise": "A clumsy middle-school girl discovers she is a lunar warrior destined to unite fellow guardians against cosmic evil.",
+      "poster": "/media/tv/sailor-moon.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/5476/bishoujo-senshi-sailor-moon"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/291/728726.jpg"
+    },
+    {
+      "id": "chibi-maruko-chan",
+      "name": "Chibi Maruko-chan",
+      "year": 1990,
+      "country": "Japan",
+      "premise": "A daydreaming nine-year-old girl navigates quirky classmates and multi-generational family life in 1970s Shizuoka.",
+      "poster": "/media/tv/chibi-maruko-chan.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/22517/chibi-maruko-chan"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/83/207764.jpg"
+    },
+    {
+      "id": "crayon-shin-chan",
+      "name": "Crayon Shin-chan",
+      "year": 1992,
+      "country": "Japan",
+      "premise": "A hilariously blunt five-year-old drives his parents, teachers, and neighbors to distraction in suburban Kasukabe.",
+      "poster": "/media/tv/crayon-shin-chan.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/29247/crayon-shin-chan"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/116/291841.jpg"
+    },
+    {
+      "id": "detective-conan",
+      "name": "Detective Conan",
+      "year": 1996,
+      "country": "Japan",
+      "premise": "A teenage sleuth shrunk into a child’s body secretly solves baffling whodunits while hunting the syndicate behind his condition.",
+      "poster": "/media/tv/detective-conan.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/5429/detective-conan"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/646/1616242.jpg"
+    },
+    {
+      "id": "code-geass-lelouch-of-the-rebellion",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "year": 2006,
+      "country": "Japan",
+      "premise": "An exiled prince gains a hypnotic power of absolute command and leads a masked rebellion against a superpower empire.",
+      "poster": "/media/tv/code-geass-lelouch-of-the-rebellion.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/5276/code-geass-hangyaku-no-lelouch"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/290/727128.jpg"
+    },
+    {
+      "id": "slam-dunk",
+      "name": "Slam Dunk",
+      "year": 1993,
+      "country": "Japan",
+      "premise": "A hot-headed high school delinquent joins the basketball team to impress a classmate and discovers a fierce passion for the game.",
+      "poster": "/media/tv/slam-dunk.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/4254/slam-dunk"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/20/50928.jpg"
+    },
+    {
+      "id": "buffy-the-vampire-slayer",
+      "name": "Buffy the Vampire Slayer",
+      "year": 1997,
+      "country": "United States",
+      "premise": "A quick-witted California teen balances high school homework and friendships with her secret calling as a monster hunter.",
+      "poster": "/media/tv/buffy-the-vampire-slayer.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/427/buffy-the-vampire-slayer"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/2/7490.jpg"
+    },
+    {
+      "id": "beverly-hills-90210",
+      "name": "Beverly Hills, 90210",
+      "year": 1990,
+      "country": "United States",
+      "premise": "Midwest twins transfer to an ultra-wealthy Beverly Hills high school and navigate friendships, romance, and scandal.",
+      "poster": "/media/tv/beverly-hills-90210.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/818/beverly-hills-90210"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/495/1237709.jpg"
+    },
+    {
+      "id": "gilmore-girls",
+      "name": "Gilmore Girls",
+      "year": 2000,
+      "country": "United States",
+      "premise": "A fast-talking single mother and her bookish teenage daughter navigate small-town quirks, prep school, and family ties in Connecticut.",
+      "poster": "/media/tv/gilmore-girls.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/525/gilmore-girls"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11308.jpg"
+    },
+    {
+      "id": "the-o-c",
+      "name": "The O.C.",
+      "year": 2003,
+      "country": "United States",
+      "premise": "A guarded teen from a rough neighborhood is taken in by a warm-hearted public defender’s family in affluent Orange County.",
+      "poster": "/media/tv/the-o-c.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/776/the-oc"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15394.jpg"
+    },
+    {
+      "id": "smallville",
+      "name": "Smallville",
+      "year": 2001,
+      "country": "United States",
+      "premise": "A Kansas farmboy hides emerging alien superpowers while surviving high school crushes and small-town mysteries.",
+      "poster": "/media/tv/smallville.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/435/smallville"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/79/199609.jpg"
+    },
+    {
+      "id": "degrassi-the-next-generation",
+      "name": "Degrassi: The Next Generation",
+      "year": 2001,
+      "country": "Canada",
+      "premise": "Students at a diverse Toronto school grow up from seventh grade through graduation while confronting real-world adolescent pressures.",
+      "poster": "/media/tv/degrassi-the-next-generation.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/3628/degrassi"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/18/47039.jpg"
+    },
+    {
+      "id": "dawsons-creek",
+      "name": "Dawson's Creek",
+      "year": 1998,
+      "country": "United States",
+      "premise": "Four hyper-articulate teenagers in a quiet Massachusetts coastal town wrestle with first loves, ambition, and growing apart.",
+      "poster": "/media/tv/dawsons-creek.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/845/dawsons-creek"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/81/204413.jpg"
+    },
+    {
+      "id": "one-tree-hill",
+      "name": "One Tree Hill",
+      "year": 2003,
+      "country": "United States",
+      "premise": "Two estranged half-brothers in a basketball-obsessed North Carolina town clash on the court and in their personal lives.",
+      "poster": "/media/tv/one-tree-hill.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/560/one-tree-hill"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11665.jpg"
+    },
+    {
+      "id": "meteor-garden-2001",
+      "name": "Meteor Garden (2001)",
+      "year": 2001,
+      "country": "Taiwan",
+      "premise": "A fierce working-class student stands up to four wealthy, untouchable heirs who rule her elite university.",
+      "poster": "/media/tv/meteor-garden-2001.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/11787/meteor-garden"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/39/99203.jpg"
+    },
+    {
+      "id": "hana-yori-dango",
+      "name": "Hana Yori Dango",
+      "year": 2005,
+      "country": "Japan",
+      "premise": "A stubborn scholarship student challenges the wealthy F4 clique at a prestigious Tokyo academy.",
+      "poster": "/media/tv/hana-yori-dango.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/6423/hana-yori-dango"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/24/61393.jpg"
+    },
+    {
+      "id": "heartbreak-high",
+      "name": "Heartbreak High",
+      "year": 1994,
+      "country": "Australia",
+      "premise": "Multicultural students at an inner-Sydney public high school confront class, identity, and messy teen relationships.",
+      "poster": "/media/tv/heartbreak-high.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/3992/heartbreak-high"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/19/49247.jpg"
+    },
+    {
+      "id": "freaks-and-geeks",
+      "name": "Freaks and Geeks",
+      "year": 1999,
+      "country": "United States",
+      "premise": "A gifted Michigan high schooler drifts toward a rebellious crowd while her younger brother navigates freshman awkwardness in 1980.",
+      "poster": "/media/tv/freaks-and-geeks.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/755/freaks-and-geeks"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239324.jpg"
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "year": 2002,
+      "country": "United States",
+      "premise": "Each season examines Baltimore through a different civic institution—police, drug trade, docks, politics, schools, and media.",
+      "poster": "/media/tv/the-wire.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/179/the-wire"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/504/1260189.jpg"
+    },
+    {
+      "id": "csi-crime-scene-investigation",
+      "name": "CSI: Crime Scene Investigation",
+      "year": 2000,
+      "country": "United States",
+      "premise": "Night-shift Las Vegas forensic scientists reconstruct baffling murders using trace evidence and high-tech lab work.",
+      "poster": "/media/tv/csi-crime-scene-investigation.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/109/csi-crime-scene-investigation"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/0/887.jpg"
+    },
+    {
+      "id": "ncis",
+      "name": "NCIS",
+      "year": 2003,
+      "country": "United States",
+      "premise": "A seasoned special agent leads a tight-knit team investigating crimes tied to the U.S. Navy and Marine Corps.",
+      "poster": "/media/tv/ncis.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/60/ncis"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/78/196124.jpg"
+    },
+    {
+      "id": "the-shield",
+      "name": "The Shield",
+      "year": 2002,
+      "country": "United States",
+      "premise": "A corrupt, hyper-effective Los Angeles police strike team delivers street results while hiding its own crimes from internal affairs.",
+      "poster": "/media/tv/the-shield.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/663/the-shield"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/55/138892.jpg"
+    },
+    {
+      "id": "24",
+      "name": "24",
+      "year": 2001,
+      "country": "United States",
+      "premise": "Each 24-episode season unfolds in real time as a relentless counter-terrorism agent races the clock to stop national plots.",
+      "poster": "/media/tv/24.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/167/24"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/0/2330.jpg"
+    },
+    {
+      "id": "criminal-minds",
+      "name": "Criminal Minds",
+      "year": 2005,
+      "country": "United States",
+      "premise": "An elite FBI Behavioral Analysis Unit profiles the psychology of serial offenders to anticipate their next move.",
+      "poster": "/media/tv/criminal-minds.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/81/criminal-minds"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/59/147662.jpg"
+    },
+    {
+      "id": "dexter",
+      "name": "Dexter",
+      "year": 2006,
+      "country": "United States",
+      "premise": "A Miami police blood-spatter analyst leads a secret double life tracking down killers who slipped past the justice system.",
+      "poster": "/media/tv/dexter.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/161/dexter"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246067.jpg"
+    },
+    {
+      "id": "prison-break",
+      "name": "Prison Break",
+      "year": 2005,
+      "country": "United States",
+      "premise": "A structural engineer deliberately gets himself incarcerated to break his wrongly convicted brother out of a maximum-security prison.",
+      "poster": "/media/tv/prison-break.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/541/prison-break"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/104/261034.jpg"
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "year": 2002,
+      "country": "United States",
+      "premise": "A brilliant former San Francisco detective battling severe OCD and phobias consults on seemingly impossible cases.",
+      "poster": "/media/tv/monk.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/543/monk"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11451.jpg"
+    },
+    {
+      "id": "veronica-mars",
+      "name": "Veronica Mars",
+      "year": 2004,
+      "country": "United States",
+      "premise": "A sharp-tongued high schooler moons as a private investigator uncovering dark secrets inside a class-divided California beach town.",
+      "poster": "/media/tv/veronica-mars.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/473/veronica-mars"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/9/24539.jpg"
+    },
+    {
+      "id": "without-a-trace",
+      "name": "Without a Trace",
+      "year": 2002,
+      "country": "United States",
+      "premise": "An FBI Missing Persons Unit reconstructs the final hours of vanished New Yorkers to trace where—and why—they disappeared.",
+      "poster": "/media/tv/without-a-trace.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/813/without-a-trace"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15665.jpg"
+    },
+    {
+      "id": "cold-case",
+      "name": "Cold Case",
+      "year": 2003,
+      "country": "United States",
+      "premise": "Philadelphia homicide detectives reopen unsolved decades-old murders using period music and modern forensics.",
+      "poster": "/media/tv/cold-case.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/772/cold-case"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/6/15363.jpg"
+    },
+    {
+      "id": "star-trek-the-next-generation",
+      "name": "Star Trek: The Next Generation",
+      "year": 1987,
+      "country": "United States",
+      "premise": "A diplomatic starship captain and his crew explore uncharted space a century after the original Enterprise.",
+      "poster": "/media/tv/star-trek-the-next-generation.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/491/star-trek-the-next-generation"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/496/1242352.jpg"
+    },
+    {
+      "id": "the-x-files",
+      "name": "The X-Files",
+      "year": 1993,
+      "country": "United States",
+      "premise": "A true-believing FBI agent and his skeptical scientist partner investigate paranormal cases and hidden government secrets.",
+      "poster": "/media/tv/the-x-files.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/430/the-x-files"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/62/155395.jpg"
+    },
+    {
+      "id": "stargate-sg-1",
+      "name": "Stargate SG-1",
+      "year": 1997,
+      "country": "United States / Canada",
+      "premise": "A four-person team steps through an ancient wormhole ring to forge alliances and defend Earth from alien empires.",
+      "poster": "/media/tv/stargate-sg-1.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/204/stargate-sg1"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/1/3027.jpg"
+    },
+    {
+      "id": "babylon-5",
+      "name": "Babylon 5",
+      "year": 1993,
+      "country": "United States",
+      "premise": "Diplomats from rival alien worlds meet aboard a five-mile neutral space station as a galactic shadow war brews.",
+      "poster": "/media/tv/babylon-5.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/475/babylon-5"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/80/200201.jpg"
+    },
+    {
+      "id": "star-trek-deep-space-nine",
+      "name": "Star Trek: Deep Space Nine",
+      "year": 1993,
+      "country": "United States",
+      "premise": "Starfleet officers administer a strategic frontier space station beside a newly discovered stable wormhole.",
+      "poster": "/media/tv/star-trek-deep-space-nine.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/493/star-trek-deep-space-nine"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/382/955996.jpg"
+    },
+    {
+      "id": "farscape",
+      "name": "Farscape",
+      "year": 1999,
+      "country": "Australia / United States",
+      "premise": "A modern astronaut hurled across the galaxy joins an unruly crew of escaped alien prisoners aboard a living ship.",
+      "poster": "/media/tv/farscape.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/429/farscape"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/3/7531.jpg"
+    },
+    {
+      "id": "red-dwarf",
+      "name": "Red Dwarf",
+      "year": 1988,
+      "country": "United Kingdom",
+      "premise": "Three million years in deep space, the last surviving human bickers with a hologram, a creature evolved from his cat, and a neurotic android.",
+      "poster": "/media/tv/red-dwarf.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/368/red-dwarf"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/2/5497.jpg"
+    },
+    {
+      "id": "twin-peaks",
+      "name": "Twin Peaks",
+      "year": 1990,
+      "country": "United States",
+      "premise": "A quirky, coffee-loving FBI agent investigates a murder in a misty Pacific Northwest logging town hiding uncanny forces.",
+      "poster": "/media/tv/twin-peaks.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/156/twin-peaks"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/397/992910.jpg"
+    },
+    {
+      "id": "xena-warrior-princess",
+      "name": "Xena: Warrior Princess",
+      "year": 1995,
+      "country": "New Zealand / United States",
+      "premise": "A formidable warrior seeking redemption travels ancient mythological lands with a quick-witted bard companion.",
+      "poster": "/media/tv/xena-warrior-princess.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/437/xena-warrior-princess"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/3/9021.jpg"
+    },
+    {
+      "id": "star-trek-voyager",
+      "name": "Star Trek: Voyager",
+      "year": 1995,
+      "country": "United States",
+      "premise": "Stranded 70,000 light-years from Earth, a Starfleet captain unites her crew and former rebels for a perilous journey home.",
+      "poster": "/media/tv/star-trek-voyager.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/492/star-trek-voyager"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/362/907309.jpg"
+    },
+    {
+      "id": "the-outer-limits-1995",
+      "name": "The Outer Limits (1995)",
+      "year": 1995,
+      "country": "Canada / United States",
+      "premise": "Standalone episodes explore unsettling twists of futuristic technology, alien contact, and human ambition.",
+      "poster": "/media/tv/the-outer-limits-1995.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/2289/the-outer-limits"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/12/31574.jpg"
+    },
+    {
+      "id": "sliders",
+      "name": "Sliders",
+      "year": 1995,
+      "country": "United States / Canada",
+      "premise": "A young physics prodigy and three companions bounce through parallel alternate-history Earths while trying to find home.",
+      "poster": "/media/tv/sliders.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/583/sliders"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/4/11896.jpg"
+    },
+    {
+      "id": "survivor-u-s",
+      "name": "Survivor (U.S.)",
+      "year": 2000,
+      "country": "United States",
+      "premise": "Strangers stranded in a remote wilderness compete in challenges, build alliances, and vote each other out for $1 million.",
+      "poster": "/media/tv/survivor-u-s.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/114/survivor"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/347/868176.jpg"
+    },
+    {
+      "id": "american-idol",
+      "name": "American Idol",
+      "year": 2002,
+      "country": "United States",
+      "premise": "Everyday vocalists audition before blunt celebrity judges before nationwide viewers vote weekly to crown a pop star.",
+      "poster": "/media/tv/american-idol.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/288/american-idol"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/1/4896.jpg"
+    },
+    {
+      "id": "super-girl",
+      "name": "Super Girl",
+      "year": 2004,
+      "country": "China",
+      "premise": "Open-entry female vocalists from across China compete for nationwide mobile-text votes on Hunan Satellite TV.",
+      "poster": "/media/tv/super-girl.webp",
+      "poster_credit": {
+        "name": "MangoTV",
+        "url": "https://w.mgtv.com/b/54734/684795.html"
+      },
+      "poster_origin": "https://i3.hitv.com/p1/20140729/1114532121C.jpg"
+    },
+    {
+      "id": "pop-idol",
+      "name": "Pop Idol",
+      "year": 2001,
+      "country": "United Kingdom",
+      "premise": "Aspiring British singers face Simon Cowell’s judging panel and live public phone voting for a recording contract.",
+      "poster": "/media/tv/pop-idol.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/16128/pop-idol"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/53/134911.jpg"
+    },
+    {
+      "id": "dancing-with-the-stars-u-s",
+      "name": "Dancing with the Stars (U.S.)",
+      "year": 2005,
+      "country": "United States",
+      "premise": "Celebrities pair with professional ballroom dancers to learn new weekly routines judged by pros and viewer votes.",
+      "poster": "/media/tv/dancing-with-the-stars-u-s.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/71/dancing-with-the-stars"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/358/895847.jpg"
+    },
+    {
+      "id": "americas-got-talent",
+      "name": "America's Got Talent",
+      "year": 2006,
+      "country": "United States",
+      "premise": "Singers, magicians, acrobats, and novelty acts of all ages compete on one stage for a million-dollar variety prize.",
+      "poster": "/media/tv/americas-got-talent.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/289/americas-got-talent"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/518/1296648.jpg"
+    },
+    {
+      "id": "the-amazing-race",
+      "name": "The Amazing Race",
+      "year": 2001,
+      "country": "United States",
+      "premise": "Two-person teams race around the world deciphering clues, navigating airports, and completing local cultural challenges.",
+      "poster": "/media/tv/the-amazing-race.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/18/the-amazing-race"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/0/173.jpg"
+    },
+    {
+      "id": "operacion-triunfo",
+      "name": "Operación Triunfo",
+      "year": 2001,
+      "country": "Spain",
+      "premise": "Young Spanish singers live and train together inside a televised music academy while competing in weekly live galas.",
+      "poster": "/media/tv/operacion-triunfo.webp",
+      "poster_credit": {
+        "name": "RTVE",
+        "url": "https://www.rtve.es/play/videos/musica-en-el-archivo-de-rtve/resumen-del-primer-programa-primera-edicion-operacion-triunfo/669518/"
+      },
+      "poster_origin": "https://img.rtve.es/v/669518/?w=1600"
+    },
+    {
+      "id": "big-brother-u-s",
+      "name": "Big Brother (U.S.)",
+      "year": 2000,
+      "country": "United States",
+      "premise": "Houseguests cut off from the outside world under 24/7 cameras compete for power and secretly scheme to avoid weekly eviction.",
+      "poster": "/media/tv/big-brother-u-s.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/1453/big-brother"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/8/20940.jpg"
+    },
+    {
+      "id": "the-apprentice-u-s",
+      "name": "The Apprentice (U.S.)",
+      "year": 2004,
+      "country": "United States",
+      "premise": "Business candidates complete high-pressure sales and marketing tasks each week to avoid being fired in the boardroom.",
+      "poster": "/media/tv/the-apprentice-u-s.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/18754/the-apprentice"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/64/161699.jpg"
+    },
+    {
+      "id": "project-runway",
+      "name": "Project Runway",
+      "year": 2004,
+      "country": "United States",
+      "premise": "Aspiring fashion designers race tight budgets and deadlines to create runway-ready garments judged by industry icons.",
+      "poster": "/media/tv/project-runway.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/687/project-runway"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/364/911634.jpg"
+    },
+    {
+      "id": "top-chef",
+      "name": "Top Chef",
+      "year": 2006,
+      "country": "United States",
+      "premise": "Professional chefs battle through high-stress Quickfire and Elimination cooking challenges for culinary prestige and prize money.",
+      "poster": "/media/tv/top-chef.webp",
+      "poster_credit": {
+        "name": "TVmaze",
+        "url": "https://www.tvmaze.com/shows/295/top-chef"
+      },
+      "poster_origin": "https://static.tvmaze.com/uploads/images/original_untouched/616/1540600.jpg"
+    }
+  ],
+  "questions": [
+    {
+      "id": "tv-random-episode",
+      "subcategory": "80s-sitcoms",
+      "question": "Which sitcom is still funny if you drop into a completely random episode with zero context?",
+      "opener": [
+        "seinfeld",
+        "the-golden-girls"
+      ],
+      "eligible": [
+        "cheers",
+        "seinfeld",
+        "the-simpsons",
+        "only-fools-and-horses",
+        "the-cosby-show",
+        "the-golden-girls",
+        "blackadder",
+        "roseanne",
+        "family-ties",
+        "a-different-world",
+        "birds-of-a-feather",
+        "alf"
+      ]
+    },
+    {
+      "id": "tv-working-class",
+      "subcategory": "80s-sitcoms",
+      "question": "Which ’80s sitcom has the most realistic, relatable working-class vibe?",
+      "opener": [
+        "only-fools-and-horses",
+        "roseanne"
+      ],
+      "eligible": [
+        "the-simpsons",
+        "only-fools-and-horses",
+        "roseanne",
+        "birds-of-a-feather"
+      ]
+    },
+    {
+      "id": "tv-ensembles",
+      "subcategory": "80s-sitcoms",
+      "question": "Which ensemble would you actually want to hang out with after a long day at work?",
+      "opener": [
+        "cheers",
+        "a-different-world"
+      ],
+      "eligible": [
+        "cheers",
+        "seinfeld",
+        "only-fools-and-horses",
+        "the-cosby-show",
+        "the-golden-girls",
+        "blackadder",
+        "family-ties",
+        "a-different-world",
+        "birds-of-a-feather",
+        "alf"
+      ]
+    },
+    {
+      "id": "tv-first-time-watch",
+      "subcategory": "90s-sitcoms",
+      "question": "Which ’90s sitcom aged the cleanest for a first-time viewer in 2026?",
+      "opener": [
+        "frasier",
+        "friends"
+      ],
+      "eligible": [
+        "friends",
+        "frasier",
+        "mr-bean",
+        "father-ted",
+        "everybody-loves-raymond",
+        "yo-soy-betty-la-fea",
+        "home-improvement",
+        "the-fresh-prince-of-bel-air",
+        "will-grace",
+        "keeping-up-appearances",
+        "one-foot-in-the-grave",
+        "the-vicar-of-dibley"
+      ]
+    },
+    {
+      "id": "tv-comedy-translates",
+      "subcategory": "90s-sitcoms",
+      "question": "Which comedy can make someone laugh in a country where they don't speak the original language?",
+      "opener": [
+        "mr-bean",
+        "yo-soy-betty-la-fea"
+      ],
+      "eligible": [
+        "mr-bean",
+        "father-ted",
+        "yo-soy-betty-la-fea",
+        "home-improvement",
+        "will-grace",
+        "keeping-up-appearances",
+        "one-foot-in-the-grave",
+        "the-vicar-of-dibley"
+      ]
+    },
+    {
+      "id": "tv-quotable-side-characters",
+      "subcategory": "90s-sitcoms",
+      "question": "Which show has the sharpest, most quotable side characters?",
+      "opener": [
+        "father-ted",
+        "everybody-loves-raymond"
+      ],
+      "eligible": [
+        "friends",
+        "frasier",
+        "father-ted",
+        "everybody-loves-raymond",
+        "home-improvement",
+        "the-fresh-prince-of-bel-air",
+        "will-grace",
+        "keeping-up-appearances",
+        "one-foot-in-the-grave",
+        "the-vicar-of-dibley"
+      ]
+    },
+    {
+      "id": "tv-secondhand-embarrassment",
+      "subcategory": "2000s-sitcoms",
+      "question": "Which sitcom gives you more secondhand embarrassment—in the best possible way?",
+      "opener": [
+        "the-office-uk",
+        "curb-your-enthusiasm"
+      ],
+      "eligible": [
+        "the-office-u-s",
+        "the-office-uk",
+        "curb-your-enthusiasm",
+        "its-always-sunny-in-philadelphia",
+        "two-and-a-half-men",
+        "aqui-no-hay-quien-viva",
+        "peep-show",
+        "the-it-crowd"
+      ]
+    },
+    {
+      "id": "tv-hidden-jokes",
+      "subcategory": "2000s-sitcoms",
+      "question": "Which show rewards a second rewatch with the most hidden jokes you missed the first time?",
+      "opener": [
+        "arrested-development",
+        "30-rock"
+      ],
+      "eligible": [
+        "the-office-u-s",
+        "arrested-development",
+        "scrubs",
+        "its-always-sunny-in-philadelphia",
+        "30-rock",
+        "peep-show",
+        "the-it-crowd",
+        "la-familia-p-luche"
+      ]
+    },
+    {
+      "id": "tv-chaotic-neighbors",
+      "subcategory": "2000s-sitcoms",
+      "question": "Which chaotic group of coworkers, roommates, or neighbors would drive you out of the building fastest?",
+      "opener": [
+        "aqui-no-hay-quien-viva",
+        "its-always-sunny-in-philadelphia"
+      ],
+      "eligible": [
+        "the-office-u-s",
+        "arrested-development",
+        "the-office-uk",
+        "curb-your-enthusiasm",
+        "scrubs",
+        "its-always-sunny-in-philadelphia",
+        "30-rock",
+        "two-and-a-half-men",
+        "aqui-no-hay-quien-viva",
+        "peep-show",
+        "the-it-crowd",
+        "la-familia-p-luche"
+      ]
+    },
+    {
+      "id": "tv-adult-rewatch",
+      "subcategory": "90s-2000s-cartoons",
+      "question": "Which cartoon hits harder when you rewatch it as an adult than when you saw it as a kid?",
+      "opener": [
+        "avatar-the-last-airbender",
+        "rockos-modern-life"
+      ],
+      "eligible": [
+        "spongebob-squarepants",
+        "avatar-the-last-airbender",
+        "south-park",
+        "family-guy",
+        "batman-the-animated-series",
+        "futurama",
+        "rugrats",
+        "rockos-modern-life",
+        "samurai-jack",
+        "teen-titans",
+        "the-powerpuff-girls"
+      ]
+    },
+    {
+      "id": "tv-cartoon-visual-style",
+      "subcategory": "90s-2000s-cartoons",
+      "question": "Which cartoon has the stronger visual style and atmosphere before anyone even speaks a line?",
+      "opener": [
+        "batman-the-animated-series",
+        "samurai-jack"
+      ],
+      "eligible": [
+        "spongebob-squarepants",
+        "avatar-the-last-airbender",
+        "south-park",
+        "family-guy",
+        "batman-the-animated-series",
+        "futurama",
+        "peppa-pig",
+        "rugrats",
+        "rockos-modern-life",
+        "samurai-jack",
+        "teen-titans",
+        "the-powerpuff-girls"
+      ]
+    },
+    {
+      "id": "tv-cartoon-memes",
+      "subcategory": "90s-2000s-cartoons",
+      "question": "Which animated comedy still dominates internet memes and group-chat clips today?",
+      "opener": [
+        "spongebob-squarepants",
+        "south-park"
+      ],
+      "eligible": [
+        "spongebob-squarepants",
+        "south-park",
+        "family-guy",
+        "futurama",
+        "peppa-pig",
+        "rugrats",
+        "rockos-modern-life",
+        "the-powerpuff-girls"
+      ]
+    },
+    {
+      "id": "tv-anime-first-episode",
+      "subcategory": "classic-anime",
+      "question": "Which classic anime has the best opening hook to convert someone who has never watched anime before?",
+      "opener": [
+        "death-note",
+        "cowboy-bebop"
+      ],
+      "eligible": [
+        "one-piece",
+        "neon-genesis-evangelion",
+        "dragon-ball-z",
+        "cowboy-bebop",
+        "naruto",
+        "death-note",
+        "sailor-moon",
+        "chibi-maruko-chan",
+        "crayon-shin-chan",
+        "detective-conan",
+        "code-geass-lelouch-of-the-rebellion",
+        "slam-dunk"
+      ]
+    },
+    {
+      "id": "tv-anime-worlds",
+      "subcategory": "classic-anime",
+      "question": "Which anime built a world you would genuinely risk everything to live inside?",
+      "opener": [
+        "one-piece",
+        "naruto"
+      ],
+      "eligible": [
+        "one-piece",
+        "neon-genesis-evangelion",
+        "dragon-ball-z",
+        "cowboy-bebop",
+        "naruto",
+        "sailor-moon",
+        "code-geass-lelouch-of-the-rebellion"
+      ]
+    },
+    {
+      "id": "tv-anime-fan-debates",
+      "subcategory": "classic-anime",
+      "question": "Which classic anime still sparks the fiercest fan debates decades after its premiere?",
+      "opener": [
+        "neon-genesis-evangelion",
+        "code-geass-lelouch-of-the-rebellion"
+      ],
+      "eligible": [
+        "one-piece",
+        "neon-genesis-evangelion",
+        "dragon-ball-z",
+        "cowboy-bebop",
+        "naruto",
+        "death-note",
+        "sailor-moon",
+        "chibi-maruko-chan",
+        "crayon-shin-chan",
+        "detective-conan",
+        "code-geass-lelouch-of-the-rebellion",
+        "slam-dunk"
+      ]
+    },
+    {
+      "id": "tv-realistic-high-school",
+      "subcategory": "90s-2000s-teen-dramas",
+      "question": "Which teen drama feels closest to what high school actually felt like—awkwardness and all?",
+      "opener": [
+        "degrassi-the-next-generation",
+        "freaks-and-geeks"
+      ],
+      "eligible": [
+        "beverly-hills-90210",
+        "degrassi-the-next-generation",
+        "dawsons-creek",
+        "one-tree-hill",
+        "heartbreak-high",
+        "freaks-and-geeks"
+      ]
+    },
+    {
+      "id": "tv-teen-soap-cliffhangers",
+      "subcategory": "90s-2000s-teen-dramas",
+      "question": "Which show has the more addictive blend of romance, rivalry, and cliffhanger soap opera?",
+      "opener": [
+        "the-o-c",
+        "meteor-garden-2001"
+      ],
+      "eligible": [
+        "buffy-the-vampire-slayer",
+        "beverly-hills-90210",
+        "the-o-c",
+        "smallville",
+        "dawsons-creek",
+        "one-tree-hill",
+        "meteor-garden-2001",
+        "hana-yori-dango"
+      ]
+    },
+    {
+      "id": "tv-teen-drama-settings",
+      "subcategory": "90s-2000s-teen-dramas",
+      "question": "Which teen drama’s setting would you most want to move to tomorrow?",
+      "opener": [
+        "gilmore-girls",
+        "beverly-hills-90210"
+      ],
+      "eligible": [
+        "buffy-the-vampire-slayer",
+        "beverly-hills-90210",
+        "gilmore-girls",
+        "the-o-c",
+        "smallville",
+        "degrassi-the-next-generation",
+        "dawsons-creek",
+        "one-tree-hill",
+        "meteor-garden-2001",
+        "hana-yori-dango",
+        "heartbreak-high",
+        "freaks-and-geeks"
+      ]
+    },
+    {
+      "id": "tv-solve-the-case",
+      "subcategory": "2000s-crime-mystery",
+      "question": "Which crime show makes you want to pause the screen and solve the case yourself?",
+      "opener": [
+        "monk",
+        "veronica-mars"
+      ],
+      "eligible": [
+        "csi-crime-scene-investigation",
+        "ncis",
+        "criminal-minds",
+        "monk",
+        "veronica-mars",
+        "without-a-trace",
+        "cold-case"
+      ]
+    },
+    {
+      "id": "tv-one-more-episode",
+      "subcategory": "2000s-crime-mystery",
+      "question": "Which thriller is hardest to turn off at 1 AM once an episode ends?",
+      "opener": [
+        "24",
+        "prison-break"
+      ],
+      "eligible": [
+        "the-wire",
+        "the-shield",
+        "24",
+        "criminal-minds",
+        "dexter",
+        "prison-break",
+        "veronica-mars"
+      ]
+    },
+    {
+      "id": "tv-flawed-institutions",
+      "subcategory": "2000s-crime-mystery",
+      "question": "Which crime drama gives you the grittier, more unforgettable look at flawed institutions?",
+      "opener": [
+        "the-wire",
+        "the-shield"
+      ],
+      "eligible": [
+        "the-wire",
+        "ncis",
+        "the-shield",
+        "24",
+        "dexter",
+        "prison-break",
+        "veronica-mars"
+      ]
+    },
+    {
+      "id": "tv-trust-the-crew",
+      "subcategory": "80s-90s-sci-fi-fantasy",
+      "question": "Which sci-fi crew would you trust most to get you home alive from the other side of the galaxy?",
+      "opener": [
+        "star-trek-the-next-generation",
+        "stargate-sg-1"
+      ],
+      "eligible": [
+        "star-trek-the-next-generation",
+        "stargate-sg-1",
+        "babylon-5",
+        "star-trek-deep-space-nine",
+        "farscape",
+        "red-dwarf",
+        "star-trek-voyager"
+      ]
+    },
+    {
+      "id": "tv-first-season-mystery",
+      "subcategory": "80s-90s-sci-fi-fantasy",
+      "question": "Which series builds a creepier, more unforgettable sense of mystery in its very first season?",
+      "opener": [
+        "the-x-files",
+        "twin-peaks"
+      ],
+      "eligible": [
+        "the-x-files",
+        "farscape",
+        "twin-peaks",
+        "xena-warrior-princess",
+        "the-outer-limits-1995",
+        "sliders"
+      ]
+    },
+    {
+      "id": "tv-long-term-arc",
+      "subcategory": "80s-90s-sci-fi-fantasy",
+      "question": "Which show delivers the bigger payoff if you commit to watching its long-term story arc in order?",
+      "opener": [
+        "babylon-5",
+        "star-trek-deep-space-nine"
+      ],
+      "eligible": [
+        "the-x-files",
+        "stargate-sg-1",
+        "babylon-5",
+        "star-trek-deep-space-nine",
+        "farscape",
+        "twin-peaks",
+        "xena-warrior-princess",
+        "star-trek-voyager",
+        "sliders"
+      ]
+    },
+    {
+      "id": "tv-could-you-win",
+      "subcategory": "2000s-reality-competitions",
+      "question": "Which reality competition would you have the best realistic shot of winning yourself?",
+      "opener": [
+        "the-amazing-race",
+        "survivor-u-s"
+      ],
+      "eligible": [
+        "survivor-u-s",
+        "american-idol",
+        "super-girl",
+        "pop-idol",
+        "dancing-with-the-stars-u-s",
+        "americas-got-talent",
+        "the-amazing-race",
+        "operacion-triunfo",
+        "big-brother-u-s",
+        "the-apprentice-u-s",
+        "project-runway",
+        "top-chef"
+      ]
+    },
+    {
+      "id": "tv-rewarding-craft",
+      "subcategory": "2000s-reality-competitions",
+      "question": "Which competition rewards real-world craft and talent more than pure TV drama?",
+      "opener": [
+        "top-chef",
+        "project-runway"
+      ],
+      "eligible": [
+        "american-idol",
+        "super-girl",
+        "pop-idol",
+        "dancing-with-the-stars-u-s",
+        "americas-got-talent",
+        "operacion-triunfo",
+        "the-apprentice-u-s",
+        "project-runway",
+        "top-chef"
+      ]
+    },
+    {
+      "id": "tv-national-talent-contest",
+      "subcategory": "2000s-reality-competitions",
+      "question": "Which televised talent contest created the biggest \"the whole country is watching live\" moment?",
+      "opener": [
+        "super-girl",
+        "american-idol"
+      ],
+      "eligible": [
+        "american-idol",
+        "super-girl",
+        "pop-idol",
+        "dancing-with-the-stars-u-s",
+        "americas-got-talent",
+        "operacion-triunfo"
+      ]
+    }
+  ]
+}

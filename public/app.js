@@ -18,6 +18,8 @@ const dailyCard = document.querySelector("#daily-card");
 const questionsList = document.querySelector("#questions");
 const categoryChoices = document.querySelector("#category-choices");
 const modeChoices = document.querySelector("#mode-choices");
+const tvSubcategories = document.querySelector("#tv-subcategories");
+const mediaCredit = document.querySelector("#media-credit");
 const careerChoice = modeChoices.querySelector('[data-mode="career"]');
 const questionsTitle = document.querySelector("#questions-title");
 const directoryContext = document.querySelector("#directory-context");
@@ -253,9 +255,24 @@ function initialsFor(name) {
   return name.split(/\s+/).slice(0, 2).map(word => word[0]).join("");
 }
 
-function setMedia(people) {
+async function revealPoster(image, standin, signal) {
+  try {
+    await image.decode();
+  } catch {
+    if (!signal.aborted) standin.hidden = false;
+    return;
+  }
+  if (signal.aborted) return;
+  image.hidden = false;
+  if (canFade(image)) {
+    image.animate({ opacity: [0, 1] }, { duration: 330, easing: "ease-out" });
+  }
+}
+
+function setMedia(people, isTV) {
   mediaController?.abort();
   mediaController = new AbortController();
+  const { signal } = mediaController;
   videos.forEach((video, slot) => {
     const person = people[slot];
     const image = document.querySelector("#portrait-" + slot);
@@ -271,17 +288,36 @@ function setMedia(people) {
       video.removeAttribute("src");
       video.load();
     }
-    image.hidden = Boolean(person.clip) || !person.poster;
+    image.hidden = isTV || Boolean(person.clip) || !person.poster;
     if (person.poster) image.src = person.poster;
     else image.removeAttribute("src");
-    image.alt = person.name;
+    image.alt = isTV ? person.name + " promotional poster" : person.name;
     standin.hidden = Boolean(person.clip || person.poster);
     document.querySelector("#monogram-" + slot).textContent = initialsFor(person.name);
     document.querySelector("#standin-name-" + slot).textContent = person.name;
+    if (isTV && person.poster) revealPoster(image, standin, signal);
   });
-  document.querySelector("#media-credit").hidden = !people.some(person => person.clip || person.poster);
+  mediaCredit.hidden = !people.some(person => person.clip || person.poster);
   motion.disabled = false;
   motionLabel();
+}
+
+function setMediaCredit(lineup, isTV) {
+  if (!isTV) {
+    mediaCredit.textContent = lineup.scenario ? "AI-generated fictional characters" : "AI-generated likenesses";
+    return;
+  }
+  mediaCredit.textContent = "Show artwork via ";
+  const credits = new Map(lineup.people.map(person => [person.poster_credit.name, person.poster_credit.url]));
+  for (const [name, url] of credits) {
+    const link = document.createElement("a");
+    link.textContent = name;
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    if (mediaCredit.querySelector("a")) mediaCredit.append(" · ");
+    mediaCredit.append(link);
+  }
 }
 
 function fadeMatchup(hidden) {
@@ -452,8 +488,9 @@ async function showMatchup(url) {
       document.querySelector("#scenario-title").textContent = lineup.scenario.title;
       document.querySelector("#scenario-stakes").textContent = lineup.scenario.stakes;
     }
-    document.querySelector("#media-credit").textContent = lineup.scenario
-      ? "AI-generated fictional characters" : "AI-generated likenesses";
+    const isTV = lineup.mode === "tv";
+    matchupContent.classList.toggle("is-tv", isTV);
+    setMediaCredit(lineup, isTV);
     lineup.people.forEach((person, slot) => {
       document.querySelector("#name-" + slot).textContent = person.name;
       document.querySelector("#field-" + slot).textContent = person.field;
@@ -461,9 +498,10 @@ async function showMatchup(url) {
       resultRows[slot].setAttribute("aria-label", "Votes for " + person.name);
       const button = profileButtons[slot];
       button.hidden = !person.bio;
-      const prompt = person.pronoun ? "Who is " + person.pronoun + "?" : "Who are they?";
+      const prompt = isTV ? "About the show"
+        : person.pronoun ? "Who is " + person.pronoun + "?" : "Who are they?";
       button.textContent = prompt;
-      button.setAttribute("aria-label", prompt + " About " + person.name);
+      button.setAttribute("aria-label", isTV ? "About " + person.name : prompt + " About " + person.name);
       const card = powerCards[slot];
       card.hidden = !person.power;
       if (person.power) {
@@ -477,7 +515,7 @@ async function showMatchup(url) {
     showStoredVote(state);
     matchupPending.hidden = true;
     matchupHeading.hidden = matchupContent.hidden = false;
-    setMedia(lineup.people);
+    setMedia(lineup.people, isTV);
     changed = true;
     if (hadLineup) {
       renderResults();
@@ -577,9 +615,9 @@ retry.addEventListener("click", () => {
 });
 retryMatchup.addEventListener("click", () => showMatchup(loadUrl));
 
-function openQuestionStep(category, mode) {
+function openQuestionStep(category, mode, subcategory) {
   if (questionsView.inert) return;
-  history.pushState({ questions: { category, mode } }, "");
+  history.pushState({ questions: { category, mode, subcategory } }, "");
   showDirectoryStep({ fade: true, moveFocus: true, scrollToTop: true });
 }
 
@@ -624,25 +662,50 @@ async function showDirectoryStep({ fade, moveFocus, scrollToTop = false }) {
 }
 
 function renderDirectory() {
-  const { category, mode } = history.state?.questions ?? {};
+  const { category, mode, subcategory } = history.state?.questions ?? {};
   const questions = questionGroups.get(category);
   const careerQuestions = questions?.filter(question => question.career_available !== false);
   const fictional = mode === "fictional";
-  const eligibleQuestions = mode === "random" || fictional ? questions : careerQuestions;
+  const isTV = mode === "tv";
+  const tvQuestions = isTV ? questions?.filter(question => question.subcategory.id === subcategory) : [];
+  const eligibleQuestions = isTV ? tvQuestions : (mode === "random" || fictional ? questions : careerQuestions);
   const showQuestions = Boolean(mode && eligibleQuestions?.length);
   const showCategories = !questions;
-  const showModes = Boolean(questions && !showQuestions);
+  const showSubcategories = Boolean(isTV && questions && !showQuestions);
+  const showModes = Boolean(questions && !isTV && !showQuestions);
 
   questionsTitle.textContent = showCategories ? "Pick a category."
+    : showSubcategories ? "Pick a TV subcategory."
     : showModes ? "Choose a matchup type." : fictional ? "Pick a round type." : "Pick a question.";
   directoryContext.hidden = showCategories;
-  directoryContext.textContent = showQuestions && !fictional
-    ? category + " · " + (mode === "career" ? "Matched by career" : "Randomized")
-    : category ?? "";
+  if (isTV && showQuestions) {
+    const group = tvQuestions[0].subcategory;
+    directoryContext.textContent = category + " · " + group.name + " · " + group.years;
+  } else {
+    directoryContext.textContent = showQuestions && !fictional
+      ? category + " · " + (mode === "career" ? "Matched by career" : "Randomized")
+      : category ?? "";
+  }
   categoryChoices.hidden = !showCategories;
   modeChoices.hidden = !showModes;
+  tvSubcategories.hidden = !showSubcategories;
   questionsList.hidden = !showQuestions;
   dailyCard.hidden = !showCategories || !dailyCard.hasAttribute("href");
+
+  if (showSubcategories) {
+    const groups = new Map(questions.map(question => [question.subcategory.id, question.subcategory]));
+    tvSubcategories.replaceChildren(...Array.from(groups.values(), group => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "picker-card";
+      button.textContent = group.name;
+      const years = document.createElement("span");
+      years.textContent = group.years;
+      button.append(years);
+      button.addEventListener("click", () => openQuestionStep(category, "tv", group.id));
+      return button;
+    }));
+  }
   catalogStatus.hidden = questionGroups.size > 0;
   catalogStatus.textContent = questionGroups.size ? "" : "No matchups are available right now.";
 
@@ -691,14 +754,15 @@ async function loadCatalog() {
       button.type = "button";
       button.className = "picker-card";
       button.textContent = category;
-      const fictional = groups.get(category)[0].mode === "fictional";
+      const mode = groups.get(category)[0].mode;
+      const fictional = mode === "fictional";
       if (fictional) {
         button.classList.add("fictional-category");
         const description = document.createElement("span");
         description.textContent = groups.get(category).map(question => question.name).join(" · ");
         button.append(description);
       }
-      button.addEventListener("click", () => openQuestionStep(category, fictional ? "fictional" : undefined));
+      button.addEventListener("click", () => openQuestionStep(category, mode));
       return button;
     }));
     questionGroups = groups;

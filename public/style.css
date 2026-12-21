@@ -560,3 +560,28 @@ dialog[open] { animation: show-overlay .18s ease-out; }
   dialog[open], #home-view.entering .hero-copy, #home-view.entering .demo-person, .home-rules.revealed,
   .demo-card[data-picked] .demo-percent { animation: none; }
 }
+
+/* Give TV poster art the full frame while keeping the card controls in view. */
+.is-tv #matchup-question { font-size: clamp(1.8rem, 4.25vw, 3.2rem); }
+.is-tv .lineup-media { background: #171611; }
+.is-tv .nameplate { justify-content: center; }
+.is-tv .nameplate h2 { font-size: clamp(1.25rem, 2.7vw, 2.35rem); }
+.credit a { color: inherit; text-underline-offset: .18em; }
+.credit a:hover { color: var(--accent); }
+
+@supports (grid-template-rows: subgrid) {
+  .is-tv .lineups { grid-template-rows: auto minmax(0, 1fr) auto; }
+  .is-tv .nameplate { grid-row: 1 / -2; }
+  @media (max-width: 720px) {
+    .is-tv .lineups { grid-template-rows: repeat(3, auto); }
+    .is-tv .nameplate { grid-row: 2; justify-content: end; }
+  }
+}
+
+@media (max-width: 720px) {
+  .is-tv #matchup-question { font-size: clamp(1.62rem, 6.8vw, 2.65rem); }
+  .is-tv .nameplate h2 { font-size: clamp(1.18rem, 5.2vw, 1.75rem); }
+}
+@media (max-width: 480px) and (max-height: 600px) {
+  .is-tv #matchup-question { font-size: clamp(1.3rem, 6.4vw, 1.75rem); }
+}
