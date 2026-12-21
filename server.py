@@ -10,12 +10,14 @@ from urllib.parse import parse_qs, urlsplit
 from uuid import UUID, uuid4
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+from fictional import FictionalMatchups
 from rotation import MAIN_EVENTS, build_rotation
 from topics import TopicMatchups
 from votes import initialize, sqlite_state
 
 ROOT = Path(__file__).resolve().parent
 TOPICS = TopicMatchups(ROOT)
+FICTIONAL = FictionalMatchups(ROOT, TOPICS.has_media)
 ROTATION = [
     matchup for matchup in build_rotation(ROOT / "roster.json")
     if all(person["id"] in TOPICS.walkin_entrants for person in matchup["people"])
@@ -46,7 +48,7 @@ def voter_id(value):
 
 
 def valid_ballot(matchup):
-    return matchup in POSITIONS or TOPICS.ballot_exists(matchup)
+    return matchup in POSITIONS or TOPICS.ballot_exists(matchup) or FICTIONAL.ballot_exists(matchup)
 
 
 def read_choice(raw):
@@ -60,11 +62,14 @@ def read_choice(raw):
 
 def question_catalog():
     today = datetime.now(DAILY_TIMEZONE).date()
-    return {"questions": TOPICS.catalog(), "main_event": TOPICS.main_event(today, DAILY_START)}
+    return {"questions": TOPICS.catalog() + FICTIONAL.catalog(),
+            "main_event": TOPICS.main_event(today, DAILY_START)}
 
 
 def rotation_lineup(params):
     today = datetime.now(DAILY_TIMEZONE).date()
+    if params.get("topic", [""])[0] in FICTIONAL.topics:
+        return FICTIONAL.lineup(params)
     if "topic" in params or "mode" in params:
         return TOPICS.lineup(params, TOPICS.main_event(today, DAILY_START))
 

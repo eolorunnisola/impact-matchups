@@ -1,0 +1,183 @@
+{
+  "characters": [
+    {
+      "id": "fictional-mina-vale",
+      "name": "Mina Vale",
+      "pronoun": "she",
+      "side": "left",
+      "backstories": [
+        ["Rooftop courier", "Mina learned the city's rooflines delivering parcels that couldn't wait for morning."],
+        ["Night dispatcher", "Mina used to coordinate late-night pickups and still remembers the voice of every regular."],
+        ["Former relay runner", "Mina once ran the last leg of a team everyone expected to lose and still volunteers to go last."]
+      ]
+    },
+    {
+      "id": "fictional-elias-rook",
+      "name": "Elias Rook",
+      "pronoun": "he",
+      "side": "right",
+      "backstories": [
+        ["Bridge inspector", "Elias spent twenty years checking bridges and still looks at the bolts before he looks at the view."],
+        ["Night-shift caretaker", "Elias took a job minding an empty train station and ended up running its busiest lost-and-found."],
+        ["Volunteer rescue captain", "Elias is the person his old crew calls when the plan falls apart and somebody needs to pick a next step."]
+      ]
+    },
+    {
+      "id": "fictional-nyra-sol",
+      "name": "Nyra Sol",
+      "pronoun": "she",
+      "side": "left",
+      "backstories": [
+        ["Storm pilot", "Nyra made a living flying supplies through weather that kept everyone else on the ground."],
+        ["Island navigator", "Nyra learned to read the water from her grandmother and can point home without looking at a map."],
+        ["Test flight mechanic", "Nyra was an apprentice mechanic until the pilot called in sick and someone handed her the keys."]
+      ]
+    },
+    {
+      "id": "fictional-juno-pike",
+      "name": "Juno Pike",
+      "pronoun": "he",
+      "side": "right",
+      "backstories": [
+        ["Stage rigger", "Juno started out changing sets by hand and can make an entrance look effortless after an afternoon of mistakes."],
+        ["Former street performer", "Juno used to perform for spare change and learned more from the people who walked past than the ones who stayed."],
+        ["Backstage runner", "Juno has talked a sold-out crowd through more delays than he can count, usually while the lights are still out."]
+      ]
+    },
+    {
+      "id": "fictional-inez-voss",
+      "name": "Inez Voss",
+      "pronoun": "she",
+      "side": "left",
+      "backstories": [
+        ["Night-shift engineer", "Inez taught herself to fix the machines other people left tagged for replacement."],
+        ["Archive conservator", "Inez once spent a whole winter piecing together letters recovered from a flooded basement."],
+        ["Transit designer", "Inez redesigned a bus route around the people who actually waited at the last stop."]
+      ]
+    },
+    {
+      "id": "fictional-tavi-moss",
+      "name": "Tavi Moss",
+      "pronoun": null,
+      "side": "right",
+      "backstories": [
+        ["Trail guide", "Tavi leads tours through a forest where every paper map seems to disagree with the next."],
+        ["Community gardener", "Tavi turned a locked lot into a garden and remembers exactly which neighbor brought the first shovel."],
+        ["Wildlife tracker", "Tavi once followed the same elusive fox for a month just to find out where it went when it rained."]
+      ]
+    },
+    {
+      "id": "fictional-cassian-flint",
+      "name": "Cassian Flint",
+      "pronoun": "he",
+      "side": "left",
+      "backstories": [
+        ["Ceramics teacher", "Cassian runs a night pottery class and can tell when a piece is about to crack by how it sounds."],
+        ["Salvage diver", "Cassian used to retrieve lost cargo from the harbor and never came up empty if somebody was counting on him."],
+        ["Market organizer", "Cassian knows every stallholder by name and can get a whole market packed before the first drop of rain."]
+      ]
+    },
+    {
+      "id": "fictional-sable-quill",
+      "name": "Sable Quill",
+      "pronoun": "she",
+      "side": "right",
+      "backstories": [
+        ["Puzzle columnist", "Sable wrote the city's Sunday puzzle for years and got her best ideas from readers who called to argue."],
+        ["Former court interpreter", "Sable learned to notice the difference between somebody choosing their words and somebody searching for them."],
+        ["Planetarium host", "Sable ran midnight shows at an old planetarium and never minded staying late to answer one more question."]
+      ]
+    }
+  ],
+  "powers": {
+    "echo-step": {
+      "name": "Echo Step",
+      "effect": "Jump instantly to any spot you stood in during the last ten seconds.",
+      "weaknesses": ["You can bring only one person at a time.", "You need a full minute between jumps."]
+    },
+    "anchor": {
+      "name": "Anchor",
+      "effect": "Hold one object you touch perfectly still for ten seconds, regardless of its weight.",
+      "weaknesses": ["The effect ends the instant you let go.", "You can't move more than a step from the object while it holds."]
+    },
+    "stillwater": {
+      "name": "Stillwater",
+      "effect": "Slow everything inside a small zone you can see for five seconds.",
+      "weaknesses": ["The zone stays where you place it.", "You can't start another zone for one minute."]
+    },
+    "light-thread": {
+      "name": "Light Thread",
+      "effect": "Stretch a solid ribbon of light between two visible surfaces. It can carry two adults.",
+      "weaknesses": ["The ribbon vanishes after fifteen seconds.", "Only one ribbon can exist at a time."]
+    },
+    "second-sight": {
+      "name": "Second Sight",
+      "effect": "See the most likely outcome of whatever you do in the next ten seconds.",
+      "weaknesses": ["Another person's sudden decision can change what you saw.", "Looking ahead leaves you unable to see the present for one second."]
+    },
+    "mirror-twin": {
+      "name": "Mirror Twin",
+      "effect": "Call up a physical double that can do one simple task for fifteen seconds.",
+      "weaknesses": ["The double can't improvise after it starts.", "You have to stay within five steps of the double."]
+    },
+    "updraft": {
+      "name": "Updraft",
+      "effect": "Lift yourself and one person or object on a cushion of moving air.",
+      "weaknesses": ["You float for ten seconds before needing solid ground.", "During ascent you can travel only straight up."]
+    },
+    "borrowed-time": {
+      "name": "Borrowed Time",
+      "effect": "Undo the last five seconds of your own movement and try them again.",
+      "weaknesses": ["Everyone and everything else stays where they ended up.", "Every use pauses you in place for a full second afterward."]
+    },
+    "soft-landing": {
+      "name": "Soft Landing",
+      "effect": "Cancel the momentum of one falling person or object you can see.",
+      "weaknesses": ["You can only reset one fall every thirty seconds.", "The person or object starts falling again immediately."]
+    },
+    "open-door": {
+      "name": "Open Door",
+      "effect": "Connect two doorways you've walked through before for ten seconds.",
+      "weaknesses": ["The connection closes after two people pass through.", "You have to stay beside the opening to keep it active."]
+    },
+    "quiet-bubble": {
+      "name": "Quiet Bubble",
+      "effect": "Create a room-sized bubble where sound can't pass in either direction.",
+      "weaknesses": ["Nobody inside the bubble can hear a thing.", "The bubble pops if you cross its edge."]
+    },
+    "pocket-shelf": {
+      "name": "Pocket Shelf",
+      "effect": "Tuck one suitcase-sized object out of sight and summon it back to your hand.",
+      "weaknesses": ["Taking it out ties up both hands for five seconds.", "The object comes back on its own after ten minutes."]
+    }
+  },
+  "topics": {
+    "fictional-showdown": {
+      "name": "Showdown",
+      "question": "Who wins the face-off?",
+      "scenarios": [
+        ["The Vanishing Floor", "The arena shrinks a step at a time. Last one still on the floor wins.", ["echo-step", "anchor", "stillwater", "light-thread", "second-sight", "updraft"]],
+        ["Crown on the Clock", "One crown, two contenders. Whoever holds it as the sixty-second bell rings wins.", ["echo-step", "stillwater", "second-sight", "mirror-twin", "borrowed-time", "pocket-shelf"]],
+        ["The Moving Gate", "The gate changes sides every ten seconds. First contender to pass through it twice wins.", ["echo-step", "light-thread", "second-sight", "mirror-twin", "updraft", "open-door"]]
+      ]
+    },
+    "fictional-rescue": {
+      "name": "Rescue",
+      "question": "Who gets more people to safety?",
+      "scenarios": [
+        ["The Skybridge Rescue", "Six people are stranded on a collapsing skybridge. You have ninety seconds to reach the far side.", ["echo-step", "anchor", "light-thread", "updraft", "soft-landing", "open-door"]],
+        ["Last Stop", "A stalled skytrain hangs above the city. Get the passengers to the platform before the backup lights die.", ["anchor", "light-thread", "second-sight", "mirror-twin", "updraft", "open-door"]],
+        ["The Rising Water", "A canal-side station is flooding. Guide the last passengers to the dry upper level before the stairwell fills.", ["echo-step", "stillwater", "light-thread", "mirror-twin", "updraft", "open-door"]]
+      ]
+    },
+    "fictional-power-draft": {
+      "name": "Power Draft",
+      "question": "Which power would you take?",
+      "scenarios": [
+        ["The Daily Driver", "You keep the power and its weakness for one year. Which one would actually improve your everyday life?", ["echo-step", "second-sight", "borrowed-time", "open-door", "quiet-bubble", "pocket-shelf"]],
+        ["The Travel Draft", "Pick one power for a year of travel. You keep the full downside every time you use it.", ["light-thread", "second-sight", "updraft", "open-door", "quiet-bubble", "pocket-shelf"]],
+        ["The Second Job", "You get one power to earn a living for a year. You still have to show up and do the work.", ["anchor", "second-sight", "mirror-twin", "borrowed-time", "soft-landing", "pocket-shelf"]]
+      ]
+    }
+  }
+}

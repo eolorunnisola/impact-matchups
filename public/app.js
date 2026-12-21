@@ -12,6 +12,8 @@ const matchupPending = document.querySelector("#matchup-pending");
 const matchupLoadStatus = document.querySelector("#matchup-load-status");
 const retryMatchup = document.querySelector("#retry-matchup");
 const matchupQuestion = document.querySelector("#matchup-question");
+const scenarioBrief = document.querySelector("#scenario-brief");
+const powerCards = [...document.querySelectorAll(".power-card")];
 const dailyCard = document.querySelector("#daily-card");
 const questionsList = document.querySelector("#questions");
 const categoryChoices = document.querySelector("#category-choices");
@@ -304,11 +306,12 @@ function rotationUrl(params) {
   return "/api/rotation?" + new URLSearchParams(params);
 }
 
-function matchupAddress({ pair, topic, mode }) {
+function matchupAddress({ pair, topic, mode, round }) {
   const params = new URLSearchParams();
   if (pair) params.set("pair", pair);
   if (topic) params.set("topic", topic);
   if (mode) params.set("mode", mode);
+  if (round) params.set("round", round);
   return "/matchups?" + params;
 }
 
@@ -426,12 +429,21 @@ async function showMatchup(url) {
     results = state;
     const isFeatured = lineup.id === lineup.main_event?.id;
     const progress = document.querySelector("#progress");
-    const type = lineup.mode === "random" ? "Randomized" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup";
+    const type = lineup.round_type ?? (lineup.mode === "random" ? "Randomized" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup");
+    const counter = lineup.scenario ? " · Round " : " · Matchup ";
     progress.textContent = isFeatured
       ? "Today’s Main Event"
-      : type + " · Matchup " + formatter.format(lineup.position + 1) + " of " + formatter.format(lineup.total);
+      : type + counter + formatter.format(lineup.position + 1) + " of " + formatter.format(lineup.total);
     progress.classList.toggle("featured", isFeatured);
     matchupQuestion.textContent = lineup.question;
+    scenarioBrief.hidden = !lineup.scenario;
+    matchupContent.classList.toggle("is-fictional", Boolean(lineup.scenario));
+    if (lineup.scenario) {
+      document.querySelector("#scenario-title").textContent = lineup.scenario.title;
+      document.querySelector("#scenario-stakes").textContent = lineup.scenario.stakes;
+    }
+    document.querySelector("#media-credit").textContent = lineup.scenario
+      ? "AI-generated fictional characters" : "AI-generated likenesses";
     lineup.people.forEach((person, slot) => {
       document.querySelector("#name-" + slot).textContent = person.name;
       document.querySelector("#field-" + slot).textContent = person.field;
@@ -442,6 +454,13 @@ async function showMatchup(url) {
       const prompt = person.pronoun ? "Who is " + person.pronoun + "?" : "Who are they?";
       button.textContent = prompt;
       button.setAttribute("aria-label", prompt + " About " + person.name);
+      const card = powerCards[slot];
+      card.hidden = !person.power;
+      if (person.power) {
+        card.querySelector("dd strong").textContent = person.power.name;
+        card.querySelector("dd span").textContent = person.power.effect;
+        card.querySelector("dd:last-child").textContent = person.power.weakness;
+      }
     });
     history.replaceState(null, "", matchupAddress(lineup));
     document.title = lineup.question + " | Impact Matchups";
@@ -498,7 +517,8 @@ function shareMatchup() {
   if (!lineup || loading || submitting) return;
   shareLink.value = new URL(matchupAddress(lineup), location.origin).href;
   document.querySelector("#share-matchup").textContent =
-    lineup.people.map(person => person.name).join(" vs. ") + " · " + lineup.question;
+    [lineup.people.map(person => person.name).join(" vs. "),
+      lineup.scenario?.title, lineup.question].filter(Boolean).join(" · ");
   copyLink.textContent = "Copy matchup link";
   shareStatus.textContent = "";
   shareDialog.showModal();
@@ -597,15 +617,16 @@ function renderDirectory() {
   const { category, mode } = history.state?.questions ?? {};
   const questions = questionGroups.get(category);
   const careerQuestions = questions?.filter(question => question.career_available !== false);
-  const eligibleQuestions = mode === "random" ? questions : careerQuestions;
+  const fictional = mode === "fictional";
+  const eligibleQuestions = mode === "random" || fictional ? questions : careerQuestions;
   const showQuestions = Boolean(mode && eligibleQuestions?.length);
   const showCategories = !questions;
   const showModes = Boolean(questions && !showQuestions);
 
   questionsTitle.textContent = showCategories ? "Pick a category."
-    : showModes ? "Choose a matchup type." : "Pick a question.";
+    : showModes ? "Choose a matchup type." : fictional ? "Pick a round type." : "Pick a question.";
   directoryContext.hidden = showCategories;
-  directoryContext.textContent = showQuestions
+  directoryContext.textContent = showQuestions && !fictional
     ? category + " · " + (mode === "career" ? "Matched by career" : "Randomized")
     : category ?? "";
   categoryChoices.hidden = !showCategories;
@@ -627,7 +648,16 @@ function renderDirectory() {
     link.className = "question-option";
     link.href = matchupAddress({ topic: question.id, mode });
     link.dataset.route = "";
-    link.textContent = question.question;
+    if (fictional) {
+      link.classList.add("round-option");
+      const name = document.createElement("strong");
+      name.textContent = question.name;
+      const detail = document.createElement("span");
+      detail.textContent = question.question;
+      link.append(name, detail);
+    } else {
+      link.textContent = question.question;
+    }
     item.append(link);
     return item;
   }));
@@ -651,7 +681,14 @@ async function loadCatalog() {
       button.type = "button";
       button.className = "picker-card";
       button.textContent = category;
-      button.addEventListener("click", () => openQuestionStep(category));
+      const fictional = groups.get(category)[0].mode === "fictional";
+      if (fictional) {
+        button.classList.add("fictional-category");
+        const description = document.createElement("span");
+        description.textContent = groups.get(category).map(question => question.name).join(" · ");
+        button.append(description);
+      }
+      button.addEventListener("click", () => openQuestionStep(category, fictional ? "fictional" : undefined));
       return button;
     }));
     questionGroups = groups;
