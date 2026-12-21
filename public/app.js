@@ -39,6 +39,7 @@ const voteButtons = [...document.querySelectorAll("[data-choice]")];
 const resultRows = [...document.querySelectorAll("[data-result]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const formatter = new Intl.NumberFormat("en");
+const showVoteResults = document.body.dataset.voteResults !== "hidden";
 
 let lineup;
 let results;
@@ -97,7 +98,7 @@ function renderResults(animateFrom) {
   profileButtons.forEach((button, index) => {
     button.disabled = loading || submitting || !lineup?.people[index].bio;
   });
-  if (!animateFrom || reducedMotion.matches) {
+  if (!showVoteResults || !animateFrom || reducedMotion.matches) {
     renderTallies(counts, percentages, votingAvailable);
     return;
   }
@@ -122,6 +123,14 @@ function setVoteStatus(message, announceOnly = false) {
   status.classList.toggle("sr-only", announceOnly);
 }
 
+function showStoredVote(state) {
+  if (state.voting_available === false) {
+    setVoteStatus("Voting is temporarily unavailable.");
+  } else {
+    setVoteStatus(state.choice === null ? "" : "Your vote is recorded.", true);
+  }
+}
+
 async function request(url, options) {
   const response = await fetch(url, options);
   if (!response.ok) {
@@ -141,11 +150,11 @@ async function refresh() {
     if (controller.signal.aborted) return;
     results = state;
     retry.hidden = true;
-    setVoteStatus(state.choice === null ? "" : "Your vote is recorded.", true);
+    showStoredVote(state);
     renderResults();
   } catch {
     if (controller.signal.aborted) return;
-    setVoteStatus("Couldn’t refresh the totals.");
+    setVoteStatus("Couldn’t refresh voting.");
     retry.hidden = false;
   } finally {
     if (pendingRead === controller) pendingRead = null;
@@ -429,15 +438,14 @@ async function showMatchup(url) {
     results = state;
     const isFeatured = lineup.id === lineup.main_event?.id;
     const progress = document.querySelector("#progress");
-    const type = lineup.round_type ?? (lineup.mode === "random" ? "Randomized" : lineup.mode === "career" ? "Matched by career" : "Legacy matchup");
-    const counter = lineup.scenario ? " · Round " : " · Matchup ";
+    const type = lineup.mode === "random" ? "Randomized" : lineup.mode === "career" ? "Matched by career" : null;
     progress.textContent = isFeatured
-      ? "Today’s Main Event"
-      : type + counter + formatter.format(lineup.position + 1) + " of " + formatter.format(lineup.total);
+      ? "Today’s Main Event · " + lineup.category
+      : lineup.round_type ?? [lineup.category, type].filter(Boolean).join(" · ");
     progress.classList.toggle("featured", isFeatured);
     matchupQuestion.textContent = lineup.question;
     scenarioBrief.hidden = !lineup.scenario;
-    matchupContent.classList.toggle("is-fictional", Boolean(lineup.scenario));
+    matchupView.classList.toggle("is-fictional", Boolean(lineup.scenario));
     if (lineup.scenario) {
       document.querySelector("#scenario-title").textContent = lineup.scenario.title;
       document.querySelector("#scenario-stakes").textContent = lineup.scenario.stakes;
@@ -464,7 +472,7 @@ async function showMatchup(url) {
     });
     history.replaceState(null, "", matchupAddress(lineup));
     document.title = lineup.question + " | Impact Matchups";
-    setVoteStatus(state.choice === null ? "" : "Your vote is recorded.", true);
+    showStoredVote(state);
     matchupPending.hidden = true;
     matchupHeading.hidden = matchupContent.hidden = false;
     setMedia(lineup.people);
@@ -793,9 +801,11 @@ function wireDemo() {
     choices.forEach((choice, slot) => choice.setAttribute("aria-pressed", String(slot === index)));
     document.querySelector("#demo-percent-0").textContent = left + "%";
     document.querySelector("#demo-percent-1").textContent = right + "%";
-    document.querySelector("#demo-caption").textContent = "Demo result · AI likenesses";
-    document.querySelector("#demo-status").textContent =
-      "Demo result. Vincent van Gogh " + left + " percent. Michael Jackson " + right + " percent.";
+    document.querySelector("#demo-caption").textContent = showVoteResults
+      ? "Demo result · AI likenesses" : "Demo vote recorded · AI likenesses";
+    document.querySelector("#demo-status").textContent = showVoteResults
+      ? "Demo result. Vincent van Gogh " + left + " percent. Michael Jackson " + right + " percent."
+      : "Demo vote recorded.";
   }));
 
   const rules = document.querySelector(".home-rules");
