@@ -36,6 +36,7 @@ const status = document.querySelector("#status");
 const total = document.querySelector("#total");
 const tallyLabel = document.querySelector("#tally-label");
 const voteButtons = [...document.querySelectorAll("[data-choice]")];
+const contenders = voteButtons.map(button => button.closest(".contender"));
 const resultRows = [...document.querySelectorAll("[data-result]")];
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const formatter = new Intl.NumberFormat("en");
@@ -86,11 +87,13 @@ function renderResults(animateFrom) {
   revealFrame = 0;
   tallyLabel.textContent = hasVoted ? "Vote recorded" : "Community vote";
   voteButtons.forEach((button, index) => {
+    const selected = hasVoted && results.choice === index;
     button.hidden = hasVoted;
     button.disabled = loading || !votingAvailable || submitting || hasVoted;
     button.textContent = "Vote " + (lineup?.people[index].name ?? "…");
     resultRows[index].hidden = !hasVoted;
-    document.querySelector("#your-vote-" + index).hidden = results?.choice !== index;
+    document.querySelector("#your-vote-" + index).hidden = !selected;
+    contenders[index].classList.toggle("is-voted", selected);
     document.querySelector("#bar-" + index).style.width = (hasVoted ? percentages[index] : 0) + "%";
   });
   next.classList.toggle("primary", hasVoted);
@@ -728,10 +731,6 @@ function openProfile(slot) {
   else portrait.removeAttribute("src");
   monogram.hidden = Boolean(person.poster);
   monogram.textContent = initialsFor(person.name);
-  const source = document.querySelector("#profile-source");
-  source.hidden = !person.source;
-  if (person.source) source.href = person.source;
-  else source.removeAttribute("href");
   profileDialog.showModal();
 }
 
