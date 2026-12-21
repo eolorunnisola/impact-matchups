@@ -13,13 +13,14 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from fictional import FictionalMatchups
 from rotation import MAIN_EVENTS, build_rotation
 from topics import TopicMatchups
-from tv_matchups import TVMatchups
+from poster_matchups import PosterMatchups
 from votes import initialize, sqlite_state
 
 ROOT = Path(__file__).resolve().parent
 TOPICS = TopicMatchups(ROOT)
 FICTIONAL = FictionalMatchups(ROOT, TOPICS.has_media)
-TV = TVMatchups(ROOT)
+TV = PosterMatchups(ROOT / "tv-shows.json", category="TV Shows", mode="tv")
+MOVIES = PosterMatchups(ROOT / "movies.json", category="Movies", mode="movie")
 ROTATION = [
     matchup for matchup in build_rotation(ROOT / "roster.json")
     if all(person["id"] in TOPICS.walkin_entrants for person in matchup["people"])
@@ -51,7 +52,8 @@ def voter_id(value):
 
 def valid_ballot(matchup):
     return (matchup in POSITIONS or TOPICS.ballot_exists(matchup)
-            or FICTIONAL.ballot_exists(matchup) or TV.ballot_exists(matchup))
+            or FICTIONAL.ballot_exists(matchup) or TV.ballot_exists(matchup)
+            or MOVIES.ballot_exists(matchup))
 
 
 def read_choice(raw):
@@ -65,7 +67,7 @@ def read_choice(raw):
 
 def question_catalog():
     today = datetime.now(DAILY_TIMEZONE).date()
-    return {"questions": TOPICS.catalog() + FICTIONAL.catalog() + TV.catalog(),
+    return {"questions": TOPICS.catalog() + FICTIONAL.catalog() + TV.catalog() + MOVIES.catalog(),
             "main_event": TOPICS.main_event(today, DAILY_START)}
 
 
@@ -74,6 +76,8 @@ def rotation_lineup(params):
     topic = params.get("topic", [""])[0]
     if topic in TV.questions:
         return TV.lineup(params)
+    if topic in MOVIES.questions:
+        return MOVIES.lineup(params)
     if topic in FICTIONAL.topics:
         return FICTIONAL.lineup(params)
     if "topic" in params or "mode" in params:

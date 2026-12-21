@@ -17,9 +17,13 @@ def pair_key(left, right):
 
 
 class Schedule:
-    def __init__(self, people, seed):
+    def __init__(self, people, seed, starters=()):
         self.pairs = [pair_key(left, right) for left, right in combinations(sorted(people), 2)]
         random.Random(seed).shuffle(self.pairs)
+        if starters:
+            eligible = set(self.pairs)
+            first = dict.fromkeys(pair for pair in starters if pair in eligible)
+            self.pairs = [*first, *(pair for pair in self.pairs if pair not in first)]
         self.positions = {pair: index for index, pair in enumerate(self.pairs)}
 
     def at(self, params):
