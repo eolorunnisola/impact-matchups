@@ -25,13 +25,15 @@ def set_headers(response):
 
 def state(matchup, choice=None, lineup=None):
     voter, fresh = voter_id(request.cookies.get(COOKIE))
-    database_url = os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL")
+    supabase_url = os.environ.get("SUPABASE_DATABASE_URL")
+    database_url = supabase_url or os.environ.get("DATABASE_URL") or os.environ.get("POSTGRES_URL")
     if ON_VERCEL and not database_url:
         return storage_unavailable(choice, lineup)
 
     if database_url:
         try:
-            payload = postgres_state(database_url, matchup, voter, choice)
+            schema = "impact_matchups" if supabase_url else None
+            payload = postgres_state(database_url, matchup, voter, choice, schema=schema)
         except psycopg.Error as error:
             app.logger.error("Vote storage error: %s", type(error).__name__)
             return storage_unavailable(choice, lineup)

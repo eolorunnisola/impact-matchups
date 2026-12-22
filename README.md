@@ -36,6 +36,8 @@ Optional media uses the same entrant ID in `public/media/people/`. A JPG is the 
 
 ## Hosted deployment
 
-Vercel serves the files in `public/` and runs `app.py` as the Flask API. Connect a dedicated Postgres database and set `DATABASE_URL` or `POSTGRES_URL` in the production environment. The API creates its vote table on first use.
+Vercel serves the files in `public/` and runs `app.py` as the Flask API. For Supabase, apply the migration in `supabase/migrations/`, set a password for the `impact_matchups_app` role, and enable login for that role. Store its transaction-mode pooler URL in the sensitive, server-only `SUPABASE_DATABASE_URL` production variable. The role can read and insert votes in the private schema.
+
+For another dedicated Postgres database, set `DATABASE_URL` or `POSTGRES_URL` instead. The API creates its vote table on first use with that configuration.
 
 The hosted database starts with an empty ballot history. Local vote databases and deployment environment files are excluded from version control.

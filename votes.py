@@ -59,16 +59,20 @@ def initialize_postgres(database_url):
         connection.execute(SCHEMA)
 
 
-def postgres_state(database_url, matchup, voter, choice=None):
-    initialize_postgres(database_url)
+def postgres_state(database_url, matchup, voter, choice=None, *, schema=None):
+    from psycopg import sql
+
+    if schema is None:
+        initialize_postgres(database_url)
+    table = sql.Identifier(schema, "votes") if schema else sql.Identifier("votes")
     with connect_postgres(database_url) as connection:
         if choice is not None:
-            connection.execute("""
-                INSERT INTO votes (matchup, voter, choice) VALUES (%s, %s, %s)
+            connection.execute(sql.SQL("""
+                INSERT INTO {} (matchup, voter, choice) VALUES (%s, %s, %s)
                 ON CONFLICT (matchup, voter) DO NOTHING
-            """, (matchup, voter, choice))
-        rows = connection.execute("""
+            """).format(table), (matchup, voter, choice))
+        rows = connection.execute(sql.SQL("""
             SELECT choice, COUNT(*), BOOL_OR(voter = %s)
-            FROM votes WHERE matchup = %s GROUP BY choice
-        """, (voter, matchup)).fetchall()
+            FROM {} WHERE matchup = %s GROUP BY choice
+        """).format(table), (voter, matchup)).fetchall()
     return snapshot(rows)
